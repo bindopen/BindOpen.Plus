@@ -39,7 +39,7 @@
   </ItemGroup>
   
   <ItemGroup>
-    <PackageReference Include="BindOpen.Scoping.Extensions" Version="1.3.2" />
+    <PackageReference Include="BindOpen.Scoping.Extensions" Version="1.3.4" />
   </ItemGroup>
 
 </Project>

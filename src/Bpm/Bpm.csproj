@@ -44,7 +44,7 @@
   </ItemGroup>
   
   <ItemGroup>
-    <PackageReference Include="BindOpen.Logging" Version="1.3.2" />
-    <PackageReference Include="BindOpen.Scoping.Script" Version="1.3.2" />
+    <PackageReference Include="BindOpen.Logging" Version="1.3.4" />
+    <PackageReference Include="BindOpen.Scoping.Script" Version="1.3.4" />
   </ItemGroup>
 </Project>
