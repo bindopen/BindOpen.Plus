@@ -99,4 +99,3 @@
 
 * Databases: Handle fields in select as script: BdoDb.FieldAsScript<DbImage>(p => p.Data, BdoDb.DecodeBase64(BdoDb.Field("Data")))
 * Forms: Handle fields in select as script: DataElementSet.FieldAsScript<DbImage>(p => p.Data, DataElementSet.DecodeBase64(DataElementSet.Field("Data")))
-
