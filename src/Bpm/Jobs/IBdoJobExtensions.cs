@@ -3,8 +3,7 @@ using BindOpen.Data;
 using BindOpen.Data.Meta;
 using BindOpen.Logging;
 
-namespace BindOpen.Bpm.Jobs
-{
+namespace BindOpen.Bpm.Jobs;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -125,4 +124,3 @@ namespace BindOpen.Bpm.Jobs
         }
 
     }
-}

@@ -1,7 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a dated tracked DTO.
     /// </summary>
@@ -23,4 +22,3 @@ namespace BindOpen.Databases.Tests.Fakes
 
         #endregion
     }
-}

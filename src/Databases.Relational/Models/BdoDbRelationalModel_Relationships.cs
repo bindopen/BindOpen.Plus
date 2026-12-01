@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Objects;
 using BindOpen.Databases.Exceptions;
@@ -54,7 +54,6 @@ namespace BindOpen.Databases.Relational
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="name"></param>
         /// <param name="table1Alias"></param>
         /// <param name="table2Alias"></param>
         /// <typeparam name="T1"></typeparam>
@@ -190,6 +189,10 @@ namespace BindOpen.Databases.Relational
                     }).ToArray());
         }
 
+        /// <summary>
+        /// Adds a relationship between the two specified types.
+        /// </summary>
+        /// <param name="mappings">The mappings to consider.</param>
         public IBdoDbRelationalModelBuilder AddRelationship<T1, T2>(
             params (Expression<Func<T1, object>> field1, Expression<Func<T2, object>> field2)[] mappings)
             => AddRelationship<T1, T2>(null, mappings);

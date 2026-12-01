@@ -6,8 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 
-namespace BindOpen.Databases.Stores
-{
+namespace BindOpen.Databases.Stores;
     /// <summary>
     /// This class represents a database model depot.
     /// </summary>
@@ -66,7 +65,7 @@ namespace BindOpen.Databases.Stores
         /// <summary>
         /// Add the items from the specified assembly.
         /// </summary>
-        /// <param name="assemblyName">The name of the assembly.</param>
+        /// <param name="reference">The reference of the assembly.</param>
         /// <param name="log">The log to consider.</param>
         public override IBdoDepot AddFromAssembly(IBdoAssemblyReference reference, IBdoLog log = null)
         {
@@ -87,4 +86,3 @@ namespace BindOpen.Databases.Stores
 
         #endregion
     }
-}

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Tests.Fakes
-{
+﻿namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This interface defines a database entity.
     /// </summary>
@@ -9,4 +8,3 @@
 
         #endregion
     }
-}

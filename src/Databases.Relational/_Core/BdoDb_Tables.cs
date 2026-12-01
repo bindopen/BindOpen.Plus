@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Objects;
 using BindOpen.Databases.Relational;
 using System.Linq;
@@ -64,14 +64,14 @@ namespace BindOpen.Databases
         /// <summary>
         /// Creates a new instance of the DbTupledTable class.
         /// </summary>
-        /// <param name="query">The query to consider.</param>
+        /// <param name="tuples">The tuples.</param>
         public static IDbTupledTable TableAsTuples(params IDbTuple[] tuples)
             => new DbTupledTable() { Tuples = tuples?.Cast<IDbTuple>().ToList() };
 
         /// <summary>
         /// Creates a new instance of the DbTuple class.
         /// </summary>
-        /// <param name="query">The query to consider.</param>
+        /// <param name="fields">The fields.</param>
         public static IDbTuple Tuple(params IDbField[] fields)
             => new DbTuple() { Fields = fields?.ToList() };
     }

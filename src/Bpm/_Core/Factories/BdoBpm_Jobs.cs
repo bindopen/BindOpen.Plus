@@ -1,8 +1,7 @@
 ﻿using BindOpen.Bpm.Jobs;
 using BindOpen.Data;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents an activity factory.
     /// </summary>
@@ -19,4 +18,3 @@ namespace BindOpen.Bpm
             return job;
         }
     }
-}

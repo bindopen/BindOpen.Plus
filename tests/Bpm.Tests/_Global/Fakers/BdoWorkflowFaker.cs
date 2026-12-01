@@ -6,8 +6,7 @@ using BindOpen.Scoping.Script;
 using DeepEqual.Syntax;
 using NUnit.Framework;
 
-namespace BindOpen.Bpm.Tests
-{
+namespace BindOpen.Bpm.Tests;
     /// <summary>
     /// This class provides a fake workflow for tests.
     /// </summary>
@@ -64,4 +63,3 @@ namespace BindOpen.Bpm.Tests
             Assert.That(task?.IsDeepEqual(reference) == true, "Bad workflow");
         }
     }
-}

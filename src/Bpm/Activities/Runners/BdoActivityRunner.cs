@@ -9,8 +9,7 @@ using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -162,4 +161,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

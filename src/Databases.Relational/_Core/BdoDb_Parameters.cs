@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
@@ -17,7 +17,7 @@ namespace BindOpen.Databases
         /// Creates a new instance of the BdoMetaData class.
         /// </summary>
         /// <param name="name">The name to consider.</param>
-        /// <param name="value">The data table to consider.</para>
+        /// <param name="value">The data table to consider.</param>
         public static BdoMetaScalar Parameter(
             string name,
             object value = null)
@@ -42,7 +42,7 @@ namespace BindOpen.Databases
         /// <summary>
         /// Converts this instance as a word.
         /// </summary>
-        /// <param name="element">The parameter to consider.</param>
+        /// <param name="parameter">The parameter.</param>
         public static IBdoExpression AsExp(this IBdoMetaScalar parameter)
         {
             return BdoScript.Function("sqlParameter", parameter?.Name ?? parameter.Index.ToString());

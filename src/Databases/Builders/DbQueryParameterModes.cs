@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Databases.Relational.Builders
-{
+namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This enumeration lists the possible modes of parameters.
     /// </summary>
@@ -23,5 +22,3 @@ namespace BindOpen.Databases.Relational.Builders
         /// </summary>
         SimplyShowed = 0x04,
     }
-
-}

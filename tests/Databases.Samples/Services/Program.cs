@@ -5,8 +5,7 @@ using Samples.SampleA.Services;
 using Samples.SampleA.Settings;
 using System.Threading.Tasks;
 
-namespace Samples.SampleA
-{
+namespace Samples.SampleA;
     internal static class Program
     {
         private static async Task Main(string[] args)
@@ -36,4 +35,3 @@ namespace Samples.SampleA
                .RunConsoleAsync().ConfigureAwait(false);
         }
     }
-}

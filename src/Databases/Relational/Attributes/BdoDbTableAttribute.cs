@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents a field attribute.
     /// </summary>
@@ -55,4 +54,3 @@ namespace BindOpen.Databases.Relational
 
         #endregion
     }
-}

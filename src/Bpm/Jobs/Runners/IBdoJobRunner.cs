@@ -3,8 +3,7 @@ using BindOpen.Bpm.Services;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BindOpen.Bpm.Jobs
-{
+namespace BindOpen.Bpm.Jobs;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -65,4 +64,3 @@ namespace BindOpen.Bpm.Jobs
         void ClearSubscriptions();
 
     }
-}

@@ -1,8 +1,7 @@
 ﻿using BindOpen.Bpm.Jobs;
 using BindOpen.Data.Meta;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -66,4 +65,3 @@ namespace BindOpen.Bpm.Activities
             return obj;
         }
     }
-}

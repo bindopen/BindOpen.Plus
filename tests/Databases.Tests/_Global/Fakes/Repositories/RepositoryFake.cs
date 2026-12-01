@@ -1,7 +1,6 @@
 ﻿using BindOpen.Databases.Connectors;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a test repository.
     /// </summary>
@@ -14,4 +13,3 @@ namespace BindOpen.Databases.Tests.Fakes
         {
         }
     }
-}

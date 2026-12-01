@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Forms</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Forms.DesignControlTypes">
+            <summary>
+            This enumeration lists all the possible design control types.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.None">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.Auto">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.CheckBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.Calendar">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.ComboBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.ListBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.Label">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.LinkButton">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.TextBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.MemoTextBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.PasswordTextBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:BindOpen.Forms.DesignControlTypes.TimeSelector">
+            <summary>
+            
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data.Helpers;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// This class represents the database extension.
     /// </summary>
@@ -17,4 +16,3 @@ namespace BindOpen.Databases
             return uniqueName.StartingWith("database.") + "$client";
         }
     }
-}

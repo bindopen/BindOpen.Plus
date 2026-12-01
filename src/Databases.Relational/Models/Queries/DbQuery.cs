@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
 using BindOpen.Data.Schema;
@@ -50,6 +50,7 @@ namespace BindOpen.Databases.Relational
 
         #region IReferenced
 
+        /// <summary>Gets the key.</summary>
         public virtual string Key() => Identifier;
 
         #endregion
@@ -84,8 +85,10 @@ namespace BindOpen.Databases.Relational
 
         #region IDbQuery
 
+        /// <summary>Gets the name.</summary>
         public string Name { get; set; }
 
+        /// <summary>The WithName.</summary>
         public IDbQuery WithName(string name)
         {
             Name = name;
@@ -114,6 +117,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public string DataModule { get; set; }
 
+        /// <summary>Sets the data module.</summary>
         public IDbQuery WithDataModule(string dataModule)
         {
             DataModule = dataModule;
@@ -125,6 +129,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public string DataTable { get; set; }
 
+        /// <summary>Sets the data table.</summary>
         public IDbQuery WithDataTable(string table)
         {
             DataTable = table;
@@ -136,6 +141,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public string DataTableAlias { get; set; }
 
+        /// <summary>Sets the data table alias.</summary>
         public IDbQuery WithDataTableAlias(string tableAlias)
         {
             DataTableAlias = tableAlias;
@@ -147,6 +153,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public string Schema { get; set; }
 
+        /// <summary>Sets the schema.</summary>
         public IDbQuery WithSchema(string schema)
         {
             Schema = schema;
@@ -158,6 +165,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public DbQueryKind Kind { get; set; } = DbQueryKind.Select;
 
+        /// <summary>Sets the kind.</summary>
         public IDbQuery WithKind(DbQueryKind kind)
         {
             Kind = kind;
@@ -180,6 +188,8 @@ namespace BindOpen.Databases.Relational
             return this;
         }
 
+        /// <summary>Adds parameters.</summary>
+        /// <param name="parameters">The parameters.</param>
         public IDbQuery AddParameters(params IBdoMetaData[] parameters)
         {
             ParameterSet ??= BdoData.NewSet(parameters);
@@ -213,12 +223,14 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public List<IDbTable> CTETables { get; set; }
 
+        /// <summary>Sets the common table expressions.</summary>
         public IDbQuery WithCTE(params IDbTable[] tables)
         {
             CTETables = tables.ToList();
             return this;
         }
 
+        /// <summary>Sets the common table expressions.</summary>
         public IDbQuery WithCTE(bool isRecursive, params IDbTable[] tables)
         {
             IsCTERecursive = isRecursive;
@@ -232,6 +244,10 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public List<IDbQuery> SubQueries { get; set; }
 
+        /// <summary>
+        /// Uses the specified sub queries.
+        /// </summary>
+        /// <param name="queries">The sub queries to consider.</param>
         public IDbQuery UseSubQueries(params IDbQuery[] queries)
         {
             throw new NotImplementedException();

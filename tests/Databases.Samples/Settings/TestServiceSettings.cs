@@ -2,8 +2,7 @@
 using BindOpen.Framework.Runtime;
 using BindOpen.Application.Settings;
 
-namespace Samples.SampleA.Settings
-{
+namespace Samples.SampleA.Settings;
     /// <summary>
     /// This class represents a test service settings.
     /// </summary>
@@ -39,4 +38,3 @@ namespace Samples.SampleA.Settings
 
         #endregion
     }
-}

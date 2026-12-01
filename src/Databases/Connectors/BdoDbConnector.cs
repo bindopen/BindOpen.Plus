@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data.Meta;
 using BindOpen.Scoping.Connectors;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class defines a database connector.
     /// </summary>
@@ -25,8 +24,6 @@ namespace BindOpen.Databases.Connectors
         /// Instantiates a new instance of the DatabaseConnector class.
         /// </summary>
         /// <param name="kind">The database kind of this instance.</param>
-        /// <param name="name">The name of this instance.</param>
-        /// <param name="connectionString">The connection string to consider.</param>
         protected BdoDbConnector(BdoDbConnectorKind kind) : base()
         {
             DatabaseConnectorKind = kind;
@@ -84,4 +81,3 @@ namespace BindOpen.Databases.Connectors
 
         #endregion
     }
-}

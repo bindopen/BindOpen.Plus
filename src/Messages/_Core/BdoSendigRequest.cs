@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the message send request.
     /// </summary>
@@ -59,4 +58,3 @@ namespace BindOpen.Messages
         /// </summary>
         public DateTime? LastModificationDate { get; set; }
     }
-}

@@ -11,6 +11,9 @@ namespace BindOpen.Commands.Tests;
 /// </summary>
 public static class OptionSetFaker
 {
+    /// <summary>
+    /// Creates a flat option set.
+    /// </summary>
     public static IOption CreateFlat() =>
         BdoCommands.NewOption(
             "sample",
@@ -79,10 +82,16 @@ public static class OptionSetFaker
         )
         .WithDescription("Sample shows you the way to simply specify the options of your application.");
 
+    /// <summary>
+    /// Task for the version option.
+    /// </summary>
     public static void Task_Version()
     {
     }
 
+    /// <summary>
+    /// Task for the inputs option.
+    /// </summary>
     public static void Task_Inputs()
     {
     }

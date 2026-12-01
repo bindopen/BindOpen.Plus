@@ -3,8 +3,7 @@ using BindOpen.Bpm.Services;
 using BindOpen.Data;
 using BindOpen.Data.Meta;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -33,4 +32,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

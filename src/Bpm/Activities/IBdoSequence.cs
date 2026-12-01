@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Bpm.Activities
-{
+﻿namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a sequence activity design.
     /// </summary>
@@ -10,4 +9,3 @@
         /// </summary>
         SequenceKinds SequenceKind { get; set; }
     }
-}

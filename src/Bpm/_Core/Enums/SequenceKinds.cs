@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Xml.Serialization;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This enumeration lists all the sequence kinds.
     /// </summary>
@@ -41,4 +40,3 @@ namespace BindOpen.Bpm
         /// </summary>
         ForEach = 0x01 << 3
     }
-}

@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class represents an extension of the ConnectorKind_database enumeration.
     /// </summary>
@@ -61,4 +60,3 @@ namespace BindOpen.Databases.Connectors
             return connector?.ConnectionString.GuessDbConnectorKind() ?? BdoDbConnectorKind.None;
         }
     }
-}

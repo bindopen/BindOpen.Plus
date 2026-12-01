@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Bpm.Jobs
-{
+﻿namespace BindOpen.Bpm.Jobs;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -24,4 +23,3 @@
             return obj;
         }
     }
-}

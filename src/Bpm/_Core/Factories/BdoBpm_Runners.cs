@@ -2,8 +2,7 @@
 using BindOpen.Bpm.Jobs;
 using BindOpen.Scoping;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents an activity factory.
     /// </summary>
@@ -61,4 +60,3 @@ namespace BindOpen.Bpm
             return runner;
         }
     }
-}

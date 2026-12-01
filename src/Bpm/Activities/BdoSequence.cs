@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a DTO sequence activity design.
     /// </summary>
@@ -80,4 +79,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

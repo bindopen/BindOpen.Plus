@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Tests.Fakes.Test2
-{
+﻿namespace BindOpen.Databases.Tests.Fakes.Test2;
     /// <summary>
     /// This class represents a country/community relationship in database.
     /// </summary>
@@ -42,4 +41,3 @@
 
         #endregion
     }
-}

@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Messages.Contacts
-{
+namespace BindOpen.Messages.Contacts;
     /// <summary>
     /// Defines the contract for a message contact (recipient).
     /// </summary>
@@ -23,4 +22,3 @@ namespace BindOpen.Messages.Contacts
         /// </summary>
         string Email { get; set; }
     }
-}

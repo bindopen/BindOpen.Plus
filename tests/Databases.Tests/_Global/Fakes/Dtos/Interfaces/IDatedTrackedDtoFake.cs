@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Tests.Fakes
-{
+﻿namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This interface defines a dated and tracked DTO.
     /// </summary>
@@ -19,4 +18,3 @@
 
         #endregion
     }
-}

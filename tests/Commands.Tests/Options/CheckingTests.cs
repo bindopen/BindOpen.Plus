@@ -3,17 +3,26 @@ using NUnit.Framework;
 
 namespace BindOpen.Commands;
 
+/// <summary>
+/// Tests the checking of parsed arguments.
+/// </summary>
 [TestFixture]
 public class CheckingTests
 {
     private IOption _option;
 
+    /// <summary>
+    /// One-time setup for the fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
         _option = OptionSetFaker.CreateFlat();
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method without checking.
+    /// </summary>
     [Test]
     public void CheckArgumentsWithoutCheckTest()
     {
@@ -24,6 +33,9 @@ public class CheckingTests
 
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method with checking.
+    /// </summary>
     [Test]
     public void CheckArgumentsTest()
     {

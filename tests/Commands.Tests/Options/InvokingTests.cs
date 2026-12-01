@@ -6,14 +6,23 @@ using System.Threading.Tasks;
 
 namespace BindOpen.Commands;
 
+/// <summary>
+/// Tests the invocation of parsed arguments.
+/// </summary>
 [TestFixture]
 public class InvokingTests
 {
+    /// <summary>
+    /// One-time setup for the fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
     }
 
+    /// <summary>
+    /// Tests the <see cref="IBdoMetaSetExtensions.Invoke{T}"/> method with standard arguments.
+    /// </summary>
     [Test]
     public void InvokeArgumentsTest()
     {
@@ -39,6 +48,9 @@ public class InvokingTests
         Assert.That(st == "1.0", "Error with Invoke method");
     }
 
+    /// <summary>
+    /// Tests the <see cref="IBdoMetaSetExtensions.Invoke{T}"/> method with a custom invocation.
+    /// </summary>
     [Test]
     public void CustomInvokeArgumentsTest()
     {
@@ -56,6 +68,9 @@ public class InvokingTests
         Assert.That(b, "Error with Invoke method");
     }
 
+    /// <summary>
+    /// Tests the <see cref="IBdoMetaSetExtensions.InvokeAsync{T}"/> method with standard arguments.
+    /// </summary>
     [Test]
     public async Task InvokeAsyncArgumentsTest()
     {

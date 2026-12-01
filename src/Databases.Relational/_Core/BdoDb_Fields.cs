@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
@@ -148,7 +148,7 @@ namespace BindOpen.Databases
         /// Updates the specified field as script.
         /// </summary>
         /// <param name="field">The field to consider.</param>
-        /// <param name="script">The script to consider.</param>
+        /// <param name="exp">The expression.</param>
         public static IDbField AsExpression(
             this IDbField field,
             IBdoExpression exp)
@@ -166,7 +166,7 @@ namespace BindOpen.Databases
         /// Creates a new instance of the DbField class.
         /// </summary>
         /// <param name="name">The name to consider.</param>
-        /// <param name="script">The script to consider.</param>
+        /// <param name="exp">The expression.</param>
         public static IDbField FieldAsScript(
             string name,
             IBdoExpression exp)
@@ -179,7 +179,7 @@ namespace BindOpen.Databases
         /// </summary>
         /// <param name="name">The name to consider.</param>
         /// <param name="table">The data table to consider.</param>
-        /// <param name="script">The script to consider.</param>
+        /// <param name="exp">The expression.</param>
         public static IDbField FieldAsScript(
             string name,
             IDbTable table,
@@ -194,7 +194,7 @@ namespace BindOpen.Databases
         /// Creates a new instance of the DbField class.
         /// </summary>
         /// <param name="expr">The expression to consider.</param>
-        /// <param name="script">The script to consider.</param>
+        /// <param name="exp">The expression.</param>
         public static IDbField FieldAsScript<T>(
             Expression<Func<T, object>> expr,
             IBdoExpression exp) where T : class
@@ -207,7 +207,7 @@ namespace BindOpen.Databases
         /// </summary>
         /// <param name="expr">The expression to consider.</param>
         /// <param name="table">The data table to consider.</param>
-        /// <param name="script">The script to consider.</param>
+        /// <param name="exp">The expression.</param>
         public static IDbField FieldAsScript<T>(
             Expression<Func<T, object>> expr,
             IDbTable table,

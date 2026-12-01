@@ -1,7 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -24,4 +23,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         IDbQueryFromClause AddStatements(params IDbQueryFromStatement[] statements);
     }
-}

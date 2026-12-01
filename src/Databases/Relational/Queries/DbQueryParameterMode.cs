@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This enumeration lists all the possible modes of query parameter.
     /// </summary>
@@ -20,4 +19,3 @@
         /// </summary>
         ValueInjected
     }
-}

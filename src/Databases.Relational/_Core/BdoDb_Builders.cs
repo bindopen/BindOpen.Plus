@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Meta;
 using BindOpen.Databases.Relational.Builders;
 using BindOpen.Scoping;
@@ -15,6 +15,9 @@ namespace BindOpen.Databases
         /// </summary>
         public static string __DbBuilderToken = "$DB_QUERYBUILDER";
 
+        /// <summary>Adds a database builder.</summary>
+        /// <param name="metaSet">The metadata set.</param>
+        /// <param name="builder">The builder.</param>
         public static IBdoMetaSet AddDbBuilder(
             this IBdoMetaSet metaSet,
             IDbQueryBuilder builder)
@@ -24,6 +27,11 @@ namespace BindOpen.Databases
             return metaSet;
         }
 
+        /// <summary>
+        /// Creates and registers a new data query builder.
+        /// </summary>
+        /// <param name="metaSet">The metadata set.</param>
+        /// <param name="scope">The scope.</param>
         public static IBdoMetaSet AddDbBuilder<T>(this IBdoMetaSet metaSet, IBdoScope scope)
             where T : IDbQueryBuilder, new()
         {
@@ -34,7 +42,7 @@ namespace BindOpen.Databases
         /// <summary>
         /// Gets the database query builder in the specified script variable set.
         /// </summary>
-        /// <param name="varSet">The script variable set to consider.</param>
+        /// <param name="metaSet">The metadata set.</param>
         /// <returns></returns>
         public static IDbQueryBuilder GetDbQueryBuilder(this IBdoMetaSet metaSet)
         {

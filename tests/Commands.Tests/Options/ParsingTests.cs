@@ -4,14 +4,23 @@ using System.Linq;
 
 namespace BindOpen.Commands;
 
+/// <summary>
+/// Tests the parsing of arguments.
+/// </summary>
 [TestFixture]
 public class ParsingTests
 {
+    /// <summary>
+    /// One-time setup for the fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with a null command line.
+    /// </summary>
     [Test]
     public void GetArgumentsNullTest()
     {
@@ -20,6 +29,9 @@ public class ParsingTests
         Assert.That(parameters1?.Any() == false, "Bad argument creation");
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with an empty command line.
+    /// </summary>
     [Test]
     public void GetArgumentsEmptyTest()
     {
@@ -28,6 +40,9 @@ public class ParsingTests
         Assert.That(parameters2?.Any() == false, "Bad argument creation");
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with a standard command line.
+    /// </summary>
     [Test]
     public void GetArgumentsTest()
     {
@@ -44,6 +59,9 @@ public class ParsingTests
             && parameters3[5] == "--help", "Bad argument creation");
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method with a bad label spec.
+    /// </summary>
     [Test]
     public void ParseArgumentsWithBadLabelSpecTest()
     {
@@ -56,6 +74,9 @@ public class ParsingTests
         Assert.That(parameters?.Count == 1, "Bad argument parsing");
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method without a spec.
+    /// </summary>
     [Test]
     public void ParseArgumentsWithoutSpecTest()
     {
@@ -68,6 +89,9 @@ public class ParsingTests
         Assert.That(parameters?.Count == 4, "Bad argument parsing");
     }
 
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method with a standard command line.
+    /// </summary>
     [Test]
     public void ParseArgumentsTest()
     {

@@ -3,8 +3,7 @@ using BindOpen.Data.Objects;
 using System;
 using System.Collections.Generic;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -183,9 +182,11 @@ namespace BindOpen.Databases.Relational
         List<IDbQueryUnionClause> UnionClauses { get; set; }
 
         /// <summary>
-        /// 
+        /// Creates a union clause from the specified query.
         /// </summary>
-        /// <param name="unionClause">The union clause to consider.</param>
+        /// <param name="kind">The kind of the union.</param>
+        /// <param name="query">The query to consider.</param>
+        /// <returns>Returns the single query.</returns>
         IDbSingleQuery Union(DbQueryUnionKind kind, IDbSingleQuery query);
 
         // Where -------------------------------------
@@ -267,4 +268,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         IDbSingleQuery Having(Func<IDbSingleQuery, IBdoExpression> initializer);
     }
-}

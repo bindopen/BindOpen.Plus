@@ -1,8 +1,7 @@
 ﻿using BindOpen.Databases.Connectors;
 using BindOpen.Scoping;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// 
     /// </summary>
@@ -10,6 +9,9 @@ namespace BindOpen.Databases
         where TConnector : class, IBdoDbConnector
         where TModel : class, IBdoDbModel
     {
+        /// <summary>
+        /// The connector of this instance.
+        /// </summary>
         new TConnector Connector { get; set; }
 
         /// <summary>
@@ -17,6 +19,10 @@ namespace BindOpen.Databases
         /// </summary>
         TModel Model { get; }
 
+        /// <summary>
+        /// Sets the scope of this instance.
+        /// </summary>
+        /// <param name="scope">The scope to consider.</param>
+        /// <returns>Returns the repository.</returns>
         ITBdoDbRepository<TConnector, TModel> WithScope(IBdoScope scope);
     }
-}

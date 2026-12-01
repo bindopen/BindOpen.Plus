@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data;
 
-namespace BindOpen.Messages.Contacts
-{
+namespace BindOpen.Messages.Contacts;
     /// <summary>
     /// Represents a contact (recipient) for a message.
     /// </summary>
@@ -48,4 +47,3 @@ namespace BindOpen.Messages.Contacts
         /// </summary>
         public string Key() => Identifier;
     }
-}

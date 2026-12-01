@@ -1,7 +1,6 @@
 ﻿using BindOpen.Bpm.Activities;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -24,4 +23,3 @@ namespace BindOpen.Bpm
                 return ActivityKinds.None;
         }
     }
-}

@@ -2,8 +2,7 @@
 using Bogus;
 using NUnit.Framework;
 
-namespace BindOpen.Bpm.Tests
-{
+namespace BindOpen.Bpm.Tests;
     /// <summary>
     /// This class provides a fake task for tests.
     /// </summary>
@@ -50,4 +49,3 @@ namespace BindOpen.Bpm.Tests
             Assert.That(task.StringValue == reference.stringValue, "Bad task - String value");
         }
     }
-}

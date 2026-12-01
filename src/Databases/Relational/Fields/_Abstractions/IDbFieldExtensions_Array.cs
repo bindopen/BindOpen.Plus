@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Linq;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the extension for database field array.
     /// </summary>
@@ -44,4 +43,3 @@ namespace BindOpen.Databases.Relational
             return fieldsList.ToArray();
         }
     }
-}

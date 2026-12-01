@@ -2,8 +2,7 @@
 using BindOpen.Data.Meta;
 using BindOpen.Scoping.Script;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents an activity factory.
     /// </summary>
@@ -65,4 +64,3 @@ namespace BindOpen.Bpm
             return parent.Func<IBdoMetaData>("variable", name);
         }
     }
-}

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Bpm.Activities
-{
+﻿namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -25,4 +24,3 @@
             return seq;
         }
     }
-}

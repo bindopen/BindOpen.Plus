@@ -7,8 +7,7 @@ using BindOpen.Scoping.Connectors;
 using Npgsql;
 using System.Data;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class represents a OleDb database connector.
     /// </summary>
@@ -41,6 +40,11 @@ namespace BindOpen.Databases.Connectors
 
         #region BdoDbConnector
 
+        /// <summary>
+        /// Creates a new database connection.
+        /// </summary>
+        /// <param name="log">The log to consider.</param>
+        /// <returns>Returns the database connection.</returns>
         public override IBdoConnection NewConnection(IBdoLog log = null)
         {
             throw new System.NotImplementedException();
@@ -77,4 +81,3 @@ namespace BindOpen.Databases.Connectors
 
         #endregion
     }
-}

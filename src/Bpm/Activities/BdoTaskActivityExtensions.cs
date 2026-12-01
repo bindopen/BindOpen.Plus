@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Scoping;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -26,4 +25,3 @@ namespace BindOpen.Bpm.Activities
         }
 
     }
-}

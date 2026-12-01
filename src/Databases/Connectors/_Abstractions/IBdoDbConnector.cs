@@ -1,7 +1,6 @@
 ﻿using BindOpen.Scoping.Connectors;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class defines a database connector.
     /// </summary>
@@ -50,4 +49,3 @@ namespace BindOpen.Databases.Connectors
 
         #endregion
     }
-}

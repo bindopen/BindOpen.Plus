@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using System.Collections.Generic;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents a Api script clause.
     /// </summary>
@@ -18,4 +17,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public IDbApiFilterDefinition FilterDefinition { get; set; }
     }
-}

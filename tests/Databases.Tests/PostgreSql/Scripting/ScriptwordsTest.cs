@@ -6,8 +6,7 @@ using BindOpen.Plus.Databases.Tests;
 using NUnit.Framework;
 using System;
 
-namespace BindOpen.Databases.PostgreSql.Scripting
-{
+namespace BindOpen.Databases.PostgreSql.Scripting;
     [TestFixture]
     public class ScriptwordsTest
     {
@@ -220,4 +219,3 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
     }
-}

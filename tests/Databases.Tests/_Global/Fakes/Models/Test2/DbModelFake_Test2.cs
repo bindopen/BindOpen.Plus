@@ -1,8 +1,7 @@
 ﻿using BindOpen.Databases.Relational;
 using BindOpen.Databases.Tests.Fakes.Test2;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a test database model.
     /// </summary>
@@ -103,4 +102,3 @@ namespace BindOpen.Databases.Tests.Fakes
                     (q => q.CountryId, q => q.CountryId));
         }
     }
-}

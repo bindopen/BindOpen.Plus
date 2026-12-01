@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Objects;
 using BindOpen.Databases.Exceptions;
@@ -43,6 +43,7 @@ namespace BindOpen.Databases.Relational
         /// 
         /// </summary>
         /// <param name="name"></param>
+        /// <param name="alias">The alias.</param>
         /// <returns></returns>
         public IDbTable Table(string name, string alias = null)
         {
@@ -60,7 +61,7 @@ namespace BindOpen.Databases.Relational
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="name"></param>
+        /// <param name="alias">The alias.</param>
         /// <returns></returns>
         public IDbTable Table<T>(string alias = null)
         {
@@ -148,7 +149,6 @@ namespace BindOpen.Databases.Relational
         /// 
         /// </summary>
         /// <typeparam name="T"></typeparam>
-        /// <param name="name"></param>
         /// <param name="table"></param>
         /// <param name="expressions"></param>
         /// <returns></returns>
@@ -186,7 +186,6 @@ namespace BindOpen.Databases.Relational
         /// 
         /// </summary>
         /// <typeparam name="T"></typeparam>
-        /// <param name="name"></param>
         /// <param name="expressions"></param>
         /// <returns></returns>
         public IBdoDbRelationalModelBuilder AddTable<T>(params Expression<Func<T, object>>[] expressions) where T : class

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -8,4 +7,3 @@
         IDbQueryStatement
     {
     }
-}

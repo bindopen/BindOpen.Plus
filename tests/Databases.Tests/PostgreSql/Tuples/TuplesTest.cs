@@ -5,8 +5,7 @@ using BindOpen.Databases.Tests.Fakes;
 using BindOpen.Plus.Databases.Tests;
 using NUnit.Framework;
 
-namespace BindOpen.Databases.PostgreSql.Tuples
-{
+namespace BindOpen.Databases.PostgreSql.Tuples;
     [TestFixture]
     public class TuplesTest
     {
@@ -34,4 +33,3 @@ namespace BindOpen.Databases.PostgreSql.Tuples
             Assert.That(tuple.Fields.Count == 3, "Bad script interpretation");
         }
     }
-}

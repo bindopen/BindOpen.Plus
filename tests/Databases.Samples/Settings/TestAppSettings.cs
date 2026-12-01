@@ -2,8 +2,7 @@
 using BindOpen.Application.Settings;
 using System.Collections.Generic;
 
-namespace Samples.SampleA.Settings
-{
+namespace Samples.SampleA.Settings;
     /// <summary>
     /// This class represents a test application settings.
     /// </summary>
@@ -45,4 +44,3 @@ namespace Samples.SampleA.Settings
 
         #endregion
     }
-}

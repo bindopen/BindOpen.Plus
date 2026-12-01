@@ -3,8 +3,7 @@ using BindOpen.Data.Meta;
 using BindOpen.Logging;
 using BindOpen.Scoping;
 
-namespace BindOpen.Databases.Relational.Builders
-{
+namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This class represents a builder of database query.
     /// </summary>
@@ -26,4 +25,3 @@ namespace BindOpen.Databases.Relational.Builders
             IBdoMetaSet varSet = null,
             IBdoLog log = null);
     }
-}

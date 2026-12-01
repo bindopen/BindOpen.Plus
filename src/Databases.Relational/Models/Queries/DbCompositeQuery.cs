@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Linq;
 
 namespace BindOpen.Databases.Relational
@@ -25,6 +25,7 @@ namespace BindOpen.Databases.Relational
         /// Instantiates a new instance of the DbCTEQuery class.
         /// </summary>
         /// <param name="kind">The kind to consider.</param>
+        /// <param name="table">The table.</param>
         public DbCompositeQuery(
             DbQueryKind kind,
             IDbTable table) : base(kind, table)

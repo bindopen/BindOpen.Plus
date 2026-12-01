@@ -5,8 +5,7 @@ using BindOpen.Logging;
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 
-namespace BindOpen.Bpm.Jobs
-{
+namespace BindOpen.Bpm.Jobs;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -119,4 +118,3 @@ namespace BindOpen.Bpm.Jobs
 
         #endregion
     }
-}

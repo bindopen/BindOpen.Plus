@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Databases.Exceptions
-{
+namespace BindOpen.Databases.Exceptions;
     /// <summary>
     /// This class represents a database model expcetion.
     /// </summary>
@@ -23,4 +22,3 @@ namespace BindOpen.Databases.Exceptions
 
         #endregion
     }
-}

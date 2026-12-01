@@ -4,8 +4,7 @@ using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
 using BindOpen.Logging;
 
-namespace BindOpen.Bpm.Jobs
-{
+namespace BindOpen.Bpm.Jobs;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -94,4 +93,3 @@ namespace BindOpen.Bpm.Jobs
 
         #endregion
     }
-}

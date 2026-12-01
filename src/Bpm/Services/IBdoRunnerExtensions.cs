@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data.Meta;
 
-namespace BindOpen.Bpm.Services
-{
+namespace BindOpen.Bpm.Services;
     /// <summary>
     /// This class represents a activity kind extension.
     /// </summary>
@@ -26,4 +25,3 @@ namespace BindOpen.Bpm.Services
             return obj;
         }
     }
-}

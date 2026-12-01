@@ -1,4 +1,4 @@
-﻿using BindOpen.Databases.Relational;
+using BindOpen.Databases.Relational;
 
 namespace BindOpen.Databases
 {
@@ -29,7 +29,6 @@ namespace BindOpen.Databases
         /// Creates a new Upsert basic database query.
         /// </summary>
         /// <param name="table">The table to consider.</param>
-        /// <param name="selectQuery">The select query to consider.</param>
         /// <returns>Returns a new Upsert basic database query</returns>
         public static IDbCompositeQuery Upsert(
             IDbTable table)

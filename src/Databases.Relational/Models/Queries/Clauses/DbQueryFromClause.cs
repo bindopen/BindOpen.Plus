@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Objects;
 using System.Collections.Generic;
 using System.Linq;
@@ -74,7 +74,7 @@ namespace BindOpen.Databases.Relational
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="statememnt"></param>
+        /// <param name="statements">The statements.</param>
         /// <returns></returns>
         public IDbQueryFromClause AddStatements(params IDbQueryFromStatement[] statements)
         {

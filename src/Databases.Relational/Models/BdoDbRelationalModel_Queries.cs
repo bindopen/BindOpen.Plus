@@ -1,4 +1,4 @@
-﻿using BindOpen.Databases.Exceptions;
+using BindOpen.Databases.Exceptions;
 using System;
 using System.Collections.Generic;
 
@@ -164,7 +164,6 @@ namespace BindOpen.Databases.Relational
         /// Adds the specified query.
         /// </summary>
         /// <param name="query">The query to consider.</param>
-        /// <param name="name"></param>
         /// <returns></returns>
         public IBdoDbRelationalModelBuilder AddQuery(IDbQuery query)
             => AddQuery(null, query);

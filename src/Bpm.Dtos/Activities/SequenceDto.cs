@@ -3,8 +3,7 @@ using System.ComponentModel;
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a DTO sequence activity design.
     /// </summary>
@@ -45,4 +44,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

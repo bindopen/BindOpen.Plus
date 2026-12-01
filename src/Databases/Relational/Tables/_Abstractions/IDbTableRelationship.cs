@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the table relationship.
     /// </summary>
@@ -23,4 +22,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public ITBdoDictionary<string> FieldMappingDictionary { get; set; }
     }
-}

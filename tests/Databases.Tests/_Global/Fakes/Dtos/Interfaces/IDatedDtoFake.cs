@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using System;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This interface defines dated DTO.
     /// </summary>
@@ -22,4 +21,3 @@ namespace BindOpen.Databases.Tests.Fakes
 
         #endregion
     }
-}

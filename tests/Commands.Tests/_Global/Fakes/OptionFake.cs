@@ -15,17 +15,29 @@ public class OptionFake
 
     #region Properties
 
+    /// <summary>
+    /// Gets or sets the help value.
+    /// </summary>
     [BdoProperty("help")]
     public bool Help { get; set; }
 
+    /// <summary>
+    /// Gets or sets the version value.
+    /// </summary>
     [BdoProperty("version")]
     public string Version { get; set; }
 
+    /// <summary>
+    /// Gets or sets the input value.
+    /// </summary>
     [BdoProperty("input")]
     public int? Input { get; set; }
 
     #endregion
 
+    /// <summary>
+    /// Initializes a new instance of the <see cref="OptionFake"/> class.
+    /// </summary>
     public OptionFake()
     {
     }

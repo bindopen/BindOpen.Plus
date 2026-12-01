@@ -1,4 +1,4 @@
-﻿using BindOpen.Data.Meta;
+using BindOpen.Data.Meta;
 using BindOpen.Databases.Relational;
 using BindOpen.Databases.Relational.Builders;
 using BindOpen.Logging;
@@ -28,8 +28,6 @@ namespace BindOpen.Databases.Connectors
         /// Instantiates a new instance of the DatabaseConnector class.
         /// </summary>
         /// <param name="kind">The database kind of this instance.</param>
-        /// <param name="name">The name of this instance.</param>
-        /// <param name="connectionString">The connection string to consider.</param>
         protected BdoDbRelationalConnector(BdoDbConnectorKind kind) : base(kind)
         {
         }
@@ -73,6 +71,12 @@ namespace BindOpen.Databases.Connectors
             return sqlText;
         }
 
+        /// <summary>Creates a command.</summary>
+        /// <param name="query">The query.</param>
+        /// <param name="parameterMode">The parameterMode.</param>
+        /// <param name="parameterSet">The parameterSet.</param>
+        /// <param name="varSet">The varSet.</param>
+        /// <param name="log">The log.</param>
         public abstract IDbCommand CreateCommand(
             IDbQuery query,
             DbQueryParameterMode parameterMode,

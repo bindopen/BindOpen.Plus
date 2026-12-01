@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Messages.Contacts;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class extends BindOpenHost.
     /// </summary>
@@ -77,4 +76,3 @@ namespace BindOpen.Messages
             return BdoData.New<BdoMessage>();
         }
     }
-}

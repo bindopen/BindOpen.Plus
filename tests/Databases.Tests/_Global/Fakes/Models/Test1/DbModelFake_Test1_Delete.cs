@@ -3,8 +3,7 @@ using BindOpen.Data.Objects;
 using BindOpen.Databases.Relational;
 using BindOpen.Databases.Tests.Fakes.Test1;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a test database model.
     /// </summary>
@@ -165,4 +164,3 @@ namespace BindOpen.Databases.Tests.Fakes
             return query;
         }
     }
-}

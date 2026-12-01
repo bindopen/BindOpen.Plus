@@ -2,8 +2,7 @@
 using BindOpen.Scoping;
 using BindOpen.Scoping.Script;
 
-namespace BindOpen.Bpm.Tests
-{
+namespace BindOpen.Bpm.Tests;
     /// <summary>
     /// This class provides the global test data.
     /// </summary>
@@ -63,5 +62,3 @@ namespace BindOpen.Bpm.Tests
             }
         }
     }
-
-}

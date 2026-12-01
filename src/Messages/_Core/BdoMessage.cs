@@ -5,8 +5,7 @@ using BindOpen.Scoping.Entities;
 using System;
 using System.Collections.Generic;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the message.
     /// </summary>
@@ -68,4 +67,3 @@ namespace BindOpen.Messages
         /// </summary>
         public IBdoMetaSet Detail { get; set; }
     }
-}

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Messages.Contacts
-{
+﻿namespace BindOpen.Messages.Contacts;
     /// <summary>
     /// This class represents the delivery method for a message send request.
     /// </summary>
@@ -47,4 +46,3 @@
             return obj;
         }
     }
-}

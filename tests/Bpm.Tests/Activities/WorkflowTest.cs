@@ -8,8 +8,7 @@ using BindOpen.Bpm.Tests;
 using NUnit.Framework;
 using System.Threading;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class provides tests for the workflow.
     /// </summary>
@@ -59,4 +58,3 @@ namespace BindOpen.Bpm.Activities
         {
         }
     }
-}

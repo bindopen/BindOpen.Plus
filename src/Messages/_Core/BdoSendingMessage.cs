@@ -1,8 +1,7 @@
 ﻿using BindOpen.Messages.Contacts;
 using System.Collections.Generic;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the message.
     /// </summary>
@@ -52,4 +51,3 @@ namespace BindOpen.Messages
         /// </summary>
         public BdoSendingMessage() { }
     }
-}

@@ -3,8 +3,7 @@ using BindOpen.Databases.Relational;
 using BindOpen.Logging;
 using System.Data;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class defines a database connector.
     /// </summary>
@@ -26,6 +25,15 @@ namespace BindOpen.Databases.Connectors
             IBdoMetaSet varSet = null,
             IBdoLog log = null);
 
+        /// <summary>
+        /// Creates a command from the specified query.
+        /// </summary>
+        /// <param name="query">The query to consider.</param>
+        /// <param name="parameterMode">Indicates whether parameters are replaced.</param>
+        /// <param name="parameterSet">The parameter set to consider.</param>
+        /// <param name="varSet">The script variable set to consider.</param>
+        /// <param name="log">The log to consider.</param>
+        /// <returns>Returns the database command.</returns>
         IDbCommand CreateCommand(
             IDbQuery query,
             DbQueryParameterMode parameterMode,
@@ -33,4 +41,3 @@ namespace BindOpen.Databases.Connectors
             IBdoMetaSet varSet = null,
             IBdoLog log = null);
     }
-}

@@ -3,8 +3,7 @@ using BindOpen.Data;
 using NUnit.Framework;
 using System.IO;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     [TestFixture]
     public class IOWorkflowJsonTest
     {
@@ -39,4 +38,3 @@ namespace BindOpen.Bpm.Activities
             BdoWorkflowFaker.AssertFake(_workflow, workflow);
         }
     }
-}

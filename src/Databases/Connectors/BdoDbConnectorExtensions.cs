@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Connectors
-{
+﻿namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class represents a BindOpen scope extension.
     /// </summary>
@@ -8,6 +7,7 @@
         /// <summary>
         /// Updates the connection string with the specified string.
         /// </summary>
+        /// <param name="connector">The connector to consider.</param>
         /// <param name="connectionString">The connection string to consider.</param>
         public static T WithConnectionString<T>(T connector, string connectionString = null)
             where T : IBdoDbConnector
@@ -25,4 +25,3 @@
             return connector;
         }
     }
-}

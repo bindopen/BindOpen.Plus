@@ -1,7 +1,6 @@
 ﻿using NUnit.Framework;
 
-namespace BindOpen.Plus.Databases.Tests
-{
+namespace BindOpen.Plus.Databases.Tests;
     /// <summary>
     /// This class set the global settings up.
     /// </summary>
@@ -16,4 +15,3 @@ namespace BindOpen.Plus.Databases.Tests
             var _ = GlobalVariables.Scope;
         }
     }
-}

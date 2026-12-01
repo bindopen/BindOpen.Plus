@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Commands</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Commands.BdoCommands">
+            <summary>
+            This class represents a option factory.
+            </summary>
+            <summary>
+            This class represents a option factory.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.GetHelpText``1(BindOpen.Scoping.IBdoScope,BindOpen.Commands.IOption)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="scope"></param>
+            <param name="option"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.GetHelpText(BindOpen.Scoping.IBdoScope,BindOpen.Commands.IOption)">
+            <summary>
+            
+            </summary>
+            <param name="scope"></param>
+            <param name="option"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.LabelFormats,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="format">The label format to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.DataValueTypes,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="valueType">The data value type to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.RequirementLevels,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="requirementLevel">The requirement level to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.LabelFormats,BindOpen.Data.RequirementLevels,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="format">The label format to consider.</param>
+            <param name="requirementLevel">The requirement level to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.DataValueTypes,BindOpen.Data.RequirementLevels,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="valueType">The data value type to consider.</param>
+            <param name="requirementLevel">The requirement level to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.LabelFormats,BindOpen.Data.DataValueTypes,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="format">The label format to consider.</param>
+            <param name="valueType">The data value type to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.LabelFormats,BindOpen.Data.DataValueTypes,BindOpen.Data.RequirementLevels,System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="format">The label format to consider.</param>
+            <param name="valueType">The data value type to consider.</param>
+            <param name="requirementLevel">The requirement level to consider.</param>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Data.RequirementLevels,System.String,BindOpen.Commands.IOption[])">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="requirementLevel">The requirement level to consider.</param>
+            <param name="name">The name of the option to add.</param>
+            <param name="children">The child options to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(System.String,BindOpen.Commands.IOption[])">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="name">The name of the option to add.</param>
+            <param name="children">The child options to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOption(BindOpen.Commands.IOption[])">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="children">The child options to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOptionFrom``2(System.String)">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+            <param name="name">The name of the option to add.</param>
+        </member>
+        <member name="M:BindOpen.Commands.BdoCommands.NewOptionFrom``1">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.IOptionHelpGenerator">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.IOptionHelpGenerator.GetHelpText(BindOpen.Commands.IOption,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="option"></param>
+            <param name="uiCulture"></param>
+            <returns></returns>
+        </member>
+        <member name="T:BindOpen.Commands.StandardOptionHelpGenerator">
+            <summary>
+            This class represents a option specification set.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.StandardOptionHelpGenerator.Scope">
+            <summary>
+            Gets or sets the scope to use.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.StandardOptionHelpGenerator.#ctor">
+            <summary>
+            Instantiates a new instance of the HelpGenerator class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.StandardOptionHelpGenerator.GetHelpText(BindOpen.Commands.IOption,System.String)">
+            <summary>
+            Gets the help text.
+            </summary>
+            <param name="option">The option to consider.</param>
+            <param name="uiCulture">The UI culture to consider.</param>
+            <returns>Returns the help text.</returns>
+        </member>
+        <member name="T:BindOpen.Commands.IOption">
+            <summary>
+            This interface represents an option specification.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.IOption.Executions">
+            <summary>
+            Gets or sets the option executions.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.IOptionExtensions">
+            <summary>
+            This class contains the IOption extension methods.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.IOptionExtensions.Execute``1(``0,System.Action)">
+            <summary>
+            Executes the specified action.
+            </summary>
+            <param name="option">The option to consider.</param>
+            <param name="action">The action to execute.</param>
+            <returns>Returns the option.</returns>
+        </member>
+        <member name="M:BindOpen.Commands.IOptionExtensions.Execute``1(``0,System.Predicate{BindOpen.Data.Meta.IBdoMetaData},System.Action)">
+            <summary>
+            Executes the specified action when the specified predicate matches.
+            </summary>
+            <param name="option">The option to consider.</param>
+            <param name="predicate">The predicate to consider.</param>
+            <param name="action">The action to execute.</param>
+            <returns>Returns the option.</returns>
+        </member>
+        <member name="M:BindOpen.Commands.IOptionExtensions.Execute``1(``0,BindOpen.Scoping.IBdoScope,BindOpen.Data.Objects.IBdoExpression,System.Action,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Executes the specified action when the expression evaluation matches.
+            </summary>
+            <param name="option">The option to consider.</param>
+            <param name="scope">The scope to consider.</param>
+            <param name="expression">The expression to evaluate.</param>
+            <param name="action">The action to execute.</param>
+            <param name="varSet">The variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the option.</returns>
+        </member>
+        <member name="T:BindOpen.Commands.IParameter">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.IParameterSet">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.Option">
+            <summary>
+            This class represents an option specification.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Option.#ctor">
+            <summary>
+            Instantiates a new instance of the OptionSpec class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Option.Executions">
+            <summary>
+            Gets or sets the option executions.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.ArgumentHelper">
+            <summary>
+            This class represents a option parser.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ArgumentHelper.GetArguments(System.String)">
+            <summary>
+            Retrieves the arguments from the specified command line.
+            </summary>
+            <param name="commandLine">The command line to consider.</param>
+            <returns>Returns the split arguments.</returns>
+        </member>
+        <member name="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Retrieves the arguments from the specified argument string values.
+            </summary>
+            <param name="scope">The scope to consider.</param>
+            <param name="arguments">The argument string values to consider.</param>
+            <param name="optionRoot">The option specification set to consider.</param>
+            <param name="checkArguments">Indicates whether the arguments have to be checked.</param>
+            <param name="varSet">The variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the log of argument building.</returns>
+        </member>
+        <member name="M:BindOpen.Commands.ArgumentHelper.IsArgumentMarching(BindOpen.Commands.IOption,System.String)">
+            <summary>
+            Indicates whether the specified argument matches with this instance.
+            </summary>
+            <param name="spec">The specification to consider.</param>
+            <param name="arg">The argument to consider.</param>
+            <returns>Returns True if the specified matches this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Commands.ArgumentHelper.IsArgumentMarching(System.String,BindOpen.Commands.IOption,System.Int32@)">
+            <summary>
+            Indicates whether the specified argument matches with this instance.
+            </summary>
+            <param name="option">The specification to consider.</param>
+            <param name="arg">The argument to consider.</param>
+            <param name="aliasIndex">The alias index to consider. -2 not found. -1 Name matches. otherwise the index of matched alias.</param>
+            <returns>Returns True if the specified matches this instance.</returns>
+        </member>
+        <member name="T:BindOpen.Commands.Parameter">
+            <summary>
+            This class represents a option set.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Parameter.#ctor">
+            <summary>
+            Instantiates a new instance of the Option class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.ParameterHelper">
+            <summary>
+            This class represents the application argument parser.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParameterHelper.Invoke``1(``0)">
+            <summary>
+            Executes the specified action if the specified value is true.
+            </summary>
+            <param key="value">The value to consider.</param>
+            <param key="action">The action to consider.</param>
+        </member>
+        <member name="T:BindOpen.Commands.ParameterSet">
+            <summary>
+            This class represents a option set.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParameterSet.#ctor">
+            <summary>
+            Instantiates a new instance of the OptionSet class.
+            </summary>
+        </member>
+    </members>
+</doc>

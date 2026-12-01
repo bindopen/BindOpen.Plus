@@ -7,8 +7,7 @@ using Microsoft.Extensions.Hosting;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BindOpen.Bpm.Services
-{
+namespace BindOpen.Bpm.Services;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -49,4 +48,3 @@ namespace BindOpen.Bpm.Services
 
         #endregion
     }
-}

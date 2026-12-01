@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     public partial interface IBdoDbRelationalModel
     {
         /// <summary>
@@ -13,10 +12,11 @@ namespace BindOpen.Databases.Relational
         IDbTableModel TableModel(string name);
 
         /// <summary>
-        /// 
+        /// Gets the table with the specified name.
         /// </summary>
-        /// <param name="name"></param>
-        /// <returns></returns>
+        /// <param name="name">The name of the table.</param>
+        /// <param name="alias">The alias of the table.</param>
+        /// <returns>Returns the table.</returns>
         IDbTable Table(string name, string alias = null);
 
         /// <summary>
@@ -53,4 +53,3 @@ namespace BindOpen.Databases.Relational
             DbQueryJoinKind kind,
             string table1Alias = null, string table2Alias = null);
     }
-}

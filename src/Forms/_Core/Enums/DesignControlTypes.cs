@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Forms
-{
+namespace BindOpen.Forms;
 
     /// <summary>
     /// This enumeration lists all the possible design control types.
@@ -58,5 +57,3 @@ namespace BindOpen.Forms
         /// </summary>
         TimeSelector = 11
     }
-
-}

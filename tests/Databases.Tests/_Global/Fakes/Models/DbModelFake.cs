@@ -1,7 +1,6 @@
 ﻿using BindOpen.Databases.Relational;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a BrandManager database model.
     /// </summary>
@@ -16,4 +15,3 @@ namespace BindOpen.Databases.Tests.Fakes
             OnCreating_Test2();
         }
     }
-}
