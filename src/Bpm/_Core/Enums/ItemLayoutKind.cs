@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// Enumeration of possible kinds of workflow item layouts.
     /// </summary>
@@ -68,4 +67,3 @@ namespace BindOpen.Bpm
         /// </summary>
         SequenceLink = 11
     }
-}

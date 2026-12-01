@@ -1,8 +1,7 @@
 ﻿using BindOpen.Messages.Contacts;
 using System.Collections.Generic;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the delivery of a to-send message.
     /// </summary>
@@ -18,6 +17,8 @@ namespace BindOpen.Messages
         /// </summary>
         public List<IBdoContact> To { get; set; }
 
+        /// <summary>
+        /// Initializes a new instance of the <see cref="BdoDeliveryRequest"/> class.
+        /// </summary>
         public BdoDeliveryRequest() { }
     }
-}

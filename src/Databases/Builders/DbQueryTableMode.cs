@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Xml.Serialization;
 
-namespace BindOpen.Databases.Relational.Builders
-{
+namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This enumerates the possible modes of database query table.
     /// </summary>
@@ -25,4 +24,3 @@ namespace BindOpen.Databases.Relational.Builders
         /// </summary>
         AliasAsCompleteName
     }
-}

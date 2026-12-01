@@ -3,17 +3,26 @@ using NUnit.Framework;
 
 namespace BindOpen.Messages.Atom;
 
-[TestFixture, Order(401)]
+/// <summary>
+/// Tests for Atom feed loading and item retrieval.
+/// </summary>
+[TestFixture]
 public class AtomFeedTests
 {
     private string feedUri = SystemData.StorageUri + "news/atom/releases.atom";
 
+    /// <summary>
+    /// Initializes the test fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
     }
 
-    [Test, Order(1)]
+    /// <summary>
+    /// Tests loading an Atom feed from a local file.
+    /// </summary>
+    [Test]
     public void LoadAtomFeedTest_Local()
     {
         var feed = AtomFeedHandler.GetFeed(
@@ -22,12 +31,18 @@ public class AtomFeedTests
             descriptionMaxCharacterNumber: 25);
     }
 
-    [Test, Order(1)]
+    /// <summary>
+    /// Tests loading an Atom feed from a web URL.
+    /// </summary>
+    [Test]
     public void LoadAtomFeedTest_Web()
     {
     }
 
-    [Test, Order(2)]
+    /// <summary>
+    /// Tests getting an Atom feed item.
+    /// </summary>
+    [Test]
     public void GetAtomFeedItemTest()
     {
     }

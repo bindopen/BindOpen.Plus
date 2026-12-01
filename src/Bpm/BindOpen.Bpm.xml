@@ -1,0 +1,1121 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Bpm</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Bpm.Activities.BdoActivity">
+            <summary>
+            This class represents a DTO activity.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivity.Kind">
+            <summary>
+            The kind of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivity.MaximumIndex">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivity.#ctor">
+            <summary>
+            Instantiates a new instance of the ActivityDto class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivity.#ctor(BindOpen.Bpm.ActivityKinds)">
+            <summary>
+            Instantiates a new instance of the ActivityDto class.
+            </summary>
+            <param name="kind">The activity kind to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivity.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoSequence">
+            <summary>
+            This class represents a DTO sequence activity design.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoSequence.SequenceKind">
+            <summary>
+            The sequence kind of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoSequence.Activities">
+            <summary>
+            The activities of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequence.#ctor">
+            <summary>
+            Instantiates a new instance of the SequenceDto class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequence.#ctor(BindOpen.Bpm.SequenceKinds)">
+            <summary>
+            Instantiates a new instance of the SequenceDto class.
+            </summary>
+            <param name="kind">The sequence kind to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequence.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned object.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequence.Clone(System.Boolean)">
+            <summary>
+            Clones this instance.
+            </summary>
+            <param name="isRecursive">Indicates whether the clone operation is recursive.</param>
+            <returns>Returns the cloned object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoSequenceExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequenceExtensions.WithActivities``1(``0,BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            Sets the activities of the given sequence.
+            </summary>
+            <typeparam name="T">The type of the sequence.</typeparam>
+            <param name="activity">The sequence to consider.</param>
+            <param name="activities">The activities to consider.</param>
+            <returns>Returns the sequence with its activities set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequenceExtensions.AddActivities``1(``0,BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            Adds the activities to the given sequence.
+            </summary>
+            <typeparam name="T">The type of the sequence.</typeparam>
+            <param name="activity">The sequence to consider.</param>
+            <param name="activities">The activities to consider.</param>
+            <returns>Returns the sequence with its activities added.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoTaskActivity">
+            <summary>
+            This class represents a task activity design.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoTaskActivity.#ctor">
+            <summary>
+            Instantiates a new instance of the TaskActivityDto class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoTaskActivity.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoTaskActivityExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoTaskActivityExtensions.WithDataType``1(``0,System.String)">
+            <summary>
+            Sets the data type of the given task activity.
+            </summary>
+            <typeparam name="T">The type of the task activity.</typeparam>
+            <param name="dataTyped">The task activity to consider.</param>
+            <param name="definitionUniqueName">The definition unique name to consider.</param>
+            <returns>Returns the task activity with its data type set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoWorkflow">
+            <summary>
+            This class represents a DTO workflow definition.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoWorkflow.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoWorkflow class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoActivity">
+            <summary>
+            This class represents an activity.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoActivity.Kind">
+            <summary>
+            The kind of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoActivity.MaximumIndex">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoActivityExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoActivityExtensions.WithKind``1(``0,BindOpen.Bpm.ActivityKinds)">
+            <summary>
+            Sets the kind of the given activity.
+            </summary>
+            <typeparam name="T">The type of the activity.</typeparam>
+            <param name="obj">The activity to consider.</param>
+            <param name="kind">The activity kind to consider.</param>
+            <returns>Returns the activity with its kind set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoActivityExtensions.WithMaximumIndex``1(``0,System.Single)">
+            <summary>
+            Sets the maximum index of the given activity.
+            </summary>
+            <typeparam name="T">The type of the activity.</typeparam>
+            <param name="obj">The activity to consider.</param>
+            <param name="index">The maximum index to consider.</param>
+            <returns>Returns the activity with its maximum index set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoSequence">
+            <summary>
+            This class represents a sequence activity design.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoSequence.SequenceKind">
+            <summary>
+            The sequence kind of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoSequenceExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoSequenceExtensions.WithParent``1(``0,BindOpen.Bpm.Activities.IBdoSequence)">
+            <summary>
+            Sets the parent of the given sequence.
+            </summary>
+            <typeparam name="T">The type of the sequence.</typeparam>
+            <param name="seq">The sequence to consider.</param>
+            <param name="parent">The parent to consider.</param>
+            <returns>Returns the sequence with its parent set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoTaskActivity">
+            <summary>
+            This class represents a task activity design.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoWorkflow">
+            <summary>
+            This class represents a workflow definition.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoActivityRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Identifier">
+            <summary>
+            The unique identifier of this instance.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.Activities.BdoActivityRunner._state">
+            <summary>
+            The current execution state of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.State">
+            <summary>
+            The current execution state of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Scope">
+            <summary>
+            The scope of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Logger">
+            <summary>
+            The logger of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Loggers">
+            <summary>
+            The loggers of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Activity">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.RuntimeMode">
+            <summary>
+            The execution mode of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.InputDetail">
+            <summary>
+            The input details of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.VariableSet">
+            <summary>
+            The variable set of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.BdoActivityRunner.Parent">
+            <summary>
+            The parent of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivityRunner.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoActivityRunner class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivityRunner.Key">
+            <summary>
+            Returns the unique key of this instance.
+            </summary>
+            <returns>Returns the unique key of this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoActivityRunner.StopAsync(System.Threading.CancellationToken,BindOpen.Logging.ProcessExecutionStatus)">
+            <summary>
+            Stops the activity.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+            <param name="status">The process execution status to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoSequenceRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequenceRunner.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoSequenceRunner class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequenceRunner.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Executes the sequence activity.
+            </summary>
+            <param name="stoppingToken">The cancellation token to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoSequenceRunner.StopAsync(System.Threading.CancellationToken,BindOpen.Logging.ProcessExecutionStatus)">
+            <summary>
+            Stops the sequence activity.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+            <param name="status">The process execution status to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.BdoTaskActivityRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoTaskActivityRunner.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoTaskActivityRunner class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.BdoTaskActivityRunner.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Executes the task activity.
+            </summary>
+            <param name="stoppingToken">The cancellation token to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoActivityRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoActivityRunner.Activity">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoActivityRunner.InputDetail">
+            <summary>
+            Inputs of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.IBdoActivityRunner.RuntimeMode">
+            <summary>
+            The execution mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoActivityRunneryExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoActivityRunneryExtensions.WithActivity``1(``0,BindOpen.Bpm.Activities.IBdoActivity)">
+            <summary>
+            Sets the activity of the given runner.
+            </summary>
+            <typeparam name="T">The type of the runner.</typeparam>
+            <param name="obj">The runner to consider.</param>
+            <param name="activity">The activity to consider.</param>
+            <returns>Returns the runner with its activity set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoActivityRunneryExtensions.WithParent``1(``0,BindOpen.Bpm.Jobs.IBdoJobRunner)">
+            <summary>
+            Sets the parent of the given runner.
+            </summary>
+            <typeparam name="T">The type of the runner.</typeparam>
+            <param name="obj">The runner to consider.</param>
+            <param name="runner">The parent runner to consider.</param>
+            <returns>Returns the runner with its parent set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.IBdoActivityRunneryExtensions.WithInputs``1(``0,BindOpen.Data.Meta.IBdoMetaSet)">
+            <summary>
+            Sets the input details of the given runner.
+            </summary>
+            <typeparam name="T">The type of the runner.</typeparam>
+            <param name="obj">The runner to consider.</param>
+            <param name="inputDetail">The input details to consider.</param>
+            <returns>Returns the runner with its input details set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.IBdoSequenceRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.BdoJob">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Identifier">
+            <summary>
+            The display name of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Name">
+            <summary>
+            The display name of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Title">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Description">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Priority">
+            <summary>
+            Priority of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.IsActive">
+            <summary>
+            Indicates whether this instance is active.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.AgentId">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.ActivityReference">
+            <summary>
+            Agent ID of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Activity">
+            <summary>
+            Agent ID of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.LogReference">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.Log">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJob.InputDetail">
+            <summary>
+            Inputs of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJob.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoJob class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.IBdoJob">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.Priority">
+            <summary>
+            Priority of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.AgentId">
+            <summary>
+            Agent ID of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.ActivityReference">
+            <summary>
+            Log reference of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.Activity">
+            <summary>
+            Log reference of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.LogReference">
+            <summary>
+            Log reference of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.Log">
+            <summary>
+            Log reference of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJob.InputDetail">
+            <summary>
+            Inputs of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.IBdoJobExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithPriority``1(``0,BindOpen.Data.ActionPriorities)">
+            <summary>
+            Sets the priority of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="priority">The priority to consider.</param>
+            <returns>Returns the job with its priority set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithActivity``1(``0,BindOpen.Bpm.Activities.IBdoActivity)">
+            <summary>
+            Sets the activity of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="activity">The activity to consider.</param>
+            <returns>Returns the job with its activity set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithActivityReference``1(``0,BindOpen.Data.IBdoReference)">
+            <summary>
+            Sets the activity reference of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="reference">The activity reference to consider.</param>
+            <returns>Returns the job with its activity reference set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithLog``1(``0,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Sets the log of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the job with its log set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithLogReference``1(``0,BindOpen.Data.IBdoReference)">
+            <summary>
+            Sets the log reference of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="reference">The log reference to consider.</param>
+            <returns>Returns the job with its log reference set.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobExtensions.WithInputs``1(``0,BindOpen.Data.Meta.IBdoMetaSet)">
+            <summary>
+            Sets the input details of the given job.
+            </summary>
+            <typeparam name="T">The type of the job.</typeparam>
+            <param name="obj">The job to consider.</param>
+            <param name="inputDetail">The input details to consider.</param>
+            <returns>Returns the job with its input details set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.BdoJobRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.Identifier">
+            <summary>
+            The unique identifier of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.State">
+            <summary>
+            The current execution state of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.Scope">
+            <summary>
+            The scope of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.Loggers">
+            <summary>
+            The loggers of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.Logger">
+            <summary>
+            The logger of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.Job">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.BdoJobRunner.VariableSet">
+            <summary>
+            The variable set of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoJobRunner class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.Key">
+            <summary>
+            Returns the unique key of this instance.
+            </summary>
+            <returns>Returns the unique key of this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Executes the job.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.RestartAsync(System.Threading.CancellationToken)">
+            <summary>
+            Restarts the job.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.ResumeAsync">
+            <summary>
+            Resumes the job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.PauseAsync">
+            <summary>
+            Pauses the job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.StopAsync(System.Threading.CancellationToken,BindOpen.Logging.ProcessExecutionStatus)">
+            <summary>
+            Stops the job.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+            <param name="status">The process execution status to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.ClearSubscriptions">
+            <summary>
+            Clears all subscriptions of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.Subscribe(BindOpen.Bpm.Activities.IBdoActivityRunner)">
+            <summary>
+            Subscribes the given runner to this instance.
+            </summary>
+            <param name="runner">The runner to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.BdoJobRunner.Unsubscribe(BindOpen.Bpm.Activities.IBdoActivityRunner)">
+            <summary>
+            Unsubscribes the given runner from this instance.
+            </summary>
+            <param name="runner">The runner to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.IBdoJobRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.IBdoJobRunner.Job">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.RestartAsync(System.Threading.CancellationToken)">
+            <summary>
+            Restarts the job.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.ResumeAsync">
+            <summary>
+            Resumes the job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.PauseAsync">
+            <summary>
+            Pauses the job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.Subscribe(BindOpen.Bpm.Activities.IBdoActivityRunner)">
+            <summary>
+            Subscribes the given runner to this instance.
+            </summary>
+            <param name="runner">The runner to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.Unsubscribe(BindOpen.Bpm.Activities.IBdoActivityRunner)">
+            <summary>
+            Unsubscribes the given runner from this instance.
+            </summary>
+            <param name="runner">The runner to consider.</param>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunner.ClearSubscriptions">
+            <summary>
+            Clears all subscriptions of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.IBdoJobRunnerExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.IBdoJobRunnerExtensions.WithJob``1(``0,BindOpen.Bpm.Jobs.IBdoJob)">
+            <summary>
+            Sets the job of the given runner.
+            </summary>
+            <typeparam name="T">The type of the runner.</typeparam>
+            <param name="obj">The runner to consider.</param>
+            <param name="job">The job to consider.</param>
+            <returns>Returns the runner with its job set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.BdoScriptword_Activity">
+            <summary>
+            This class represents a DTO activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScriptword_Activity.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoScriptword_Activity class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.BdoScriptword_Sequence">
+            <summary>
+            This class represents a DTO activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScriptword_Sequence.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoScriptword_SequenceActivity class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.BdoScriptword_Workflow">
+            <summary>
+            This class represents a DTO activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScriptword_Workflow.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoScriptword_Workflow class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.BdoScript_Bpm">
+            <summary>
+            This class represents an activity factory.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScript_Bpm.Activity(BindOpen.Scoping.Script.ITBdoScriptword{BindOpen.Bpm.Activities.IBdoSequence},System.String)">
+            <summary>
+            Adds a new activity to the given parent.
+            </summary>
+            <param name="parent">The parent to consider.</param>
+            <param name="name">The name to consider.</param>
+            <returns>The created activity.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScript_Bpm.Sequence(BindOpen.Scoping.Script.ITBdoScriptword{BindOpen.Bpm.Activities.IBdoSequence},System.String)">
+            <summary>
+            Adds a new sequence to the given parent.
+            </summary>
+            <param name="parent">The parent to consider.</param>
+            <param name="name">The name to consider.</param>
+            <returns>The created sequence.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScript_Bpm.Input(BindOpen.Scoping.Script.ITBdoScriptword{BindOpen.Bpm.Activities.IBdoActivity},System.String)">
+            <summary>
+            Adds a new input to the given activity.
+            </summary>
+            <param name="parent">The parent to consider.</param>
+            <param name="name">The name to consider.</param>
+            <returns>The created input.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScript_Bpm.Output(BindOpen.Scoping.Script.ITBdoScriptword{BindOpen.Bpm.Activities.IBdoActivity},System.String)">
+            <summary>
+            Adds a new output to the given activity.
+            </summary>
+            <param name="parent">The parent to consider.</param>
+            <param name="name">The name to consider.</param>
+            <returns>The created output.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoScript_Bpm.Variable(BindOpen.Scoping.Script.ITBdoScriptword{BindOpen.Bpm.Activities.IBdoActivity},System.String)">
+            <summary>
+            Adds a new variable to the given activity.
+            </summary>
+            <param name="parent">The parent to consider.</param>
+            <param name="name">The name to consider.</param>
+            <returns>The created variable.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Services.IBdoRunner">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Services.IBdoRunner.State">
+            <summary>
+            The current execution state of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Services.IBdoRunner.VariableSet">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Services.IBdoRunner.StopAsync(System.Threading.CancellationToken,BindOpen.Logging.ProcessExecutionStatus)">
+            <summary>
+            Stops the runner.
+            </summary>
+            <param name="cancellationToken">The cancellation token to consider.</param>
+            <param name="status">The process execution status to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Services.IBdoRunnerExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Services.IBdoRunnerExtensions.WithVariableSet``1(``0,BindOpen.Data.Meta.IBdoMetaSet)">
+            <summary>
+            Sets the variable set of the given runner.
+            </summary>
+            <typeparam name="T">The type of the runner.</typeparam>
+            <param name="obj">The runner to consider.</param>
+            <param name="set">The variable set to consider.</param>
+            <returns>Returns the runner with its variable set set.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.ActivityKinds">
+            <summary>
+            This enumeration lists all the activity kinds.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ActivityKinds.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ActivityKinds.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ActivityKinds.Task">
+            <summary>
+            Task.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ActivityKinds.Sequence">
+            <summary>
+            Sequence.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ActivityKinds.Workflow">
+            <summary>
+            Workflow.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.DependencyConditionKinds">
+            <summary>
+            This enumeration lists all the dependency condition kinds.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.DependencyConditionKinds.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.DependencyConditionKinds.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.DependencyConditionKinds.Started">
+            <summary>
+            Started.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.DependencyConditionKinds.Processsed">
+            <summary>
+            Processsed.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.ItemLayoutKind">
+            <summary>
+            Enumeration of possible kinds of workflow item layouts.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.LoopActivity">
+            <summary>
+            Loop activity.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.ParallelActivity">
+            <summary>
+            Parallel activity.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.SequenceActivity">
+            <summary>
+            Sequence activity.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.TaskActivity">
+            <summary>
+            Task activity.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.Workflow">
+            <summary>
+            Workflow.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.WorkflowState">
+            <summary>
+            Workflow state.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.Variable">
+            <summary>
+            Variable.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.ActivityInput">
+            <summary>
+            Workflow activity input.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.ActivityOutput">
+            <summary>
+            Workflow activity output.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.ItemLayoutKind.SequenceLink">
+            <summary>
+            Sequence link.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.JobEngineModes">
+            <summary>
+            This enumeration lists all the possible modes of job engine.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.JobEngineModes.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.JobEngineModes.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.JobEngineModes.Service">
+            <summary>
+            The service mode with check of new jobs to execute.
+            </summary>
+            <remarks>The service mode is the default one.</remarks>
+        </member>
+        <member name="F:BindOpen.Bpm.JobEngineModes.Batch">
+            <summary>
+            The bacth mode
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.PeriodicityEndKinds">
+            <summary>
+            This enumeration lists all the periodicity end kinds.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.PeriodicityEndKinds.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.PeriodicityEndKinds.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.PeriodicityEndKinds.Date">
+            <summary>
+            Date.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.PeriodicityEndKinds.OccurenceNumber">
+            <summary>
+            Number of occurences.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.SequenceKinds">
+            <summary>
+            This enumeration lists all the sequence kinds.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.Any">
+            <summary>
+            Any.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.Standard">
+            <summary>
+            Task.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.Loop">
+            <summary>
+            Sequence.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.Parallel">
+            <summary>
+            Workflow.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.SequenceKinds.ForEach">
+            <summary>
+            ForEach.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.ActivityKindExtensions">
+            <summary>
+            This class represents a activity kind extension.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.ActivityKindExtensions.GetActivityKind(BindOpen.Bpm.Activities.IBdoActivity)">
+            <summary>
+            Gets the activity kind of the specified task.
+            </summary>
+            <param name="activity">The activity to consider.</param>
+            <returns>Returns the activity kind of the specified task.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.BdoBpm">
+            <summary>
+            This class represents an activity factory.
+            </summary>
+            <summary>
+            This class represents an activity factory.
+            </summary>
+            <summary>
+            This class represents an activity factory.
+            </summary>
+            <summary>
+            This class represents an activity factory.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.CreateExecution">
+            <summary>
+            Creates a new job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.Workflow(System.String)">
+            <summary>
+            News a new workflow scriptword.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <returns>The created workflow scriptword.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewWorkflow(System.String,BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            News a new workflow.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="activities">The activities to consider.</param>
+            <returns>The created workflow.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewWorkflow(BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            News a new workflow.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewSequence(System.String,BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            News a new sequence activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewSequence(BindOpen.Bpm.Activities.IBdoActivity[])">
+            <summary>
+            
+            </summary>
+            <param name="activities"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewTaskActivity(System.String,System.String)">
+            <summary>
+            News a new task activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewActivity(BindOpen.Bpm.ActivityKinds,System.String)">
+            <summary>
+            News a new task activity.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewJob(System.String)">
+            <summary>
+            Creates a new job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewRunner(BindOpen.Scoping.IBdoScope,BindOpen.Bpm.Jobs.IBdoJob)">
+            <summary>
+            Creates a new job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewRunner``1(BindOpen.Scoping.IBdoScope,BindOpen.Bpm.Jobs.IBdoJob)">
+            <summary>
+            Creates a new job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.BdoBpm.NewRunner(BindOpen.Bpm.Jobs.IBdoJobRunner,BindOpen.Bpm.Activities.IBdoActivity)">
+            <summary>
+            News a new job.
+            </summary>
+        </member>
+    </members>
+</doc>

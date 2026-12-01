@@ -1,0 +1,3300 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Databases.Relational</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Databases.Relational.Builders.DbQueryBuilder">
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+            <summary>
+            This class represents a builder of database query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryBuilder class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.Builders.DbQueryBuilder.Scope">
+            <summary>
+            The application scope of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.Builders.DbQueryBuilder.Identifier">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetDatabaseName(System.String)">
+            <summary>
+            Gets the database name corresponding to the specified data module name.
+            </summary>
+            <param name="dataModuleName">The data module name to consider.</param>
+            <remarks>If not found, it returns the specified data module name.</remarks>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.UpdateParameterSet(BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Updates the specified parameter set with the specified query.
+            </summary>
+            <param name="parameterSet">The parameter set to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.BuildQuery(BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Builds the SQL text from the specified database query.
+            </summary>
+            <param name="query">The database data query to build.</param>
+            <param name="parameterMode">The display mode of parameters to consider.</param>
+            <param name="parameterSet">The parameter set to consider.</param>
+            <param name="varSet">The interpretation variables to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the built query text.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Query(BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Builds the SQL text of the specified basic query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <param name="parameterSet">The parameter set to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the built query text.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Query(BindOpen.Databases.Relational.IDbCompositeQuery,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Builds the SQL text of the specified merge query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <param name="log">The log to consider.</param>
+            <param name="parameterSet">The parameter set to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <returns>Returns the built query text.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.Dispose(System.Boolean)">
+            <summary>
+            Disposes specifying whether this instance is disposing.
+            </summary>
+            <param name="isDisposing">Indicates whether this instance is disposing</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Count(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLCOUNT.
+            </summary>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Sum(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLSUM.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Average(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLAVG.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Eq(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLEQ.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Diff(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLDIFF.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Gt(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLGT.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Gte(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLGTE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Lt(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLLT.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Lte(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLLTE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_IsNull(System.String)">
+            <summary>
+            Evaluates the script word $SQLISNULL.
+            </summary>
+            <param name="value1"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_In(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLIN.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Exists(System.String)">
+            <summary>
+            Evaluates the script word $SQLEXISTS.
+            </summary>
+            <param name="value">The value to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_ConvertToText(System.String)">
+            <summary>
+            Evaluates the script word $SQLCONVERTTOTEXT.
+            </summary>
+            <param name="value1"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_IfNull(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLISNULL.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_CurrentDate">
+            <summary>
+            Evaluates the script word $SQLGETCURRENTDATE.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_If(System.String,System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLIF.
+            </summary>
+            <param name="condition"></param>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Not(System.Object)">
+            <summary>
+            Evaluates the script word $SQLNOT.
+            </summary>
+            <param name="value1">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Or(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLOR.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_And(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLAND.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Xor(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLXOR.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Text(System.String)">
+            <summary>
+            Evaluates the script word $SQLTEXT.
+            </summary>
+            <param name="value1"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Like(System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLLIKE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Replace(System.String,System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLREPLACE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <param name="value3"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Concat(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLCONCAT.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_StringConcat(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLSTRINGCONCATENATE.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Empty">
+            <summary>
+            Evaluates the script word $SQLEMPTY.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_LCase(System.String)">
+            <summary>
+            Evaluates the script word $SQLLCASE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_UCase(System.String)">
+            <summary>
+            Evaluates the script word $SQLUCASE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_LPad(System.String,System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLLCASE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <param name="charCount">The number of characters to consider.</param>
+            <param name="replaceText">The replacing text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_RPad(System.String,System.String,System.String)">
+            <summary>
+            Evaluates the script word $SQLRCASE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <param name="charCount">The number of characters to consider.</param>
+            <param name="replaceText">The replacing text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_DecodeBase64(System.String)">
+            <summary>
+            Evaluates the script word $SQLDECODE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_EncodeBase64(System.String)">
+            <summary>
+            Evaluates the script word $SQLENCODE.
+            </summary>
+            <param name="text">The text to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Value(System.Object,BindOpen.Data.DataValueTypes)">
+            <summary>
+            Gets the Sql string corresponding to the specified value.
+            </summary>
+            <param name="value">The value to consider.</param>
+            <param name="valueType">The value type to consider.</param>
+            <returns>Returns the Sql string.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Null">
+            <summary>
+            Evaluates the script word $SQLNULL.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Value(System.Object)">
+            <summary>
+            Evaluates the script word $SQLVALUE.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Database(System.String)">
+            <summary>
+            Evaluates the script word %SQLDATABASE.
+            </summary>
+            <param name="name"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Schema(System.String,System.String)">
+            <summary>
+            Evaluates the script word %SQLSCHEMA.
+            </summary>
+            <param name="name"></param>
+            <param name="location"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Table(System.String,System.String)">
+            <summary>
+            Evaluates the script word [%DATABASE->]%TABLE.
+            </summary>
+            <param name="name"></param>
+            <param name="location"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Field(System.String,System.String)">
+            <summary>
+            Evaluates the script word [[%DATABASE->]%TABLE->]%FIELD.
+            </summary>
+            <param name="name"></param>
+            <param name="location"></param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_List(System.Object[])">
+            <summary>
+            Evaluates the script word $SQLLIST.
+            </summary>
+            <param name="parameters">The parameters to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_NewGuid">
+            <summary>
+            Evaluates the script word $SQLNEWGUID.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.Builders.DbQueryBuilder.GetSqlText_Random">
+            <summary>
+            Evaluates the script word $SQLRANDOM.
+            </summary>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.BdoDbRelationalModel">
+            <summary>
+            This class represents a database model.
+            </summary>
+            <summary>
+            This class represents a database model.
+            </summary>
+            <summary>
+            This class represents a database model.
+            </summary>
+            <summary>
+            This class represents a database model.
+            </summary>
+            <summary>
+            This class represents a database model.
+            </summary>
+            <summary>
+            This class represents a database model.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Field(System.String,System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="tableName"></param>
+            <param name="tableAlias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Field``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.String)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="expression"></param>
+            <param name="tableAlias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AllFields(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="tableName"></param>
+            <param name="tableAlias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AllFields``1(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="tableAlias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.DeleteQuery``1(System.String,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Delete advanced database query.
+            </summary>
+            <returns>Returns a new Delete advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.DeleteQuery``1(System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Delete advanced database query.
+            </summary>
+            <returns>Returns a new Delete advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.CreateQuery``1(System.String,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Create advanced database query.
+            </summary>
+            <returns>Returns a new Create basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.CreateQuery``1(System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Create advanced database query.
+            </summary>
+            <returns>Returns a new Create basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.DropQuery``1(System.String,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Drop advanced database query.
+            </summary>
+            <returns>Returns a new Drop advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.DropQuery``1(System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Drop advanced database query.
+            </summary>
+            <returns>Returns a new Drop advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.InsertQuery``1(System.String,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Insert advanced database query.
+            </summary>
+            <returns>Returns a new Insert advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.InsertQuery``1(System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Insert advanced database query.
+            </summary>
+            <returns>Returns a new Insert advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.SelectQuery``1(System.String,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Select advanced database query.
+            </summary>
+            <returns>Returns a new Select advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.SelectQuery``1(System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Select advanced database query.
+            </summary>
+            <returns>Returns a new Select advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.UpdateQuery``1(System.String,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Update advanced database query.
+            </summary>
+            <returns>Returns a new Update advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.UpdateQuery``1(System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Update advanced database query.
+            </summary>
+            <returns>Returns a new Update advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Query(System.String,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="tryMode"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.UseQuery(System.String,System.Func{BindOpen.Databases.Relational.IBdoDbRelationalModel,BindOpen.Databases.Relational.IDbQuery})">
+            <summary>
+            Uses the specified query or creates it if it does not exist.
+            </summary>
+            <param name="name"></param>
+            <param name="initializer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddQuery(BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Adds the specified query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddQuery(System.String,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Adds the specified query.
+            </summary>
+            <param name="name"></param>
+            <param name="query">The query to consider.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.JoinCondition(System.String,System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="table1Alias"></param>
+            <param name="table2Alias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.JoinCondition``2(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="table1Alias"></param>
+            <param name="table2Alias"></param>
+            <typeparam name="T1"></typeparam>
+            <typeparam name="T2"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Relationship(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Relationship``2">
+            <summary>
+            
+            </summary>
+            <typeparam name="T1"></typeparam>
+            <typeparam name="T2"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddRelationship(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbTable,System.ValueTuple{System.String,System.String}[])">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="table1"></param>
+            <param name="table2"></param>
+            <param name="fieldMappings"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddRelationship(BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbTable,System.ValueTuple{System.String,System.String}[])">
+            <summary>
+            
+            </summary>
+            <param name="table1"></param>
+            <param name="table2"></param>
+            <param name="fieldMappings"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddRelationship``2(System.String,System.ValueTuple{System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.Linq.Expressions.Expression{System.Func{``1,System.Object}}}[])">
+            <summary>
+            
+            </summary>
+            <typeparam name="T1"></typeparam>
+            <typeparam name="T2"></typeparam>
+            <param name="name"></param>
+            <param name="mappings"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddRelationship``2(System.ValueTuple{System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.Linq.Expressions.Expression{System.Func{``1,System.Object}}}[])">
+            <summary>
+            Adds a relationship between the two specified types.
+            </summary>
+            <param name="mappings">The mappings to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.TableModel(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Table(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="alias">The alias.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Table``1(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="alias">The alias.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.TableAsJoin(System.String,BindOpen.Databases.Relational.DbQueryJoinKind,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new joined table.
+            </summary>
+            <param name="name"></param>
+            <param name="kind">The kind to consider.</param>
+            <param name="condition">The condition to consider.</param>
+            <returns>Returns a new From statement.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.TableAsJoin``1(BindOpen.Databases.Relational.DbQueryJoinKind,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new joined table.
+            </summary>
+            <param name="kind">The kind to consider.</param>
+            <param name="condition">The condition to consider.</param>
+            <returns>Returns a new From statement.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.TableAsJoin``3(BindOpen.Databases.Relational.DbQueryJoinKind,System.String,System.String)">
+            <summary>
+            Creates a new joined table.
+            </summary>
+            <param name="kind">The kind to consider.</param>
+            <param name="table1Alias">The alias of the table 1 to consider.</param>
+            <param name="table2Alias">The alias of the table 2 to consider.</param>
+            <returns>Returns a new From statement.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddTable(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="table"></param>
+            <param name="fields"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddTable(BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            
+            </summary>
+            <param name="table"></param>
+            <param name="fields"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddTable``1(BindOpen.Databases.Relational.IDbTable,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="table"></param>
+            <param name="expressions"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddTable``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="expressions"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Tuple(System.String,System.ValueTuple{System.String,System.String}[])">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="aliases"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.Tuple(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="alias"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.BdoDbRelationalModel.AddTuple(System.String,BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            
+            </summary>
+            <param name="name"></param>
+            <param name="fields"></param>
+            <returns></returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbField">
+            <summary>
+            This class represents a database data field.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbField.#ctor">
+            <summary>
+            Instantiates a new instance of the DbField class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Name">
+            <summary>Gets the name.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Expression">
+            <summary>
+            The expression of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.IsAll">
+            <summary>
+            Indicates wheteher this instance represents all the fields.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.DataModule">
+            <summary>
+            Data module of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Schema">
+            <summary>
+            Data module of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.DataTable">
+            <summary>
+            Data table of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.DataTableAlias">
+            <summary>
+            Alias of the data table of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Alias">
+            <summary>
+            Alias of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Size">
+            <summary>
+            Size of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Value">
+            <summary>
+            Value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.Query">
+            <summary>
+            Value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.IsKey">
+            <summary>
+            Indicates wheteher this instance is a key.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.IsForeignKey">
+            <summary>
+            Indicates wheteher this instance is a foreign key.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbField.ValueType">
+            <summary>
+            Type of value of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbField.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbField.GetName">
+            <summary>
+            Get the name of this instance that is the alias if there is or the name otherwise.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbField.ToString">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbField.op_Implicit(BindOpen.Databases.Relational.DbField)~System.String">
+            <summary>
+            Returns the data expression string corresponding to this instance.
+            </summary>
+            <param name="field">The field to consider.</param>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbFieldExtensions">
+            <summary>
+            This class contains database field extensions.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbFieldExtensions.AsNull(BindOpen.Databases.Relational.IDbField)">
+            <summary>Converts the field as null.</summary>
+            <param name="field">The field.</param>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbApiClause">
+            <summary>
+            This class represents a Api script expression.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbApiClause.FieldAlias">
+            <summary>
+            The field alias of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbApiClause.Field">
+            <summary>
+            The field of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbApiClause.#ctor">
+            <summary>
+            Creates a new instance of the DbApiClause class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbApiFilterClause">
+            <summary>
+            This class represents a Api script clause.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbApiFilterClause.Operators">
+            <summary>
+            The operators of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbApiFilterClause.FilterDefinition">
+            <summary>
+            The filter definition of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbApiFilterClause.#ctor">
+            <summary>
+            Creates a new instance of the DbApiFilterClause class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbApiFilterDefinition">
+            <summary>
+            This class represents a Api filter definition.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbApiFilterDefinition.#ctor">
+            <summary>
+            Creates a new instance of the ApiScriptFilteringDefinition class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryExtension">
+            <summary>
+            This class represents the database data query extension.
+            </summary>
+            <summary>
+            This class represents an extension of the IDbFieldExtension enumeration.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.ConvertToExtensionScript(System.String,BindOpen.Logging.IBdoLog,BindOpen.Databases.Relational.IDbApiFilterDefinition,System.Int32)">
+            <summary>
+            Converts the specifed search query into an extension script.
+            </summary>
+            <param name="searchQuery">The search query to consider.</param>
+            <param name="log">The </param>
+            <param name="definition">The clause statement to consider.</param>
+            <param name="i"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.UseParameter(BindOpen.Databases.Relational.IDbQuery,System.String,System.Object)">
+            <summary>Uses a parameter.</summary>
+            <param name="query">The query.</param>
+            <param name="name">The name.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.UseParameter(BindOpen.Databases.Relational.IDbQuery,System.String,BindOpen.Data.DataValueTypes,System.Object)">
+            <summary>Uses a parameter.</summary>
+            <param name="query">The query.</param>
+            <param name="name">The name.</param>
+            <param name="valueType">The valueType.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.UseSubQuery(BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Adds the specified sub query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <param name="subQuery">The sub query to consider.</param>
+            <returns>Return this added parameter.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.WithParameters``1(``0,BindOpen.Data.Meta.IBdoMetaData[])">
+            <summary>
+            Defines the parameter specifications of this instance.
+            </summary>
+            <param name="parameters">The set of parameters to consider.</param>
+            <param name="query">The query.</param>
+            <returns>Return this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.AddParameters``1(``0,BindOpen.Data.Meta.IBdoMetaScalar[])">
+            <summary>
+            Adds the specified parameters to the query.
+            </summary>
+            <param name="query">The query.</param>
+            <param name="parameters">The parameters.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryExtension.UsingParameters``1(``0,BindOpen.Data.Schema.IBdoSchema[])">
+            <summary>
+            Defines the parameter specifications of this instance.
+            </summary>
+            <param name="parameterSpecs">The set of parameter specifications to consider.</param>
+            <param name="query">The query.</param>
+            <returns>Return this instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbApiSortDefinition">
+            <summary>
+            This class represents a Api sort definition.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbApiSortDefinition.#ctor">
+            <summary>
+            Creates a new instance of the ApiScriptSortingDefinition class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryFromClause">
+            <summary>
+            This class represents the From clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryFromClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryFromClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryFromClause.Statements">
+            <summary>
+            The statements of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromClause.WithStatements(BindOpen.Databases.Relational.IDbQueryFromStatement[])">
+            <summary>
+            
+            </summary>
+            <param name="statements"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromClause.AddStatements(BindOpen.Databases.Relational.IDbQueryFromStatement[])">
+            <summary>
+            
+            </summary>
+            <param name="statements">The statements.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryFromStatement">
+            <summary>
+            This class represents the From clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromStatement.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryFromStatement class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryFromStatement.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromStatement.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryFromStatement.Tables">
+            <summary>
+            The tables of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromStatement.WithTables(BindOpen.Databases.Relational.IDbTable[])">
+            <summary>
+            
+            </summary>
+            <param name="tables"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromStatement.AddTables(BindOpen.Databases.Relational.IDbTable[])">
+            <summary>
+            
+            </summary>
+            <param name="tables"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryFromStatement.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryGroupByClause">
+            <summary>
+            This class represents the GroupBy clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryGroupByClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryGroupByClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryGroupByClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryGroupByClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryGroupByClause.Fields">
+            <summary>
+            Fields of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryGroupByClause.WithFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>Sets the fields.</summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryGroupByClause.AddFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>Adds fields.</summary>
+            <param name="fields">The fields.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryGroupByClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryHavingClause">
+            <summary>
+            This class represents the Having clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryHavingClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryHavingClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryHavingClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryHavingClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryHavingClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryOrderByClause">
+            <summary>
+            This class represents the Order-By clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryOrderByClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryOrderByClause.Statements">
+            <summary>
+            The statements of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByClause.WithStatements(BindOpen.Databases.Relational.IDbQueryOrderByStatement[])">
+            <summary>
+            
+            </summary>
+            <param name="statements"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByClause.AddStatements(BindOpen.Databases.Relational.IDbQueryOrderByStatement[])">
+            <summary>
+            
+            </summary>
+            <param name="statements"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryOrderByClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryOrderByStatement">
+            <summary>
+            This class represents the Order-By clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByStatement.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryOrderByStatement class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryOrderByStatement.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByStatement.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryOrderByStatement.Sorting">
+            <summary>
+            The sorting order of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByStatement.WithSorting(BindOpen.Databases.DataSortingModes)">
+            <summary>Sets the sorting mode.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryOrderByStatement.Field">
+            <summary>
+            The field of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByStatement.WithField(BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            
+            </summary>
+            <param name="field"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryOrderByStatement.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryUnionClause">
+            <summary>
+            This class represents a union clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryUnionClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryUnionClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryUnionClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryUnionClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryUnionClause.Kind">
+            <summary>p
+            Type of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryUnionClause.WithKind(BindOpen.Databases.Relational.DbQueryUnionKind)">
+            <summary>Sets the kind.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryUnionClause.Query">
+            <summary>
+            Data query of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryUnionClause.WithQuery(BindOpen.Databases.Relational.IDbSingleQuery)">
+            <summary>
+            /
+            </summary>
+            <param name="query"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryUnionClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQueryWhereClause">
+            <summary>
+            This class represents the Where clause of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryWhereClause.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryWhereClause class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryWhereClause.Expression">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryWhereClause.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="expression"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQueryWhereClause.IdFields">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryWhereClause.WithIdFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>Sets identity fields.</summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryWhereClause.AddIdFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>Adds identity fields.</summary>
+            <param name="fields">The fields.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQueryWhereClause.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbCompositeQuery">
+            <summary>
+            This class represents a merge data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbCompositeQuery.#ctor">
+            <summary>
+            Instantiates a new instance of the DbCTEQuery class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbCompositeQuery.#ctor(BindOpen.Databases.Relational.DbQueryKind,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Instantiates a new instance of the DbCTEQuery class.
+            </summary>
+            <param name="kind">The kind to consider.</param>
+            <param name="table">The table.</param>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbCompositeQuery.Queries">
+            <summary>
+            The queries of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbCompositeQuery.WithQueries(BindOpen.Databases.Relational.IDbQuery[])">
+            <summary>
+            Sets the specified queries.
+            </summary>
+            <param name="queries">The queries to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbCompositeQuery.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbQuery">
+            <summary>
+            This class represents a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQuery class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.#ctor(BindOpen.Databases.Relational.DbQueryKind,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Instantiates a new instance of the DbQuery class.
+            </summary>
+            <param name="kind">Type of database data query.</param>
+            <param name="table">The table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.Key">
+            <summary>Gets the key.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.Identifier">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithId(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.Name">
+            <summary>Gets the name.</summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithName(System.String)">
+            <summary>The WithName.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.Expression">
+            <summary>
+            The expression of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithExpression(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+            <param name="exp"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.DataModule">
+            <summary>
+            Name of the data module of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithDataModule(System.String)">
+            <summary>Sets the data module.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.DataTable">
+            <summary>
+            Name of the data table of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithDataTable(System.String)">
+            <summary>Sets the data table.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.DataTableAlias">
+            <summary>
+            Name of the data table alias of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithDataTableAlias(System.String)">
+            <summary>Sets the data table alias.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.Schema">
+            <summary>
+            Schema of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithSchema(System.String)">
+            <summary>Sets the schema.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.Kind">
+            <summary>
+            The kind of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithKind(BindOpen.Databases.Relational.DbQueryKind)">
+            <summary>Sets the kind.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.ParameterSet">
+            <summary>
+            The parameters of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithParameters(BindOpen.Data.Meta.IBdoMetaData[])">
+            <summary>
+            Defines the parameter specifications of this instance.
+            </summary>
+            <param name="parameters">The set of parameters to consider.</param>
+            <returns>Return this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.AddParameters(BindOpen.Data.Meta.IBdoMetaData[])">
+            <summary>Adds parameters.</summary>
+            <param name="parameters">The parameters.</param>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.ParameterSchemaSet">
+            <summary>
+            The parameter specification set of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.UsingParameters(BindOpen.Data.Schema.IBdoSchema[])">
+            <summary>
+            Defines the parameter specifications of this instance.
+            </summary>
+            <param name="parameterSpecs">The set of parameter specifications to consider.</param>
+            <returns>Return this instance.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.IsCTERecursive">
+            <summary>
+            Indicates whether this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.CTETables">
+            <summary>
+            The CTE tables of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithCTE(BindOpen.Databases.Relational.IDbTable[])">
+            <summary>Sets the common table expressions.</summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.WithCTE(System.Boolean,BindOpen.Databases.Relational.IDbTable[])">
+            <summary>Sets the common table expressions.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbQuery.SubQueries">
+            <summary>
+            The sub queries of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.UseSubQueries(BindOpen.Databases.Relational.IDbQuery[])">
+            <summary>
+            Uses the specified sub queries.
+            </summary>
+            <param name="queries">The sub queries to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.GetName">
+            <summary>
+            Gets the name of this instance.
+            </summary>
+            <returns>Returns the name of this instance.</returns>
+            <remarks>If the name of this instance is empty or null then the returned name is determined from this instance's properties.</remarks>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbQuery.Dispose(System.Boolean)">
+            <summary>
+            Disposes this instance. 
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbSingleQuery">
+            <summary>
+            This class represents an advanced database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.#ctor">
+            <summary>
+            Instantiates a new instance of the AdvancedDbQuery class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.#ctor(BindOpen.Databases.Relational.DbQueryKind,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Instantiates a new instance of the AdvancedDbQuery class.
+            </summary>
+            <param name="kind">Type of database data query.</param>
+            <param name="table">The table.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.GetName">
+            <summary>
+            Gets the name of this instance.
+            </summary>
+            <returns>Returns the name of this instance.</returns>
+            <remarks>If the name of this instance is empty or null then the returned name is determined from this instance's properties.</remarks>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.GetFieldWithName(System.String)">
+            <summary>
+            Gets the data field with the specified data field name.
+            </summary>
+            <param name="name">Name of the field.</param>
+            <returns>The data field with the specified data field name.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.IsDistinct">
+            <summary>
+            Indicates whether this instance is distinct. When distinct an advanced Select 
+            database data query only returns distinct records.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AsDistinct(System.Boolean)">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.Limit">
+            <summary>
+            Number of top items of this instance. Top items are the items a advanced Select 
+            database data query will return.
+            </summary>
+            <remarks>By default it is -1 meaning no limit.</remarks>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithLimit(System.Nullable{System.Int32})">
+            <summary>
+            
+            </summary>
+            <param name="limit">The maximum number of rows to return.</param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.Fields">
+            <summary>
+            Fields of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            Sets the specified fields.
+            </summary>
+            <param name="fields">The fields to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.ReturnedIdFields">
+            <summary>
+            The returned IDs to consider.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithReturnedIdFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            Sets the specified returned ID fields.
+            </summary>
+            <param name="fields">The fields to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithFields(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField[]})">
+            <summary>
+            Sets the fields using an initialization function.
+            </summary>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddField(BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Adds the specified field.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddField(System.Boolean,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Adds the specified field.
+            </summary>
+            <param name="canBeAdded">Indicates whether the field can be added.</param>
+            <param name="field">The field to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddField(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField})">
+            <summary>
+            Sets the field using an initialization function.
+            </summary>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddField(System.Boolean,System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField})">
+            <summary>
+            Sets the field using an initialization function.
+            </summary>
+            <param name="canBeAdded">Indicates whether the field can be added.</param>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.UnionClauses">
+            <summary>
+            The union tables of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Union(BindOpen.Databases.Relational.DbQueryUnionKind,BindOpen.Databases.Relational.IDbSingleQuery)">
+            <summary>
+            
+            </summary>
+            <param name="query">The query.</param>
+            <param name="kind">The kind.</param>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.FromClause">
+            <summary>
+            From clause of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.From(BindOpen.Databases.Relational.IDbTable[])">
+            <summary>
+            
+            </summary>
+            <param name="tables">The tables to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.From(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbTable[]})">
+            <summary>
+            Adds the source tables using the specified initializer.
+            </summary>
+            <param name="initializer">The initializer to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.From(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>Sets the source expression.</summary>
+            <param name="expression">The source expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.From(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Objects.IBdoExpression})">
+            <summary>
+            Adds the source expression using the specified initializer.
+            </summary>
+            <param name="initializer">The initializer to consider.</param>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.WhereClause">
+            <summary>
+            Where clause of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Where(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Where(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Objects.IBdoExpression})">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithIdFields(BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            Sets the specified ID fields.
+            </summary>
+            <param name="fields">The ID fields to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.WithIdFields(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField[]})">
+            <summary>
+            Sets the ID fields using an initialization function.
+            </summary>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddIdField(BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Adds the specified ID field.
+            </summary>
+            <param name="field">The ID field to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddIdField(System.Boolean,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Adds the specified ID field.
+            </summary>
+            <param name="canBeAdded">Indicates whether the field can be added.</param>
+            <param name="field">The ID field to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddIdField(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField})">
+            <summary>
+            Adds the ID field using an initialization function.
+            </summary>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.AddIdField(System.Boolean,System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Databases.Relational.IDbField})">
+            <summary>
+            Adds the ID field using an initialization function.
+            </summary>
+            <param name="canBeAdded">Indicates whether the field can be added.</param>
+            <param name="initializer">The initiliazation function to consider.</param>
+            <returns>Returns this instance.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.OrderByClause">
+            <summary>
+            Order by clause of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.OrderBy(BindOpen.Databases.Relational.IDbQueryOrderByStatement[])">
+            <summary>
+            
+            </summary>
+            <param name="statements"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.OrderBy(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.OrderBy(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Objects.IBdoExpression})">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.GroupByClause">
+            <summary>
+            Group by statement of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.GroupBy(BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            
+            </summary>
+            <param name="fields">The tables to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.GroupBy(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.GroupBy(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Objects.IBdoExpression})">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbSingleQuery.HavingClause">
+            <summary>
+            Having statement of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Having(BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbSingleQuery.Having(System.Func{BindOpen.Databases.Relational.IDbSingleQuery,BindOpen.Data.Objects.IBdoExpression})">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbStoredQuery">
+            <summary>
+            This class represents a stored data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbStoredQuery.#ctor">
+            <summary>
+            Instantiates a new instance of the DbStoredQuery class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbStoredQuery.Key">
+            <summary>
+            Gets the key of the item.
+            </summary>
+            <returns>Returns the key of the item.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbStoredQuery.GetName">
+            <summary>
+            Gets the name of this instance.
+            </summary>
+            <returns>Returns the name of this instance.</returns>
+            <remarks>If the name of this instance is empty or null then the returned name is determined from this instance's properties.</remarks>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbStoredQuery.Query">
+            <summary>
+            The query of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbStoredQuery.WithQuery(BindOpen.Databases.Relational.IDbStoredQuery)">
+            <summary>
+            
+            </summary>
+            <param name="query"></param>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbStoredQuery.QueryTexts">
+            <summary>
+            The SQL query text of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbStoredQuery.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbDerivedTable">
+            <summary>
+            This class represents the Join table of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbDerivedTable.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryDerivedTable class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbDerivedTable.Query">
+            <summary>
+            The query of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbDerivedTable.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbJoinedTable">
+            <summary>
+            This class represents the Join table of a database data query.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbJoinedTable.#ctor">
+            <summary>
+            Instantiates a new instance of the DbQueryJoinedTable class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbJoinedTable.#ctor(BindOpen.Databases.Relational.DbQueryJoinKind,BindOpen.Databases.Relational.DbTable)">
+            <summary>
+            Instantiates a new instance of the DbQueryJoinedTable class.
+            </summary>
+            <param name="kind">The kind to consider.</param>
+            <param name="table">The table to consider.</param>
+            <returns>Returns a new From statement.</returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbJoinedTable.Kind">
+            <summary>
+            The kind of join of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbJoinedTable.Table">
+            <summary>
+            The table of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbJoinedTable.Condition">
+            <summary>
+            The condition of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbJoinedTable.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbTable">
+            <summary>
+            This class represents a database data table.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTable.#ctor">
+            <summary>
+            Instantiates a new instance of the DbTable class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTable.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTable.ToString">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTable.Name">
+            <summary>Gets the name.</summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTable.Expression">
+            <summary>
+            The expression of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTable.DataModule">
+            <summary>
+            Data module of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTable.Schema">
+            <summary>
+            Data module of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTable.Alias">
+            <summary>
+            Alias of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTable.op_Implicit(BindOpen.Databases.Relational.DbTable)~System.String">
+            <summary>
+            Returns the data expression string corresponding to this instance.
+            </summary>
+            <param name="table">The table to consider.</param>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbTableModel">
+            <summary>
+            This class represents the table model.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTableModel.Table">
+            <summary>
+            The table of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTableModel.Fields">
+            <summary>
+            The fields of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTableModel.#ctor">
+            <summary>
+            Instantiates a new instance of the DbTableModel class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbTableRelationship">
+            <summary>
+            This class represents the table relationship.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTableRelationship.Table1">
+            <summary>
+            The table 1 of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTableRelationship.Table2">
+            <summary>
+            The table 2 of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTableRelationship.FieldMappingDictionary">
+            <summary>
+            The field mapping of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTableRelationship.#ctor">
+            <summary>
+            Instantiates a new instance of the DbTableRelationship class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTableRelationship.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbTupledTable">
+            <summary>
+            This class represents the tupled table.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTupledTable.#ctor">
+            <summary>
+            Instantiates a new instance of the DbTupledTable class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTupledTable.Tuples">
+            <summary>
+            The tuples of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTupledTable.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Relational.DbTuple">
+            <summary>
+            This class represents the database tuple.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTuple.#ctor">
+            <summary>
+            Instantiates a new instance of the DbTuple class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTuple.Expression">
+            <summary>
+            The expression of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Databases.Relational.DbTuple.Fields">
+            <summary>
+            The fields of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Relational.DbTuple.Clone">
+            <summary>
+            Clones this instance.
+            </summary>
+            <returns>Returns the cloned instance.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Connectors.BdoDbConnectionExtensions">
+            <summary>
+            This class proposes extensions for database connection.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbConnectionExtensions.CreateCommand(BindOpen.Databases.Connectors.IBdoDbConnection,System.String)">
+            <summary>
+            Gets the SQL text of the specified query.
+            </summary>
+            <param name="connection">The connection to consider.</param>
+            <param name="commandText">The command text to consider.</param>
+            <returns>Returns the SQL text of the specified query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbConnectionExtensions.CreateCommand``1(BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Gets the SQL text of the specified query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <param name="parameterMode">Indicates whether parameters are replaced.</param>
+            <param name="parameterSet">The parameter elements to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the SQL text of the specified query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbConnectionExtensions.CreateCommand``1(System.Data.IDbConnection,BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Gets the SQL text of the specified query.
+            </summary>
+            <param name="connection">The connection to consider.</param>
+            <param name="query">The query to consider.</param>
+            <param name="parameterMode">Indicates whether parameters are replaced.</param>
+            <param name="parameterSet">The parameter elements to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the SQL text of the specified query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbConnectionExtensions.CreateCommand``1(System.Data.IDbTransaction,BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Gets the SQL text of the specified query.
+            </summary>
+            <param name="transaction">The transaction to consider.</param>
+            <param name="query">The query to consider.</param>
+            <param name="parameterMode">Indicates whether parameters are replaced.</param>
+            <param name="parameterSet">The parameter elements to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the SQL text of the specified query.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.Connectors.BdoDbRelationalConnector">
+            <summary>
+            This class defines a database connector.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbRelationalConnector.#ctor">
+            <summary>
+            Instantiates a new instance of the DatabaseConnector class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbRelationalConnector.#ctor(BindOpen.Databases.Connectors.BdoDbConnectorKind)">
+            <summary>
+            Instantiates a new instance of the DatabaseConnector class.
+            </summary>
+            <param name="kind">The database kind of this instance.</param>
+        </member>
+        <member name="F:BindOpen.Databases.Connectors.BdoDbRelationalConnector._queryBuilder">
+            <summary>
+            The query builder of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbRelationalConnector.CreateCommandText(BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Gets the SQL text of the specified query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <param name="parameterMode">Indicates whether parameters are replaced.</param>
+            <param name="parameterSet">The parameter set to consider.</param>
+            <param name="varSet">The script variable set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the SQL text of the specified query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Connectors.BdoDbRelationalConnector.CreateCommand(BindOpen.Databases.Relational.IDbQuery,BindOpen.Databases.Relational.DbQueryParameterMode,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>Creates a command.</summary>
+            <param name="query">The query.</param>
+            <param name="parameterMode">The parameterMode.</param>
+            <param name="parameterSet">The parameterSet.</param>
+            <param name="varSet">The varSet.</param>
+            <param name="log">The log.</param>
+        </member>
+        <member name="T:BindOpen.Databases.Script.ScriptwordDefinition_Database">
+            <summary>
+            This class represents a 'Database' script word definition.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlCount(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLCOUNT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlSum(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLSUM.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlAverage(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLAVG.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlGetCurrentDate(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLGETCURRENTDATE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlTrue(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLTRUE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlIf(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLIF.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlNot(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLNOT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlOr(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLOR.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlAnd(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLAND.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlXor(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLXOR.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlEq(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLEQ.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlDiff(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLDIFF.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlGt(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLGT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlGte(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLGTE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlLt(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLLT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlLte(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLLTE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlIsNull(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLISNULL.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlIfNull(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLIFNULL.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlConvertToText(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLCONVERTTOTEXT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlText(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLTEXT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlValue(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLVALUE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlEncodeBase64(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLENCODEBASE64.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlDecodeBase64(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLDECODEBASE64.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlLike(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLLIKE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlReplace(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLREPLACE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlConcat(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLCONCAT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlStringConcat(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLSTRINGCONCAT.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlNull(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLNULL.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlEmpty(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLEMPTY.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlLower(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLCASE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlUpper(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLUCASE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlLeftPadding(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLLPAD.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlRightPadding(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLRPAD.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlDatabase(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word %SQLDATABASE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlSchema(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word [%DATABASE->]%SCHEMA.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlTable(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word [%DATABASE->]%TABLE.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlField(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word [[%DATABASE->]%TABLE->]%FIELD.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlNewGuid(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLNEWGUID.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlRandom(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLRANDOM.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlIn(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLIN.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlExists(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLEXISTS.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlList(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLLIST.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlParameter(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLPARAMETER.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.Script.ScriptwordDefinition_Database.Fun_SqlQuery(BindOpen.Scoping.Script.IBdoScriptDomain)">
+            <summary>
+            Evaluates the script word $SQLQUERY.
+            </summary>
+            <param name="domain">The script word function domain to consider.</param>
+            <returns>The interpreted string value.</returns>
+        </member>
+        <member name="T:BindOpen.Databases.BdoDb">
+            <summary>
+            This static class represents a fluent factory of database API.
+            </summary>
+            <summary>
+            This class represents a database factory.
+            </summary>
+            <summary>
+            This static class represents a factory of data table.
+            </summary>
+            <summary>
+            This static class represents a factory of data field.
+            </summary>
+            <summary>
+            This class represents a fluent factory of database query.
+            </summary>
+            <summary>
+            This class represents a database factory.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This class represents a fluent factory of database query.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+            <summary>
+            This static class represents a factory of data query parameter.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateFilterClause(System.String,BindOpen.Databases.Relational.IDbField,BindOpen.Data.DataOperators[])">
+            <summary>
+            Creates an Api filter clause.
+            </summary>
+            <param name="fieldAlias">The field alias to consider.</param>
+            <param name="field">The field to consider.</param>
+            <param name="operators">The operators to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateFilterClause(System.String,BindOpen.Databases.Relational.IDbField,BindOpen.Data.DataOperators,BindOpen.Databases.Relational.IDbApiFilterDefinition)">
+            <summary>
+            Creates an Api filter clause.
+            </summary>
+            <param name="fieldAlias">The field alias to consider.</param>
+            <param name="field">The field to consider.</param>
+            <param name="aOperator">The operator to consider.</param>
+            <param name="filterDefinition">The filter definition to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateSortClause(System.String,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Creates an Api sort clause.
+            </summary>
+            <param name="fieldAlias">The field alias to consider.</param>
+            <param name="field">The field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateFilterDefinition(BindOpen.Databases.Relational.IDbApiFilterClause[])">
+            <summary>
+            Creates an Api filter definition.
+            </summary>
+            <param name="clauses">The clauses to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateSortDefinition(BindOpen.Databases.Relational.IDbApiClause[])">
+            <summary>
+            Creates an Api sort definition.
+            </summary>
+            <param name="clauses">The clauses to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Filter(BindOpen.Databases.Relational.IDbSingleQuery,System.String,BindOpen.Databases.Relational.IDbApiFilterDefinition,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Adds filters to the specified database query considering the specified filter query string.
+            </summary>
+            <param name="dbQuery">The database query to consider.</param>
+            <param name="filterQuery">The filter query string to consider.</param>
+            <param name="definition">The clause statement to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>The built query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Sort(BindOpen.Databases.Relational.IDbSingleQuery,System.String,BindOpen.Databases.Relational.IDbApiSortDefinition,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Sorts the specified query considering the specified query script.
+            </summary>
+            <param name="query">The database query to consider.</param>
+            <param name="sortQuery">The sort query text to consider.</param>
+            <param name="definition">The definition to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>The built query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Paginate(BindOpen.Databases.Relational.IDbSingleQuery,System.Nullable{System.Int32},System.String,BindOpen.Logging.IBdoLog,BindOpen.Databases.Relational.IDbApiSortDefinition)">
+            <summary>
+            Builds the following query: Get the server instances.
+            </summary>
+            <param name="query">The database query to consider.</param>
+            <param name="pageSize">The page size to consider.</param>
+            <param name="pageToken">The page token text to consider.</param>
+            <param name="log">The log to consider.</param>
+            <param name="clauseStatement">The clause statement to consider.</param>
+            <returns>The built query.</returns>
+        </member>
+        <member name="F:BindOpen.Databases.BdoDb.__DbBuilderToken">
+            <summary>
+            The context entry corresponding to the database builder
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AddDbBuilder(BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Databases.Relational.Builders.IDbQueryBuilder)">
+            <summary>Adds a database builder.</summary>
+            <param name="metaSet">The metadata set.</param>
+            <param name="builder">The builder.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AddDbBuilder``1(BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Scoping.IBdoScope)">
+            <summary>
+            Creates and registers a new data query builder.
+            </summary>
+            <param name="metaSet">The metadata set.</param>
+            <param name="scope">The scope.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.GetDbQueryBuilder(BindOpen.Data.Meta.IBdoMetaSet)">
+            <summary>
+            Gets the database query builder in the specified script variable set.
+            </summary>
+            <param name="metaSet">The metadata set.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateQueryBuilder``1(BindOpen.Scoping.IBdoScope)">
+            <summary>
+            Creates a new database query builder.
+            </summary>
+            <param name="scope">The scope to consider.</param>
+            <typeparam name="T">The query builder type to consider.</typeparam>
+            <returns>Returns the created query builder.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.OrderBy(BindOpen.Databases.Relational.IDbField,BindOpen.Databases.DataSortingModes)">
+            <summary>
+            Creates a new instance of the DbQueryOrderByStatement class.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="sortingMode">The sorting mode to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Field(System.String,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Field``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <typeparam name="T">The class to consider.</typeparam>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsLiteral(BindOpen.Databases.Relational.IDbField,System.Object,BindOpen.Data.DataValueTypes)">
+            <summary>
+            Updates the specified field as literal.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="value">The value to consider.</param>
+            <param name="valueType">The value type to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsLiteral(System.String,System.Object,BindOpen.Data.DataValueTypes)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="value">The value to consider.</param>
+            <param name="valueType">The value type to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsLiteral(System.String,BindOpen.Databases.Relational.IDbTable,System.Object,BindOpen.Data.DataValueTypes)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="value">The value to consider.</param>
+            <param name="valueType">The value type to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsLiteral``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.Object)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="value">The value to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsLiteral``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,System.Object)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="value">The value to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsExpression(BindOpen.Databases.Relational.IDbField,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Updates the specified field as script.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="exp">The expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsScript(System.String,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="exp">The expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsScript(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="exp">The expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsScript``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="exp">The expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsScript``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="exp">The expression.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsQuery(BindOpen.Databases.Relational.IDbField,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Updates the specified field as query.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsQuery(System.String,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsQuery(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsQuery``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsQuery``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsOther(BindOpen.Databases.Relational.IDbField,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Updates the specified field as other.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="otherField">The other field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsOther(System.String,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="otherField">The other field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsOther(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="otherField">The other field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsOther``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="otherField">The other field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsOther``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="otherField">The other field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsAll(BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="table">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsParameter(BindOpen.Databases.Relational.IDbField,System.String)">
+            <summary>
+            Updates the specified field as parameter.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="parameterName">The parameter element to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,System.String)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="parameterName">The parameter element to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,BindOpen.Databases.Relational.IDbTable,System.String)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameterName">The parameter element to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.String)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="parameterName">The parameter element to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,System.String)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameterName">The parameter element to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsParameter(BindOpen.Databases.Relational.IDbField,System.Byte)">
+            <summary>
+            Updates the specified field as parameter.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="parameterIndex">The parameter index to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,System.Byte)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="parameterIndex">The parameter index to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,BindOpen.Databases.Relational.IDbTable,System.Byte)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameterIndex">The parameter index to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},System.Byte)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="parameterIndex">The parameter index to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,System.Byte)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameterIndex">The parameter index to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsParameter(BindOpen.Databases.Relational.IDbField,BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Updates the specified field as parameter.
+            </summary>
+            <param name="field">The field to consider.</param>
+            <param name="parameter">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="parameter">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter(System.String,BindOpen.Databases.Relational.IDbTable,BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameter">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="parameter">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsParameter``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable,BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+            <param name="parameter">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsNull(BindOpen.Databases.Relational.IDbField)">
+            <summary>
+            Updates the specified field as null.
+            </summary>
+            <param name="field">The field to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsNull(System.String)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsNull(System.String,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="table">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsNull``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}})">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.FieldAsNull``1(System.Linq.Expressions.Expression{System.Func{``0,System.Object}},BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new instance of the DbField class.
+            </summary>
+            <param name="expr">The expression to consider.</param>
+            <param name="table">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Upsert(System.String,BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new Upsert basic database query.
+            </summary>
+            <param name="name">The name of the query to consider.</param>
+            <param name="table">The table to consider.</param>
+            <returns>Returns a new Upsert basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Upsert(BindOpen.Databases.Relational.IDbTable)">
+            <summary>
+            Creates a new Upsert basic database query.
+            </summary>
+            <param name="table">The table to consider.</param>
+            <returns>Returns a new Upsert basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateDbModel``1">
+            <summary>
+            Creates a new database model builder.
+            </summary>
+            <typeparam name="T">The model builder type to consider.</typeparam>
+            <returns>Returns the created query builder.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Parameter(System.String,System.Object)">
+            <summary>
+            Creates a new instance of the BdoMetaData class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="value">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Parameter(System.String,BindOpen.Data.DataValueTypes,System.Object)">
+            <summary>
+            Creates a new instance of the BdoMetaData class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="valueType">The data value type to consider.</param>
+            <param name="value">The data table to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsExp(BindOpen.Data.Meta.IBdoMetaScalar)">
+            <summary>
+            Converts this instance as a word.
+            </summary>
+            <param name="parameter">The parameter.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsParameterWildString(System.String)">
+            <summary>
+            Creates a parameter wild string from the specified parameter name.
+            </summary>
+            <param name="value">The value to consider.</param>
+            <returns>Returns the string corresponding to the specified parameter.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsQueryWildString(System.String)">
+            <summary>
+            Creates a query wild string from the specified query name.
+            </summary>
+            <param name="value">The value to consider.</param>
+            <returns>Returns the string corresponding to the specified query.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.StoredQuery(System.String,BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new Stored advanced database query.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="query">The query to consider.</param>
+            <returns>Returns a new Stored advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.StoredQuery(BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new Stored advanced database query.
+            </summary>
+            <param name="query">The query to consider.</param>
+            <returns>Returns a new Stored advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DeleteQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Delete advanced database query.
+            </summary>
+            <returns>Returns a new Delete advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DeleteQuery(BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Delete advanced database query.
+            </summary>
+            <returns>Returns a new Delete advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Create advanced database query.
+            </summary>
+            <returns>Returns a new Create basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CreateQuery(BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Create advanced database query.
+            </summary>
+            <returns>Returns a new Create basic database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DropQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Drop advanced database query.
+            </summary>
+            <returns>Returns a new Drop advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DropQuery(BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Drop advanced database query.
+            </summary>
+            <returns>Returns a new Drop advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.InsertQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Insert advanced database query.
+            </summary>
+            <returns>Returns a new Insert advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.InsertQuery(BindOpen.Databases.Relational.IDbTable,System.Boolean,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Insert advanced database query.
+            </summary>
+            <returns>Returns a new Insert advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.SelectQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Select advanced database query.
+            </summary>
+            <returns>Returns a new Select advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.SelectQuery(BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Select advanced database query.
+            </summary>
+            <returns>Returns a new Select advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.UpdateQuery(System.String,BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Update advanced database query.
+            </summary>
+            <returns>Returns a new Update advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.UpdateQuery(BindOpen.Databases.Relational.IDbTable,System.Action{BindOpen.Databases.Relational.IDbSingleQuery})">
+            <summary>
+            Creates a new Update advanced database query.
+            </summary>
+            <returns>Returns a new Update advanced database query</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DbFunction(System.String,System.Object[])">
+            <summary>
+            
+            </summary>
+            <param name="parameters"></param>
+            <param name="name">The name.</param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.AsSqlValue(System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Eq(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLEQ.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Diff(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLDIFF.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Gt(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLGT.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Gte(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLGTE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Lt(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLLT.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Lte(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLLTE.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.IsNull(System.Object)">
+            <summary>
+            Evaluates the script word $SQLISNULL.
+            </summary>
+            <param name="value1"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.IfNull(System.Object,System.Object)">
+            <summary>
+            Evaluates the script word $SQLIFNULL.
+            </summary>
+            <param name="value1"></param>
+            <param name="value2"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Exists(System.Object)">
+            <summary>
+            Evaluates the script word $SQLEXISTS.
+            </summary>
+            <param name="value"></param>
+            <returns>The interpreted object value.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.If(System.Object,System.Object,System.Object)">
+            <summary>
+            Creates a BDO script representing and Sql If.
+            </summary>
+            <param name="condition">The condition to consider.</param>
+            <param name="thenResult">The then-result to consider.</param>
+            <param name="elseResult">The else-result to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.And(System.Object[])">
+            <summary>
+            Creates a BDO script representing and Sql And condition including the specified condition strings.
+            </summary>
+            <param name="conditions">The conditions to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Or(System.Object[])">
+            <summary>
+            Creates a BDO script representing and Sql Or condition including the specified condition strings.
+            </summary>
+            <param name="conditions">The conditions to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Xor(System.Object[])">
+            <summary>
+            Creates a BDO script representing and Sql Xor condition including the specified condition strings.
+            </summary>
+            <param name="conditions">The conditions to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Not(System.Object)">
+            <summary>
+            Creates a BDO script representing and Sql Not condition including the specified condition strings.
+            </summary>
+            <param name="condition">The condition to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Like(System.Object,System.Object)">
+            <summary>
+            Creates a BDO script representing and Sql Xor condition including the specified condition strings.
+            </summary>
+            <param name="param2">The second parameter.</param>
+            <param name="param1">The first parameter.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Text(System.Object)">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+            <param name="param1">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.UpperCase(System.Object)">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+            <param name="param1">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.LowerCase(System.Object)">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+            <param name="param1">The parameter to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Concat(System.Object[])">
+            <summary>
+            Gets the Sql contenation of the specified object.
+            </summary>
+            <param name="values">The values to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.StringConcat(System.Object[])">
+            <summary>
+            Gets the Sql string contenation of the specified object.
+            </summary>
+            <param name="values">The values to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.LeftPadding(System.Object,System.Object,System.Object)">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+            <param name="param1">The parameter 1 to consider.</param>
+            <param name="param2">The parameter 2 to consider.</param>
+            <param name="param3">The parameter 3 to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.RightPadding(System.Object,System.Object,System.Object)">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+            <param name="param1">The parameter 1 to consider.</param>
+            <param name="param2">The parameter 2 to consider.</param>
+            <param name="param3">The parameter 3 to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.CurrentDate">
+            <summary>
+            Creates a BDO script representing the current date in SQL.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Null">
+            <summary>
+            Creates a BDO script representing a text.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.EncodeBase64(System.Object)">
+            <summary>
+            Encodes the specified text with the specified format.
+            </summary>
+            <param name="value">The value to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.DecodeBase64(System.Object)">
+            <summary>
+            Decodes the specified text with the specified format.
+            </summary>
+            <param name="value">The value to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Value(System.Object)">
+            <summary>
+            Gets the Sql value of the specified object.
+            </summary>
+            <param name="value">The value to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Table(System.String,System.String,System.String)">
+            <summary>
+            Creates a new instance of the DbTable class.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <param name="schema">The schema to consider.</param>
+            <param name="dataModuleName">The name of the data module to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.TableAsJoin(BindOpen.Databases.Relational.DbQueryJoinKind,BindOpen.Databases.Relational.IDbTable,BindOpen.Data.Objects.IBdoExpression)">
+            <summary>
+            Creates a new joined table.
+            </summary>
+            <param name="kind">The kind to consider.</param>
+            <param name="table">The table to consider.</param>
+            <param name="expression">The expression to consider.</param>
+            <returns>Returns a new From statement.</returns>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.TableAsQuery(BindOpen.Databases.Relational.IDbQuery)">
+            <summary>
+            Creates a new instance of the DbDerivedTable class.
+            </summary>
+            <param name="query">The query to consider.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.TableAsTuples(BindOpen.Databases.Relational.IDbTuple[])">
+            <summary>
+            Creates a new instance of the DbTupledTable class.
+            </summary>
+            <param name="tuples">The tuples.</param>
+        </member>
+        <member name="M:BindOpen.Databases.BdoDb.Tuple(BindOpen.Databases.Relational.IDbField[])">
+            <summary>
+            Creates a new instance of the DbTuple class.
+            </summary>
+            <param name="fields">The fields.</param>
+        </member>
+    </members>
+</doc>

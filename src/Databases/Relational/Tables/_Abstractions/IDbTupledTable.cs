@@ -1,7 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the tupled table.
     /// </summary>
@@ -12,4 +11,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public List<IDbTuple> Tuples { get; set; }
     }
-}

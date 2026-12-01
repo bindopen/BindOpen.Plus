@@ -4,15 +4,24 @@ using System.Linq;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+/// <summary>
+/// Tests the parsing of arguments.
+/// </summary>
+[TestFixture]
 public class ParsingTests
 {
+    /// <summary>
+    /// One-time setup for the fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
     }
 
-    [Test, Order(1)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with a null command line.
+    /// </summary>
+    [Test]
     public void GetArgumentsNullTest()
     {
         string commandLine1 = null;
@@ -20,7 +29,10 @@ public class ParsingTests
         Assert.That(parameters1?.Any() == false, "Bad argument creation");
     }
 
-    [Test, Order(2)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with an empty command line.
+    /// </summary>
+    [Test]
     public void GetArgumentsEmptyTest()
     {
         var commandLine2 = "";
@@ -28,7 +40,10 @@ public class ParsingTests
         Assert.That(parameters2?.Any() == false, "Bad argument creation");
     }
 
-    [Test, Order(2)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.GetArguments"/> method with a standard command line.
+    /// </summary>
+    [Test]
     public void GetArgumentsTest()
     {
         var commandLine3 = @"version=1 -h ""toto"" p  'titi' --help";
@@ -44,7 +59,10 @@ public class ParsingTests
             && parameters3[5] == "--help", "Bad argument creation");
     }
 
-    [Test, Order(3)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method with a bad label spec.
+    /// </summary>
+    [Test]
     public void ParseArgumentsWithBadLabelSpecTest()
     {
         var options = OptionSetFaker.CreateFlat();
@@ -56,7 +74,10 @@ public class ParsingTests
         Assert.That(parameters?.Count == 1, "Bad argument parsing");
     }
 
-    [Test, Order(4)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method without a spec.
+    /// </summary>
+    [Test]
     public void ParseArgumentsWithoutSpecTest()
     {
         var args = new[] { "--version", "1.0", "-h", "-i 123" };
@@ -68,7 +89,10 @@ public class ParsingTests
         Assert.That(parameters?.Count == 4, "Bad argument parsing");
     }
 
-    [Test, Order(5)]
+    /// <summary>
+    /// Tests the <see cref="ArgumentHelper.ParseArguments"/> method with a standard command line.
+    /// </summary>
+    [Test]
     public void ParseArgumentsTest()
     {
         var options = OptionSetFaker.CreateFlat();

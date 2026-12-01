@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// This class represents a database model.
     /// </summary>
@@ -52,4 +51,3 @@ namespace BindOpen.Databases
 
         #endregion
     }
-}

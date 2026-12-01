@@ -8,6 +8,12 @@ namespace BindOpen.Messages;
 /// </summary>
 public static class IBdoSendingMessageExtensions
 {
+    /// <summary>
+    /// Sets the user interface culture of the given sending message.
+    /// </summary>
+    /// <param name="obj">The sending message to consider.</param>
+    /// <param name="uiCulture">The user interface culture to consider.</param>
+    /// <returns>Returns the updated sending message.</returns>
     public static T WithUICulture<T>(this T obj, string uiCulture)
         where T : IBdoSendingMessage
     {

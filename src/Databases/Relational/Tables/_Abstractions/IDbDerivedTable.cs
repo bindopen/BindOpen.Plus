@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the Join table of a database data query.
     /// </summary>
@@ -10,4 +9,3 @@
         /// </summary>
         IDbQuery Query { get; set; }
     }
-}

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Tests.Fakes
-{
+﻿namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a dated database entity.
     /// </summary>
@@ -19,4 +18,3 @@
 
         #endregion
     }
-}

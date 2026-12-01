@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This enumeration lists all the periodicity end kinds.
     /// </summary>
@@ -28,5 +27,3 @@ namespace BindOpen.Bpm
         /// </summary>
         OccurenceNumber = 0x01 << 1
     }
-
-}

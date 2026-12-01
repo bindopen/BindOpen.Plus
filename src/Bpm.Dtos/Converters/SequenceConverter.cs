@@ -10,8 +10,7 @@ using Microsoft.Extensions.Logging.Abstractions;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a Xml helper.
     /// </summary>
@@ -122,4 +121,3 @@ namespace BindOpen.Bpm.Activities
             return poco;
         }
     }
-}

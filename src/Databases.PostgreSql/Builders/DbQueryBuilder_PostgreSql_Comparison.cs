@@ -1,8 +1,7 @@
 ﻿using BindOpen.Scoping.Script;
 using System;
 
-namespace BindOpen.Databases.Relational.Builders
-{
+namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This class represents a builder of database query.
     /// </summary>
@@ -129,4 +128,3 @@ namespace BindOpen.Databases.Relational.Builders
             return "exists(" + value + ")";
         }
     }
-}

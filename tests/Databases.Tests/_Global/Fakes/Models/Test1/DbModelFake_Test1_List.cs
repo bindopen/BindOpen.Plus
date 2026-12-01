@@ -3,8 +3,7 @@ using BindOpen.Databases.Relational;
 using BindOpen.Databases.Tests.Fakes.Test1;
 using BindOpen.Logging;
 
-namespace BindOpen.Databases.Tests.Fakes
-{
+namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This class represents a test database model.
     /// </summary>
@@ -63,4 +62,3 @@ namespace BindOpen.Databases.Tests.Fakes
                         BdoDb.CreateSortClause("code", BdoDb.Field("Code", BdoDb.Table("table")))),
                     log);
     }
-}

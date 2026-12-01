@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     public partial interface IBdoDbRelationalModel
     {
         // Delete --------------------------------
@@ -99,10 +98,10 @@ namespace BindOpen.Databases.Relational
         IDbStoredQuery UseQuery(string name, Func<IBdoDbRelationalModel, IDbQuery> initializer);
 
         /// <summary>
-        /// 
+        /// Gets the stored query with the specified name.
         /// </summary>
-        /// <param name="name"></param>
-        /// <returns></returns>
+        /// <param name="name">The name of the query.</param>
+        /// <param name="tryMode">A value indicating whether to use try mode.</param>
+        /// <returns>Returns the stored query.</returns>
         IDbStoredQuery Query(string name, bool tryMode = true);
     }
-}

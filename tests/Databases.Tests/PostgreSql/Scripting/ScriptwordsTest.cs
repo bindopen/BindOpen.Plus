@@ -6,9 +6,8 @@ using BindOpen.Plus.Databases.Tests;
 using NUnit.Framework;
 using System;
 
-namespace BindOpen.Databases.PostgreSql.Scripting
-{
-    [TestFixture, Order(12)]
+namespace BindOpen.Databases.PostgreSql.Scripting;
+    [TestFixture]
     public class ScriptwordsTest
     {
         IBdoDbRelationalConnector _dbConnector;
@@ -19,7 +18,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             _dbConnector = GlobalVariables.Scope.CreatePostgreSqlConnector();
         }
 
-        [Test, Order(1)]
+        [Test]
         public void TestInterprete_Fun_SqlEq()
         {
             var log = BdoLogging.NewLog();
@@ -50,7 +49,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(2)]
+        [Test]
         public void TestInterprete_Fun_SqlEq_Null()
         {
             var log = BdoLogging.NewLog();
@@ -90,7 +89,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(3)]
+        [Test]
         public void TestInterprete_Fun_SqlIfNull()
         {
             string value = null;
@@ -114,7 +113,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(3)]
+        [Test]
         public void TestInterprete_Fun_SqlEncode()
         {
             var script = BdoDb.EncodeBase64(BdoDb.Text("ABCDE"));
@@ -149,7 +148,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(4)]
+        [Test]
         public void TestInterprete_Fun_SqlULCase()
         {
             var log = BdoLogging.NewLog();
@@ -177,7 +176,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(5)]
+        [Test]
         public void TestInterprete_Fun_SqlULPad()
         {
             var log = BdoLogging.NewLog();
@@ -198,7 +197,7 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
 
-        [Test, Order(3)]
+        [Test]
         public void TestInterprete_Fun_SqlIf()
         {
             string value = null;
@@ -220,4 +219,3 @@ namespace BindOpen.Databases.PostgreSql.Scripting
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
     }
-}

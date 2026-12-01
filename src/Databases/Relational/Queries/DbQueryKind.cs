@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This enumeration lists the possible kinds of database data queries.
     /// </summary>
@@ -45,5 +44,3 @@
         /// </summary>
         Drop
     }
-
-}

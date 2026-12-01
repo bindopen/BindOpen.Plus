@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Objects;
 
 namespace BindOpen.Databases.Relational
@@ -58,6 +58,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public DataSortingModes Sorting { get; set; }
 
+        /// <summary>Sets the sorting mode.</summary>
         public IDbQueryOrderByStatement WithSorting(DataSortingModes sorting)
         {
             Sorting = sorting;

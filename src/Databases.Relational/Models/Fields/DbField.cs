@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
@@ -38,6 +38,7 @@ namespace BindOpen.Databases.Relational
 
         #region IDbField
 
+        /// <summary>Gets the name.</summary>
         public string Name { get; set; }
 
         /// <summary>

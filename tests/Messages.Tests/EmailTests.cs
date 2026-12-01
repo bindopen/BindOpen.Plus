@@ -13,11 +13,17 @@ using System.Linq;
 
 namespace BindOpen.Messages.Email;
 
-[TestFixture, Order(401)]
+/// <summary>
+/// Tests for email connector creation and sending.
+/// </summary>
+[TestFixture]
 public class EmailTests
 {
     private dynamic _testData;
 
+    /// <summary>
+    /// Initializes test data.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
@@ -31,7 +37,10 @@ public class EmailTests
         _testData.password = f.Random.String(12, 'a', 'z');
     }
 
-    [Test, Order(1)]
+    /// <summary>
+    /// Tests creating an email connector from a meta set.
+    /// </summary>
+    [Test]
     public void CreateEmailConnectorTest_FromMetaSet()
     {
         var config =
@@ -47,7 +56,10 @@ public class EmailTests
         AssertFake(connector);
     }
 
-    [Test, Order(2)]
+    /// <summary>
+    /// Tests creating an email connector from a config object.
+    /// </summary>
+    [Test]
     public void CreateEmailConnectorTest_FromConfig()
     {
         var config =
@@ -62,7 +74,10 @@ public class EmailTests
         AssertFake(connector);
     }
 
-    [Test, Order(3)]
+    /// <summary>
+    /// Tests creating an email connector from an object instance.
+    /// </summary>
+    [Test]
     public void CreateEmailConnectorTest_FromObject()
     {
         var connector = new BdoSmtpConnector
@@ -79,7 +94,10 @@ public class EmailTests
         AssertFake(connector);
     }
 
-    [Test, Order(4)]
+    /// <summary>
+    /// Tests pushing an email message.
+    /// </summary>
+    [Test]
     public void PushEmailTest()
     {
         var connector = new BdoSmtpConnector

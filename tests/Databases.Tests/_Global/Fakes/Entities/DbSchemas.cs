@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Tests.Fakes
-{
+﻿namespace BindOpen.Databases.Tests.Fakes;
     /// <summary>
     /// This enumeration lists the possible database schemas.
     /// </summary>
@@ -15,4 +14,3 @@
         /// </summary>
         Test2
     }
-}

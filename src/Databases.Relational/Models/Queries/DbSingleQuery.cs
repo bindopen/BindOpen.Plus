@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Objects;
 using System;
@@ -29,6 +29,7 @@ namespace BindOpen.Databases.Relational
         /// Instantiates a new instance of the AdvancedDbQuery class.
         /// </summary>
         /// <param name="kind">Type of database data query.</param>
+        /// <param name="table">The table.</param>
         public DbSingleQuery(
             DbQueryKind kind,
             IDbTable table) : base(kind, table)
@@ -149,7 +150,7 @@ namespace BindOpen.Databases.Relational
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="top"></param>
+        /// <param name="limit">The maximum number of rows to return.</param>
         /// <returns></returns>
         public IDbSingleQuery WithLimit(int? limit)
         {
@@ -265,7 +266,8 @@ namespace BindOpen.Databases.Relational
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="unionClause">The union clause to consider.</param>
+        /// <param name="query">The query.</param>
+        /// <param name="kind">The kind.</param>
         public IDbSingleQuery Union(DbQueryUnionKind kind, IDbSingleQuery query)
         {
             UnionClauses ??= new List<IDbQueryUnionClause>();
@@ -296,13 +298,16 @@ namespace BindOpen.Databases.Relational
         }
 
         /// <summary>
-        /// 
+        /// Adds the source tables using the specified initializer.
         /// </summary>
+        /// <param name="initializer">The initializer to consider.</param>
         public IDbSingleQuery From(Func<IDbSingleQuery, IDbTable[]> initializer)
         {
             return From(initializer?.Invoke(this));
         }
 
+        /// <summary>Sets the source expression.</summary>
+        /// <param name="expression">The source expression.</param>
         public IDbSingleQuery From(IBdoExpression expression)
         {
             FromClause = new DbQueryFromClause() { Expression = expression as BdoExpression };
@@ -310,8 +315,9 @@ namespace BindOpen.Databases.Relational
         }
 
         /// <summary>
-        /// 
+        /// Adds the source expression using the specified initializer.
         /// </summary>
+        /// <param name="initializer">The initializer to consider.</param>
         public IDbSingleQuery From(Func<IDbSingleQuery, IBdoExpression> initializer)
         {
             return From(initializer?.Invoke(this));

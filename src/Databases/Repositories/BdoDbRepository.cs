@@ -7,8 +7,7 @@ using BindOpen.Scoping;
 using BindOpen.Scoping.Connectors;
 using System;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// This class represents a master data repository.
     /// </summary>
@@ -29,6 +28,12 @@ namespace BindOpen.Databases
 
         #endregion
 
+        /// <summary>
+        /// Performs the action using a database connection.
+        /// </summary>
+        /// <param name="action">The action to perform.</param>
+        /// <param name="autoConnect">A value indicating whether to automatically connect.</param>
+        /// <param name="log">The log to consider.</param>
         public virtual void UsingConnection(Action<IBdoDbConnection, IBdoLog> action, bool autoConnect = true, IBdoLog log = null)
         {
             UsingConnection(new Action<IBdoConnection, IBdoLog>((conn, log) => action?.Invoke((IBdoDbConnection)conn, log)), autoConnect, log);
@@ -67,4 +72,3 @@ namespace BindOpen.Databases
 
         #endregion
     }
-}

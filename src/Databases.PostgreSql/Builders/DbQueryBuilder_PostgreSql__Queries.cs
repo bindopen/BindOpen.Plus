@@ -3,8 +3,7 @@ using BindOpen.Data.Meta;
 using BindOpen.Logging;
 using System.Linq;
 
-namespace BindOpen.Databases.Relational.Builders
-{
+namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This class represents a builder of database query.
     /// </summary>
@@ -249,4 +248,3 @@ namespace BindOpen.Databases.Relational.Builders
             return queryString;
         }
     }
-}

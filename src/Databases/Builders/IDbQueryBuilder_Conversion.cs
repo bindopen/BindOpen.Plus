@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational.Builders
-{
+﻿namespace BindOpen.Databases.Relational.Builders;
     /// <summary>
     /// This class represents a builder of database query.
     /// </summary>
@@ -23,4 +22,3 @@
         string GetSqlText_IfNull(string value1, string value2);
 
     }
-}

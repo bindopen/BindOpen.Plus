@@ -3,8 +3,7 @@ using System.ComponentModel;
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a DTO sequence activity design.
     /// </summary>
@@ -12,6 +11,9 @@ namespace BindOpen.Bpm.Activities
     [XmlRoot(ElementName = "sequence", Namespace = "https://storage.bindopen.org/xsd/bindopen", IsNullable = false)]
     public class SequenceDto : ActivityDto
     {
+        /// <summary>
+        /// The sequence kind of this instance.
+        /// </summary>
         [JsonPropertyName("kind")]
         [XmlAttribute("kind")]
         [DefaultValue(SequenceKinds.Standard)]
@@ -42,4 +44,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

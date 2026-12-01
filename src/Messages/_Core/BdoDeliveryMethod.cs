@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Messages
-{
+﻿namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the delivery method for a message send request.
     /// </summary>
@@ -20,8 +19,10 @@
         /// </summary>
         public MessageSendToMode ToMode { get; set; }
 
+        /// <summary>
+        /// Initializes a new instance of the <see cref="BdoDeliveryMethod"/> class.
+        /// </summary>
         public BdoDeliveryMethod()
         {
         }
     }
-}

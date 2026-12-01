@@ -1,8 +1,7 @@
 ﻿using BindOpen.Bpm.Activities;
 using BindOpen.Scoping.Script;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents a DTO activity.
     /// </summary>
@@ -25,4 +24,3 @@ namespace BindOpen.Bpm
 
         #endregion
     }
-}

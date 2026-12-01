@@ -2,8 +2,7 @@
 using BindOpen.Scoping;
 using BindOpen.Scoping.Script;
 
-namespace BindOpen.Plus.Databases.Tests
-{
+namespace BindOpen.Plus.Databases.Tests;
     public static class GlobalVariables
     {
         static IBdoScope _appScope = null;
@@ -57,4 +56,3 @@ namespace BindOpen.Plus.Databases.Tests
             }
         }
     }
-}

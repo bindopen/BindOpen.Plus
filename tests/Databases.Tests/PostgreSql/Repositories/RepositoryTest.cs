@@ -7,8 +7,7 @@ using BindOpen.Scoping;
 using NUnit.Framework;
 using System;
 
-namespace BindOpen.Databases.Tests.PostgreSql.Data.Repositories
-{
+namespace BindOpen.Databases.Tests.PostgreSql.Data.Repositories;
     [TestFixture]
     public class RepositoryTest
     {
@@ -190,4 +189,3 @@ namespace BindOpen.Databases.Tests.PostgreSql.Data.Repositories
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
     }
-}

@@ -4,8 +4,7 @@ using BindOpen.Scoping.Connectors;
 using System;
 using System.Data;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class represents a database connection.
     /// </summary>
@@ -61,8 +60,6 @@ namespace BindOpen.Databases.Connectors
         /// <summary>
         /// Instantiates a new instance of the BdoDbConnection class.
         /// </summary>
-        /// <param name="connector">The connector to consider.</param>
-        /// <param name="nativeConnection">The native connection to consider.</param>
         public BdoDbConnection() : this(null, null)
         {
         }
@@ -180,6 +177,10 @@ namespace BindOpen.Databases.Connectors
             _nativeDbConnection?.Close();
         }
 
+        /// <summary>
+        /// Creates a new database command.
+        /// </summary>
+        /// <returns>Returns the created command.</returns>
         public IDbCommand CreateCommand()
         {
             return _nativeDbConnection?.CreateCommand();
@@ -192,4 +193,3 @@ namespace BindOpen.Databases.Connectors
 
         #endregion
     }
-}

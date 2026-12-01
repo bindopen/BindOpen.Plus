@@ -25,5 +25,8 @@ public class Option : BdoSchema, IOption
 
     #endregion
 
+    /// <summary>
+    /// Gets or sets the option executions.
+    /// </summary>
     public List<(Predicate<IBdoMetaData> Condition, Action Action)> Executions { get; set; }
 }

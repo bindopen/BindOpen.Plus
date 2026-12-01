@@ -1,8 +1,7 @@
 ﻿using BindOpen.Scoping.Connectors;
 using System.Data;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This interfaces represents a connection.
     /// </summary>
@@ -14,4 +13,3 @@ namespace BindOpen.Databases.Connectors
         /// <returns>Returns the connection of this instance.</returns>
         IDbConnection Native { get; }
     }
-}

@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data.Stores;
 using System.Collections.Generic;
 
-namespace BindOpen.Databases.Stores
-{
+namespace BindOpen.Databases.Stores;
     /// <summary>
     /// 
     /// </summary>
@@ -13,4 +12,3 @@ namespace BindOpen.Databases.Stores
         /// </summary>
         List<IBdoDbModel> Models { get; }
     }
-}

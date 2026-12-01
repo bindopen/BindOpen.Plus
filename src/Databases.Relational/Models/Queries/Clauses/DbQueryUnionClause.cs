@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Objects;
 
 namespace BindOpen.Databases.Relational
@@ -58,6 +58,7 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public DbQueryUnionKind Kind { get; set; }
 
+        /// <summary>Sets the kind.</summary>
         public IDbQueryUnionClause WithKind(DbQueryUnionKind kind)
         {
             Kind = kind;

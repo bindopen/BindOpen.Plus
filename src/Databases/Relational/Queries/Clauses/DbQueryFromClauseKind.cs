@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This enumeration lists the possible kinds of from clauses.
     /// </summary>
@@ -15,5 +14,3 @@
         /// </summary>
         NoPreffix,
     }
-
-}

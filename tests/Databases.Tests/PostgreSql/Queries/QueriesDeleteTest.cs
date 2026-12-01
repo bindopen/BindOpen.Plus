@@ -6,8 +6,7 @@ using BindOpen.Plus.Databases.Tests;
 using NUnit.Framework;
 using System;
 
-namespace BindOpen.Databases.PostgreSql.Queries
-{
+namespace BindOpen.Databases.PostgreSql.Queries;
     [TestFixture]
     public class QueriesDeleteTest
     {
@@ -157,4 +156,3 @@ namespace BindOpen.Databases.PostgreSql.Queries
             Assert.That(result.Trim().Equals(expectedResult.Trim(), StringComparison.OrdinalIgnoreCase), "Bad script interpretation" + xml);
         }
     }
-}

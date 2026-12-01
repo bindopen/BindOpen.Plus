@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace BindOpen.Messages
-{
+namespace BindOpen.Messages;
     /// <summary>
     /// This class represents the message send request.
     /// </summary>
@@ -28,20 +27,34 @@ namespace BindOpen.Messages
         /// </summary>
         public int MaxTryNumber { get; set; }
 
+        /// <summary>
+        /// Initializes a new instance of the <see cref="BdoSendigRequest"/> class.
+        /// </summary>
         public BdoSendigRequest() { }
 
         // IIdentified
 
+        /// <summary>
+        /// Unique identifier of this instance.
+        /// </summary>
         public string Identifier { get; set; }
 
         // IReferenced
 
+        /// <summary>
+        /// Returns the unique key of this instance.
+        /// </summary>
         public string Key() => Identifier;
 
         // IDated
 
+        /// <summary>
+        /// Date this instance was created.
+        /// </summary>
         public DateTime? CreationDate { get; set; }
 
+        /// <summary>
+        /// Date this instance was last modified.
+        /// </summary>
         public DateTime? LastModificationDate { get; set; }
     }
-}

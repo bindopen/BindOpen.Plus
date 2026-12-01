@@ -15,6 +15,11 @@ namespace BindOpen.Commands;
 /// </summary>
 public static partial class ArgumentHelper
 {
+    /// <summary>
+    /// Retrieves the arguments from the specified command line.
+    /// </summary>
+    /// <param name="commandLine">The command line to consider.</param>
+    /// <returns>Returns the split arguments.</returns>
     public static string[] GetArguments(
         this string commandLine)
     {
@@ -51,9 +56,11 @@ public static partial class ArgumentHelper
     /// <summary>
     /// Retrieves the arguments from the specified argument string values.
     /// </summary>
+    /// <param name="scope">The scope to consider.</param>
     /// <param name="arguments">The argument string values to consider.</param>
-    /// <param name="optionSet">The option specification set to consider.</param>
-    /// <param name="allowMissingItems">Indicates whether the items can be missing.</param>
+    /// <param name="optionRoot">The option specification set to consider.</param>
+    /// <param name="checkArguments">Indicates whether the arguments have to be checked.</param>
+    /// <param name="varSet">The variable set to consider.</param>
     /// <param name="log">The log to consider.</param>
     /// <returns>Returns the log of argument building.</returns>
     public static IParameterSet ParseArguments(

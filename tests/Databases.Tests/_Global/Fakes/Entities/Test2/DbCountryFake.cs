@@ -1,7 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace BindOpen.Databases.Tests.Fakes.Test2
-{
+namespace BindOpen.Databases.Tests.Fakes.Test2;
     /// <summary>
     /// This class represents a country in database.
     /// </summary>
@@ -54,4 +53,3 @@ namespace BindOpen.Databases.Tests.Fakes.Test2
 
         #endregion
     }
-}

@@ -12,6 +12,15 @@ namespace BindOpen.Messages.Atom;
 /// </summary>
 public static class AtomFeedHandler
 {
+    /// <summary>
+    /// Loads the given feed URI.
+    /// </summary>
+    /// <param name="feedUri">The RSS channel URI to consider.</param>
+    /// <param name="itemTransformer">The item transformer to consider.</param>
+    /// <param name="titleMaxCharacterNumber">The number of title maximum characters to consider.</param>
+    /// <param name="descriptionMaxCharacterNumber">The number of description maximum characters to consider.</param>
+    /// <param name="log">The log to consider.</param>
+    /// <returns>Returns the loaded feed.</returns>
     public static AtomFeedDto GetFeed(
         string feedUri,
         Func<IEnumerable<XElement>, IEnumerable<XElement>> itemTransformer = null,
@@ -34,6 +43,7 @@ public static class AtomFeedHandler
     /// <param name="feedUri">The RSS channel URI to consider.</param>
     /// <param name="log">The log to consider.</param>
     /// <param name="totalItemCount">The total item count to consider.</param>
+    /// <param name="itemTransformer">The item transformer to consider.</param>
     /// <param name="titleMaxCharacterNumber">The number of title maximum characters to consider.</param>
     /// <param name="descriptionMaxCharacterNumber">The number of description maximum characters to consider.</param>
     /// <returns>Returns the output value of the execution.</returns>
@@ -90,10 +100,10 @@ public static class AtomFeedHandler
     /// <summary>
     /// Executes this instance.
     /// </summary>
-    /// <param name="feedUri">The RSS channel URI to consider.</param>
+    /// <param name="elements">The feed items to consider.</param>
     /// <param name="languages">The languages to consider.</param>
     /// <param name="categories">The categories to consider.</param>
-    /// <returns>Returns the output value of the execution.</returns>
+    /// <returns>Returns the filtered feed items.</returns>
     public static IEnumerable<XElement> Filter(
         this IEnumerable<XElement> elements,
         string[] languages = null,
@@ -108,10 +118,10 @@ public static class AtomFeedHandler
     /// <summary>
     /// Executes this instance.
     /// </summary>
-    /// <param name="feedUri">The RSS channel URI to consider.</param>
-    /// <param name="log">The log to consider.</param>
-    /// <param name="itemId">The total item count to consider.</param>
-    /// <returns>Returns the output value of the execution.</returns>
+    /// <param name="elements">The feed items to consider.</param>
+    /// <param name="sortingKind">The sorting kind to consider.</param>
+    /// <param name="sortingMode">The sorting mode to consider.</param>
+    /// <returns>Returns the sorted feed items.</returns>
     public static IEnumerable<XElement> Sort(
         this IEnumerable<XElement> elements,
         RssItemSortingKind sortingKind = RssItemSortingKind.Date,
@@ -153,10 +163,10 @@ public static class AtomFeedHandler
     /// <summary>
     /// Executes this instance.
     /// </summary>
-    /// <param name="feedUri">The RSS channel URI to consider.</param>
-    /// <param name="log">The log to consider.</param>
-    /// <param name="itemId">The total item count to consider.</param>
-    /// <returns>Returns the output value of the execution.</returns>
+    /// <param name="elements">The feed items to consider.</param>
+    /// <param name="minIndex">The minimum index to consider.</param>
+    /// <param name="maxIndex">The maximum index to consider.</param>
+    /// <returns>Returns the kept feed items.</returns>
     public static IEnumerable<XElement> Keep(
         this IEnumerable<XElement> elements,
         int minIndex = 0,

@@ -1,8 +1,7 @@
 ﻿using NUnit.Framework;
 using System.IO;
 
-namespace BindOpen.Bpm.Tests
-{
+namespace BindOpen.Bpm.Tests;
     /// <summary>
     /// This class set the global setup.
     /// </summary>
@@ -27,4 +26,3 @@ namespace BindOpen.Bpm.Tests
             }
         }
     }
-}

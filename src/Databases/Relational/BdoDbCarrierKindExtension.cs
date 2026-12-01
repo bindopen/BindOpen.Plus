@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents an extension of the DatabaseCarrierKind enumeration.
     /// </summary>
@@ -15,4 +14,3 @@
             return dbCarrierKind.ToString().ToLower().GetDbConnectorUniqueName();
         }
     }
-}

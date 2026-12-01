@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Messages.Email</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Messages.Email.BdoSmtpConnection">
+            <summary>
+            This class defines a email connector.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.#ctor(BindOpen.Messages.Email.BdoSmtpConnector)">
+            <summary>
+            Instantiates a new instance of the BdoSmtpConnection class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.Connect(BindOpen.Logging.IBdoLog)">
+            <summary>
+            Connects this instance.
+            </summary>
+            <param name="log">The log to consider.</param>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.Disconnect(BindOpen.Logging.IBdoLog)">
+            <summary>
+            Disconnects this instance.
+            </summary>
+            <param name="log">The log to consider.</param>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.PullAsync(BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Pulls the messages asynchronously.
+            </summary>
+            <param name="paramSet">The parameter set to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the pulled messages.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.Push(BindOpen.Logging.IBdoLog,BindOpen.Messages.IBdoSendingMessage[])">
+            <summary>
+            Pushes the given messages.
+            </summary>
+            <param name="log">The log to consider.</param>
+            <param name="messages">The messages to push.</param>
+            <returns>Returns the push results.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnection.PushAsync(BindOpen.Logging.IBdoLog,BindOpen.Messages.IBdoSendingMessage[])">
+            <summary>
+            Pushes the given messages asynchronously.
+            </summary>
+            <param name="log">The log to consider.</param>
+            <param name="messages">The messages to push.</param>
+            <returns>Returns the push results.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Email.BdoSmtpConnector">
+            <summary>
+            This class represents a SMTP email connector.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.Host">
+            <summary>
+            The host of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.IsSslEnabled">
+            <summary>
+            Indicates whether this instance enables SSL.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.Port">
+            <summary>
+            The port of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.Timeout">
+            <summary>
+            The timeout of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.IsDefaultCredentialsUsed">
+            <summary>
+            Indicates whether this instance uses default credentials.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.Login">
+            <summary>
+            The login of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Email.BdoSmtpConnector.Password">
+            <summary>
+            The password of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnector.#ctor">
+            <summary>
+            Instantiates a new instance of the BdoSmtpEmailConnector class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.BdoSmtpConnector.NewConnection(BindOpen.Logging.IBdoLog)">
+            <summary>
+            Creates a new SMTP connection.
+            </summary>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the created SMTP connection.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Email.EmailConnectorKind">
+            <summary>
+            This enumeration lists all the possible kinds of email connectors.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Email.EmailConnectorKind.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Email.EmailConnectorKind.Pop3">
+            <summary>
+            Pop3.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Email.EmailConnectorKind.Smtp">
+            <summary>
+            Smtp.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Email.EmailConnectorKind.Imap">
+            <summary>
+            Imap.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Email.EmailConnectorKindExtension">
+            <summary>
+            This class represents an extension of the EmailConnectorKind enumeration.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailConnectorKindExtension.GetConnectorKey(BindOpen.Messages.Email.EmailConnectorKind)">
+            <summary>
+            Returns the connector unique name corresponding to the specified email connector kind.
+            </summary>
+            <param name="aEmailConnectorKind">The email connector kind to consider.</param>
+            <returns>The result object.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Email.ExtensionLoadOptionsExtensions">
+            <summary>
+            This class represents an application scope factory.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.ExtensionLoadOptionsExtensions.AddEmail(BindOpen.Scoping.IExtensionLoadOptions)">
+            <summary>
+            Creates a reference to the PostgreSql extension.
+            </summary>
+            <returns>Returns the reference to the PostgreSql extension.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Email.IBdoScopeExtensions">
+            <summary>
+            This class represents an application scope factory.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.IBdoScopeExtensions.CreateSmtpConnector(BindOpen.Scoping.IBdoScope)">
+            <summary>
+            Creates a reference to the PostgreSql extension.
+            </summary>
+            <returns>Returns the reference to the PostgreSql extension.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Email.MailMessageConverter">
+            <summary>
+            This class represents the delivery of a to-send message.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.MailMessageConverter.ToMail(BindOpen.Messages.IBdoSendingMessage,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Converts the given sending message to a mail message.
+            </summary>
+            <param name="message">The sending message to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the converted mail message.</returns>
+        </member>
+    </members>
+</doc>

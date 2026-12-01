@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Objects;
 using System.Collections.Generic;
 using System.Linq;
@@ -61,12 +61,15 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public List<IDbField> Fields { get; set; }
 
+        /// <summary>Sets the fields.</summary>
         public IDbQueryGroupByClause WithFields(params IDbField[] fields)
         {
             Fields = fields.ToList();
             return this;
         }
 
+        /// <summary>Adds fields.</summary>
+        /// <param name="fields">The fields.</param>
         public IDbQueryGroupByClause AddFields(params IDbField[] fields)
         {
             Fields ??= new List<IDbField>();

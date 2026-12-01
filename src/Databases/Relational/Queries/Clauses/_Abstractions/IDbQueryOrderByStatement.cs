@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -29,4 +28,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         IDbQueryOrderByStatement WithSorting(DataSortingModes sorting);
     }
-}

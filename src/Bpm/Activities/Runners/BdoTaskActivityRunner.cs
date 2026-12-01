@@ -7,8 +7,7 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a job.
     /// </summary>
@@ -35,6 +34,10 @@ namespace BindOpen.Bpm.Activities
 
         #region Methods
 
+        /// <summary>
+        /// Executes the task activity.
+        /// </summary>
+        /// <param name="stoppingToken">The cancellation token to consider.</param>
         protected override async Task ExecuteAsync(CancellationToken stoppingToken)
         {
             var log = Logger?.NewRootLog();
@@ -68,4 +71,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

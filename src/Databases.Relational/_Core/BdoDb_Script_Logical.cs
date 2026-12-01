@@ -1,4 +1,4 @@
-﻿using BindOpen.Scoping.Script;
+using BindOpen.Scoping.Script;
 
 namespace BindOpen.Databases
 {
@@ -57,7 +57,8 @@ namespace BindOpen.Databases
         /// <summary>
         /// Creates a BDO script representing and Sql Xor condition including the specified condition strings.
         /// </summary>
-        /// <param name="conditions">The conditions to consider.</param>
+        /// <param name="param2">The second parameter.</param>
+        /// <param name="param1">The first parameter.</param>
         public static IBdoScriptword Like(object param1, object param2)
             => DbFunction("sqlLike", param1, param2);
     }

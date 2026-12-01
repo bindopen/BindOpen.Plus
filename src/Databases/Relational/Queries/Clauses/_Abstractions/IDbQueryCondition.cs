@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Meta;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -65,4 +64,3 @@ namespace BindOpen.Databases.Relational
 
         #endregion
     }
-}

@@ -1,7 +1,6 @@
 ﻿using System;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This enumeration lists all the possible modes of job engine.
     /// </summary>
@@ -29,4 +28,3 @@ namespace BindOpen.Bpm
         /// </summary>
         Batch = 0x01 << 1
     }
-}

@@ -1,8 +1,7 @@
 ﻿using BindOpen.Databases.Connectors;
 using BindOpen.Scoping;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// This class represents an application scope factory.
     /// </summary>
@@ -17,4 +16,3 @@ namespace BindOpen.Databases
             return scope.CreateConnector<BdoDbConnector_PostgreSql>();
         }
     }
-}

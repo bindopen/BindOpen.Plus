@@ -1,4 +1,4 @@
-﻿using BindOpen.Data;
+using BindOpen.Data;
 using BindOpen.Data.Helpers;
 using BindOpen.Data.Meta;
 using BindOpen.Data.Objects;
@@ -16,8 +16,8 @@ namespace BindOpen.Databases
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="obj"></param>
         /// <param name="parameters"></param>
+        /// <param name="name">The name.</param>
         /// <returns></returns>
         internal static IBdoScriptword DbFunction(string name, params object[] parameters)
         {

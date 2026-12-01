@@ -1,9 +1,8 @@
 ﻿using BindOpen.Scoping;
 using NUnit.Framework;
 
-namespace BindOpen.Plus.Databases.Tests
-{
-    [TestFixture, Order(1)]
+namespace BindOpen.Plus.Databases.Tests;
+    [TestFixture]
     public class FirstTest
     {
         IBdoScope _scope;
@@ -14,4 +13,3 @@ namespace BindOpen.Plus.Databases.Tests
             _scope = GlobalVariables.Scope;
         }
     }
-}

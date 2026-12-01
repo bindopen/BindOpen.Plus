@@ -4,8 +4,7 @@ using BindOpen.Scoping;
 using BindOpen.Scoping.Connectors;
 using System.Data;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This class proposes extensions for database connection.
     /// </summary>
@@ -93,4 +92,3 @@ namespace BindOpen.Databases.Connectors
             connection?.GetIdentity(ref id, log);
         }
     }
-}

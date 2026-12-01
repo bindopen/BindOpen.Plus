@@ -1,7 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// 
     /// </summary>
@@ -19,4 +18,3 @@ namespace BindOpen.Databases.Relational
         /// <returns>Returns this instance.</returns>
         IDbCompositeQuery WithQueries(params IDbQuery[] queries);
     }
-}

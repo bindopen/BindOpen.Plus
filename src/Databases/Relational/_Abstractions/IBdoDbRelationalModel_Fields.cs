@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Linq.Expressions;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     public partial interface IBdoDbRelationalModel
     {
         /// <summary>
@@ -23,4 +22,3 @@ namespace BindOpen.Databases.Relational
         /// <returns></returns>
         IDbField Field<T>(Expression<Func<T, object>> expression, string tableAlias = null);
     }
-}

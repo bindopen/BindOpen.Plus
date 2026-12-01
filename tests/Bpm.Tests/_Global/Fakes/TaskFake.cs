@@ -3,8 +3,7 @@ using BindOpen.Data.Meta;
 using BindOpen.Scoping;
 using BindOpen.Scoping.Tasks;
 
-namespace BindOpen.Bpm.Tests
-{
+namespace BindOpen.Bpm.Tests;
     /// <summary>
     /// This class represents a database data field.
     /// </summary>
@@ -92,4 +91,3 @@ namespace BindOpen.Bpm.Tests
 
         #endregion
     }
-}

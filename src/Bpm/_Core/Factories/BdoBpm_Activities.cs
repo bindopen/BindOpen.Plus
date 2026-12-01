@@ -3,13 +3,17 @@ using BindOpen.Data;
 using BindOpen.Scoping;
 using BindOpen.Scoping.Script;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This class represents an activity factory.
     /// </summary>
     public static partial class BdoBpm
     {
+        /// <summary>
+        /// News a new workflow scriptword.
+        /// </summary>
+        /// <param name="name">The name to consider.</param>
+        /// <returns>The created workflow scriptword.</returns>
         public static BdoScriptword_Workflow Workflow(string name)
         {
             var word = BdoScript.To<BdoScriptword_Workflow>(BdoScript.Func<IBdoWorkflow>("workflow", name));
@@ -17,6 +21,12 @@ namespace BindOpen.Bpm
             return word;
         }
 
+        /// <summary>
+        /// News a new workflow.
+        /// </summary>
+        /// <param name="name">The name to consider.</param>
+        /// <param name="activities">The activities to consider.</param>
+        /// <returns>The created workflow.</returns>
         public static IBdoWorkflow NewWorkflow(string name, params IBdoActivity[] activities)
         {
             var workflow = BdoData.New<BdoWorkflow>()
@@ -87,4 +97,3 @@ namespace BindOpen.Bpm
             return activity;
         }
     }
-}

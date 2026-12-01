@@ -1,7 +1,6 @@
 ﻿using BindOpen.Scoping.Connectors;
 
-namespace BindOpen.Databases.Connectors
-{
+namespace BindOpen.Databases.Connectors;
     /// <summary>
     /// This interfaces represents a database service.
     /// </summary>
@@ -12,4 +11,3 @@ namespace BindOpen.Databases.Connectors
         /// </summary>
         new IBdoDbConnector Connector { get; }
     }
-}

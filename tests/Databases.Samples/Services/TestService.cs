@@ -2,8 +2,7 @@
 using BindOpen.Application.Services;
 using BindOpen.Logging;
 
-namespace Samples.SampleA.Services
-{
+namespace Samples.SampleA.Services;
     public class TestService : BdoHostedService
     {
         public TestService(IBdoHost host) : base(host)
@@ -17,4 +16,3 @@ namespace Samples.SampleA.Services
             return this;
         }
     }
-}

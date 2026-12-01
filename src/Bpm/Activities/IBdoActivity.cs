@@ -1,7 +1,6 @@
 ﻿using BindOpen.Data.Schema;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents an activity.
     /// </summary>
@@ -25,4 +24,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

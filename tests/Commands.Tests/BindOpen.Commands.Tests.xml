@@ -1,0 +1,193 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Commands.Tests</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Commands.CheckingTests">
+            <summary>
+            Tests the checking of parsed arguments.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.CheckingTests.OneTimeSetUp">
+            <summary>
+            One-time setup for the fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.CheckingTests.CheckArgumentsWithoutCheckTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)"/> method without checking.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.CheckingTests.CheckArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)"/> method with checking.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.HelpTests">
+            <summary>
+            Tests the help text generation.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.HelpTests.OneTimeSetUp">
+            <summary>
+            One-time setup for the fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.HelpTests.FlatOptionsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.BdoCommands.GetHelpText(BindOpen.Scoping.IBdoScope,BindOpen.Commands.IOption)"/> method with flat options.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.InvokingTests">
+            <summary>
+            Tests the invocation of parsed arguments.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.InvokingTests.OneTimeSetUp">
+            <summary>
+            One-time setup for the fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.InvokingTests.InvokeArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Data.IBdoMetaSetExtensions.Invoke``1(``0,System.Predicate{``0},System.Action)"/> method with standard arguments.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.InvokingTests.CustomInvokeArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Data.IBdoMetaSetExtensions.Invoke``1(``0,System.Predicate{``0},System.Action)"/> method with a custom invocation.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.InvokingTests.InvokeAsyncArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Data.IBdoMetaSetExtensions.InvokeAsync``1(``0,System.Predicate{``0},System.Func{System.Threading.Tasks.Task})"/> method with standard arguments.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.OptionsTests">
+            <summary>
+            Tests the option creation.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.OptionsTests.OneTimeSetUp">
+            <summary>
+            One-time setup for the fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.OptionsTests.FromClassTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.BdoCommands.NewOptionFrom``1"/> method from a class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.ParsingTests">
+            <summary>
+            Tests the parsing of arguments.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.OneTimeSetUp">
+            <summary>
+            One-time setup for the fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.GetArgumentsNullTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.GetArguments(System.String)"/> method with a null command line.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.GetArgumentsEmptyTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.GetArguments(System.String)"/> method with an empty command line.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.GetArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.GetArguments(System.String)"/> method with a standard command line.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.ParseArgumentsWithBadLabelSpecTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)"/> method with a bad label spec.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.ParseArgumentsWithoutSpecTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)"/> method without a spec.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.ParsingTests.ParseArgumentsTest">
+            <summary>
+            Tests the <see cref="M:BindOpen.Commands.ArgumentHelper.ParseArguments(BindOpen.Scoping.IBdoScope,System.String[],BindOpen.Commands.IOption,System.Boolean,BindOpen.Data.Meta.IBdoMetaSet,BindOpen.Logging.IBdoLog)"/> method with a standard command line.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.Tests.OptionSetFaker">
+            <summary>
+            This class represents a fake class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Tests.OptionSetFaker.CreateFlat">
+            <summary>
+            Creates a flat option set.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Tests.OptionSetFaker.Task_Version">
+            <summary>
+            Task for the version option.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Tests.OptionSetFaker.Task_Inputs">
+            <summary>
+            Task for the inputs option.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.Tests.OptionFake">
+            <summary>
+            This class represents a fake class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.OptionFake.Help">
+            <summary>
+            Gets or sets the help value.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.OptionFake.Version">
+            <summary>
+            Gets or sets the version value.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.OptionFake.Input">
+            <summary>
+            Gets or sets the input value.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Tests.OptionFake.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Commands.Tests.OptionFake"/> class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Commands.Tests.SystemData">
+            <summary>
+            Provides global test data.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Commands.Tests.SystemData.CreateLog">
+            <summary>
+            Creates a new log.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.SystemData.Scope">
+            <summary>
+            The global scope.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.SystemData.WorkingFolder">
+            <summary>
+            The global working folder.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Commands.Tests.SystemData.ScriptInterpreter">
+            <summary>
+            Gets or sets the global script interpreter.
+            </summary>
+        </member>
+    </members>
+</doc>

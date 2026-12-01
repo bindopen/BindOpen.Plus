@@ -2,8 +2,7 @@
 using BindOpen.Databases.Stores;
 using BindOpen.Scoping;
 
-namespace BindOpen.Databases
-{
+namespace BindOpen.Databases;
     /// <summary>
     /// This class represents a master data repository.
     /// </summary>
@@ -59,8 +58,10 @@ namespace BindOpen.Databases
             internal set { _model = value; }
         }
 
+        /// <summary>
+        /// The connector of this instance.
+        /// </summary>
         public new TConnector Connector { get; set; }
 
         #endregion
     }
-}

@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Messages.Tests</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Messages.Atom.AtomFeedTests">
+            <summary>
+            Tests for Atom feed loading and item retrieval.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedTests.OneTimeSetUp">
+            <summary>
+            Initializes the test fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedTests.LoadAtomFeedTest_Local">
+            <summary>
+            Tests loading an Atom feed from a local file.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedTests.LoadAtomFeedTest_Web">
+            <summary>
+            Tests loading an Atom feed from a web URL.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedTests.GetAtomFeedItemTest">
+            <summary>
+            Tests getting an Atom feed item.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Email.EmailTests">
+            <summary>
+            Tests for email connector creation and sending.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailTests.OneTimeSetUp">
+            <summary>
+            Initializes test data.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailTests.CreateEmailConnectorTest_FromMetaSet">
+            <summary>
+            Tests creating an email connector from a meta set.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailTests.CreateEmailConnectorTest_FromConfig">
+            <summary>
+            Tests creating an email connector from a config object.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailTests.CreateEmailConnectorTest_FromObject">
+            <summary>
+            Tests creating an email connector from an object instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Email.EmailTests.PushEmailTest">
+            <summary>
+            Tests pushing an email message.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Tests.GlobalSetUp">
+            <summary>
+            This class set the global setup.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Tests.GlobalSetUp.OneTimeSetUp">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Tests.SystemData">
+            <summary>
+            Provides shared test data and scope for Messages tests.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Tests.SystemData.StorageUri">
+            <summary>
+            The storage URI folder.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Tests.SystemData.Scope">
+            <summary>
+            The global scope.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Tests.SystemData.WorkingFolder">
+            <summary>
+            The global working folder.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Tests.SystemData.ScriptInterpreter">
+            <summary>
+            The global script interpreter.
+            </summary>
+        </member>
+    </members>
+</doc>

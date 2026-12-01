@@ -1,8 +1,7 @@
 ﻿using BindOpen.Data;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the Join table of a database data query.
     /// </summary>
@@ -18,6 +17,8 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         IDbTable Table { get; set; }
 
+        /// <summary>
+        /// The condition of this instance.
+        /// </summary>
         IBdoExpression Condition { get; set; }
     }
-}

@@ -1,4 +1,4 @@
-﻿using BindOpen.Data.Helpers;
+using BindOpen.Data.Helpers;
 using BindOpen.Databases.Relational;
 using System;
 
@@ -37,7 +37,6 @@ namespace BindOpen.Databases
         /// <summary>
         /// Creates a new Stored advanced database query.
         /// </summary>
-        /// <param name="name">The name to consider.</param>
         /// <param name="query">The query to consider.</param>
         /// <returns>Returns a new Stored advanced database query</returns>
         public static IDbStoredQuery StoredQuery(IDbQuery query)

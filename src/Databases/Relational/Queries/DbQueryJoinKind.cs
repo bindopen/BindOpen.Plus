@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This enumeration lists all the kinds of data query joins.
     /// </summary>
@@ -25,4 +24,3 @@
         /// </summary>
         Right
     }
-}

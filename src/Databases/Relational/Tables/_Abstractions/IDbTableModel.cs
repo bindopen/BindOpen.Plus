@@ -3,8 +3,7 @@ using BindOpen.Data;
 using System.Collections.Generic;
 using BindOpen.Data.Objects;
 
-namespace BindOpen.Databases.Relational
-{
+namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This class represents the table model.
     /// </summary>
@@ -20,4 +19,3 @@ namespace BindOpen.Databases.Relational
         /// </summary>
         public List<IDbField> Fields { get; set; }
     }
-}

@@ -13,6 +13,9 @@ namespace BindOpen.Commands;
 /// </summary>
 public class StandardOptionHelpGenerator : IOptionHelpGenerator
 {
+    /// <summary>
+    /// Gets or sets the scope to use.
+    /// </summary>
     public IBdoScope Scope { get; set; }
 
     // -------------------------------------------------------------
@@ -33,6 +36,7 @@ public class StandardOptionHelpGenerator : IOptionHelpGenerator
     /// <summary>
     /// Gets the help text.
     /// </summary>
+    /// <param name="option">The option to consider.</param>
     /// <param name="uiCulture">The UI culture to consider.</param>
     /// <returns>Returns the help text.</returns>
     public string GetHelpText(IOption option, string uiCulture = StringHelper.__Star)

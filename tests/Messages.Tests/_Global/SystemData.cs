@@ -5,6 +5,9 @@ using BindOpen.Scoping.Script;
 
 namespace BindOpen.Messages.Tests;
 
+/// <summary>
+/// Provides shared test data and scope for Messages tests.
+/// </summary>
 public static class SystemData
 {
     /// <summary>
@@ -50,6 +53,9 @@ public static class SystemData
         }
     }
 
+    /// <summary>
+    /// The global script interpreter.
+    /// </summary>
     public static IBdoScriptInterpreter ScriptInterpreter
     {
         get

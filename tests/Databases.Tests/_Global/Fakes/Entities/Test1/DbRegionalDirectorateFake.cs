@@ -1,7 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace BindOpen.Databases.Tests.Fakes.Test1
-{
+namespace BindOpen.Databases.Tests.Fakes.Test1;
     /// <summary>
     /// This class represents a regional direction in database.
     /// </summary>
@@ -69,4 +68,3 @@ namespace BindOpen.Databases.Tests.Fakes.Test1
 
         #endregion
     }
-}

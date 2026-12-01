@@ -9,25 +9,31 @@ using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BindOpen.Bpm.Activities
-{
+namespace BindOpen.Bpm.Activities;
     /// <summary>
     /// This class represents a job.
     /// </summary>
     public abstract class BdoActivityRunner : BackgroundService, IBdoActivityRunner
     {
-        private CancellationTokenSource _cancelTokenSource;
-
         // ------------------------------------------
         // PROPERTIES
         // ------------------------------------------
 
         #region Properties
 
+        /// <summary>
+        /// The unique identifier of this instance.
+        /// </summary>
         public string Identifier { get; set; }
 
+        /// <summary>
+        /// The current execution state of this instance.
+        /// </summary>
         protected ProcessExecutionState _state = ProcessExecutionState.None;
 
+        /// <summary>
+        /// The current execution state of this instance.
+        /// </summary>
         public ProcessExecutionState State { get => _state; protected set { _state = value; } }
 
         /// <summary>
@@ -50,15 +56,24 @@ namespace BindOpen.Bpm.Activities
         /// </summary>
         public IBdoActivity Activity { get; set; }
 
+        /// <summary>
+        /// The execution mode of this instance.
+        /// </summary>
         public RuntimeModes RuntimeMode { get; set; }
 
+        /// <summary>
+        /// The input details of this instance.
+        /// </summary>
         public IBdoMetaSet InputDetail { get; set; }
 
         /// <summary>
-        /// 
+        /// The variable set of this instance.
         /// </summary>
         public IBdoMetaSet VariableSet { get; set; }
 
+        /// <summary>
+        /// The parent of this instance.
+        /// </summary>
         public IBdoJobRunner Parent { get; set; }
 
         #endregion
@@ -78,6 +93,10 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
 
+        /// <summary>
+        /// Returns the unique key of this instance.
+        /// </summary>
+        /// <returns>Returns the unique key of this instance.</returns>
         public string Key() => Identifier;
 
         // ------------------------------------------
@@ -86,6 +105,11 @@ namespace BindOpen.Bpm.Activities
 
         #region Methods
 
+        /// <summary>
+        /// Stops the activity.
+        /// </summary>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
+        /// <param name="status">The process execution status to consider.</param>
         public virtual async Task StopAsync(
             CancellationToken cancellationToken,
             ProcessExecutionStatus status = ProcessExecutionStatus.Completed)
@@ -108,8 +132,6 @@ namespace BindOpen.Bpm.Activities
             await base.StopAsync(cancellationToken);
 
             // we update log
-
-            int? progressMax = 100;
 
             switch (status)
             {
@@ -139,4 +161,3 @@ namespace BindOpen.Bpm.Activities
 
         #endregion
     }
-}

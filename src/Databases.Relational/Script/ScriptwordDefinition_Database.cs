@@ -1,4 +1,4 @@
-﻿using BindOpen.Scoping;
+using BindOpen.Scoping;
 using BindOpen.Scoping.Script;
 
 namespace BindOpen.Databases.Script
@@ -13,7 +13,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLCOUNT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlCount")]
         public static object Fun_SqlCount(IBdoScriptDomain domain)
@@ -32,7 +32,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLSUM.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlSum")]
         public static object Fun_SqlSum(IBdoScriptDomain domain)
@@ -51,7 +51,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLAVG.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlAverage")]
         public static object Fun_SqlAverage(IBdoScriptDomain domain)
@@ -72,7 +72,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLGETCURRENTDATE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlGetCurrentDate")]
         public static object Fun_SqlGetCurrentDate(IBdoScriptDomain domain)
@@ -95,7 +95,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLTRUE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlTrue")]
         public static object Fun_SqlTrue(IBdoScriptDomain domain)
@@ -114,7 +114,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLIF.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlIf")]
         public static object Fun_SqlIf(IBdoScriptDomain domain)
@@ -137,7 +137,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLNOT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlNot")]
         public static object Fun_SqlNot(IBdoScriptDomain domain)
@@ -157,7 +157,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLOR.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlOr")]
         public static object Fun_SqlOr(IBdoScriptDomain domain)
@@ -176,7 +176,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLAND.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlAnd")]
         public static object Fun_SqlAnd(IBdoScriptDomain domain)
@@ -195,7 +195,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLXOR.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlXor")]
         public static object Fun_SqlXor(IBdoScriptDomain domain)
@@ -215,7 +215,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLEQ.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlEq")]
         public static object Fun_SqlEq(IBdoScriptDomain domain)
@@ -237,7 +237,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLDIFF.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlDiff")]
         public static object Fun_SqlDiff(IBdoScriptDomain domain)
@@ -259,7 +259,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLGT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlGt")]
         public static object Fun_SqlGt(IBdoScriptDomain domain)
@@ -281,7 +281,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLGTE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlGte")]
         public static object Fun_SqlGte(IBdoScriptDomain domain)
@@ -303,7 +303,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLLT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlLt")]
         public static object Fun_SqlLt(IBdoScriptDomain domain)
@@ -325,7 +325,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLLTE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlLte")]
         public static object Fun_SqlLte(IBdoScriptDomain domain)
@@ -347,7 +347,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLISNULL.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlIsNull")]
         public static object Fun_SqlIsNull(IBdoScriptDomain domain)
@@ -368,7 +368,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLIFNULL.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlIfNull")]
         public static object Fun_SqlIfNull(IBdoScriptDomain domain)
@@ -392,7 +392,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLCONVERTTOTEXT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlConvertToText")]
         public static object Fun_SqlConvertToText(IBdoScriptDomain domain)
@@ -414,7 +414,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLTEXT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlText")]
         public static object Fun_SqlText(IBdoScriptDomain domain)
@@ -434,7 +434,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLVALUE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlValue")]
         public static object Fun_SqlValue(IBdoScriptDomain domain)
@@ -454,7 +454,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLENCODEBASE64.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlEncodeBase64")]
         public static object Fun_SqlEncodeBase64(IBdoScriptDomain domain)
@@ -474,7 +474,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLDECODEBASE64.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlDecodeBase64")]
         public static object Fun_SqlDecodeBase64(IBdoScriptDomain domain)
@@ -494,7 +494,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLLIKE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlLike")]
         public static object Fun_SqlLike(IBdoScriptDomain domain)
@@ -515,7 +515,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLREPLACE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlReplace")]
         public static object Fun_SqlReplace(IBdoScriptDomain domain)
@@ -537,7 +537,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLCONCAT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlConcat")]
         public static object Fun_SqlConcat(IBdoScriptDomain domain)
@@ -556,7 +556,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLSTRINGCONCAT.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlStringConcat")]
         public static object Fun_SqlStringConcat(IBdoScriptDomain domain)
@@ -575,7 +575,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLNULL.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlNull")]
         public static object Fun_SqlNull(IBdoScriptDomain domain)
@@ -594,7 +594,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLEMPTY.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlEmpty")]
         public static object Fun_SqlEmpty(IBdoScriptDomain domain)
@@ -613,7 +613,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLCASE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlLCase")]
         public static object Fun_SqlLower(IBdoScriptDomain domain)
@@ -633,7 +633,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLUCASE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlUCase")]
         public static object Fun_SqlUpper(IBdoScriptDomain domain)
@@ -653,7 +653,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLLPAD.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlLPad")]
         public static object Fun_SqlLeftPadding(IBdoScriptDomain domain)
@@ -675,7 +675,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLRPAD.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlRPad")]
         public static object Fun_SqlRightPadding(IBdoScriptDomain domain)
@@ -699,7 +699,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word %SQLDATABASE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlDatabase")]
         public static object Fun_SqlDatabase(IBdoScriptDomain domain)
@@ -719,7 +719,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word [%DATABASE->]%SCHEMA.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction]
         public static object Fun_SqlSchema(IBdoScriptDomain domain)
@@ -740,7 +740,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word [%DATABASE->]%TABLE.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction]
         public static object Fun_SqlTable(IBdoScriptDomain domain)
@@ -761,7 +761,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word [[%DATABASE->]%TABLE->]%FIELD.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction]
         public static object Fun_SqlField(IBdoScriptDomain domain)
@@ -784,7 +784,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLNEWGUID.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlNewGuid")]
         public static object Fun_SqlNewGuid(IBdoScriptDomain domain)
@@ -803,7 +803,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLRANDOM.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlRandom")]
         public static object Fun_SqlRandom(IBdoScriptDomain domain)
@@ -824,7 +824,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLIN.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlIn")]
         public static object Fun_SqlIn(IBdoScriptDomain domain)
@@ -846,7 +846,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLEXISTS.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlExists")]
         public static object Fun_SqlExists(IBdoScriptDomain domain)
@@ -866,7 +866,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLLIST.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlList")]
         public static object Fun_SqlList(IBdoScriptDomain domain)
@@ -885,7 +885,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLPARAMETER.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlParameter")]
         public static object Fun_SqlParameter(IBdoScriptDomain domain)
@@ -897,7 +897,7 @@ namespace BindOpen.Databases.Script
         /// <summary>
         /// Evaluates the script word $SQLQUERY.
         /// </summary>
-        /// <param name="scope">The script word function scope to consider.</param>
+        /// <param name="domain">The script word function domain to consider.</param>
         /// <returns>The interpreted string value.</returns>
         [BdoFunction(Name = "sqlQuery")]
         public static object Fun_SqlQuery(IBdoScriptDomain domain)

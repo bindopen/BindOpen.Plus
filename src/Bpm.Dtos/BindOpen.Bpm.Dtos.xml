@@ -1,0 +1,284 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Bpm.Dtos</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Bpm.Activities.ActivityDto">
+            <summary>
+            This class represents a DTO activity.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.ActivityDto.MaximumIndex">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.ActivityDto.#ctor">
+            <summary>
+            Instantiates a new instance of the ActivityDto class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.SequenceDto">
+            <summary>
+            This class represents a DTO sequence activity design.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.SequenceDto.SequenceKind">
+            <summary>
+            The sequence kind of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Activities.SequenceDto.Activities">
+            <summary>
+            THe children of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.SequenceDto.#ctor">
+            <summary>
+            Instantiates a new instance of the SequenceActivityDto class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.TaskActivityDto">
+            <summary>
+            This class represents a task activity design.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.TaskActivityDto.#ctor">
+            <summary>
+            Instantiates a new instance of the TaskActivityDto class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.WorkflowDto">
+            <summary>
+            This class represents a DTO workflow definition.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowDto.#ctor">
+            <summary>
+            Instantiates a new instance of the WorkflowDto class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.ActivityConverter">
+            <summary>
+            This class represents a Xml helper.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.ActivityConverter.ToDto(BindOpen.Bpm.Activities.IBdoActivity)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="poco">The poco to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.ActivityConverter.ToPoco(BindOpen.Bpm.Activities.ActivityDto)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="dto">The DTO to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.SequenceConverter">
+            <summary>
+            This class represents a Xml helper.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.SequenceConverter.ToDto(BindOpen.Bpm.Activities.IBdoSequence)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="poco">The poco to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.SequenceConverter.ToPoco(BindOpen.Bpm.Activities.SequenceDto)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="dto">The DTO to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.TaskActivityConverter">
+            <summary>
+            This class represents a Xml helper.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.TaskActivityConverter.ToDto(BindOpen.Bpm.Activities.IBdoTaskActivity)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="poco">The poco to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.TaskActivityConverter.ToPoco(BindOpen.Bpm.Activities.TaskActivityDto)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="dto">The DTO to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Activities.WorkflowConverter">
+            <summary>
+            This class represents a Xml helper.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowConverter.ToDto(BindOpen.Bpm.Activities.IBdoWorkflow)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="poco">The poco to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowConverter.ToPoco(BindOpen.Bpm.Activities.WorkflowDto)">
+            <summary>
+            Converts to DTO.
+            </summary>
+            <param key="dto">The DTO to consider.</param>
+            <returns>The DTO object.</returns>
+        </member>
+        <member name="T:BindOpen.Bpm.Jobs.JobDto">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Id">
+            <summary>
+            The display name of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Name">
+            <summary>
+            The display name of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Title">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Description">
+            <summary>
+            The description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Priority">
+            <summary>
+            Priority of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.IsActive">
+            <summary>
+            Indicates whether this instance is active.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.AgentId">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.ActivityReference">
+            <summary>
+            Agent ID of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Activity">
+            <summary>
+            Agent ID of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.LogReference">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.Log">
+            <summary>
+            Owner of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Jobs.JobDto.InputDetail">
+            <summary>
+            Inputs of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Jobs.JobDto.#ctor">
+            <summary>
+            Instantiates a new instance of the JobDto class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Processing.ProcessExecutionDto">
+            <summary>
+            This class represents a job.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.CustomStatus">
+            <summary>
+            The custom status of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.EndDate">
+            <summary>
+            The end date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.Location">
+            <summary>
+            The location of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.ProgressIndex">
+            <summary>
+            The progress index of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.ProgressMax">
+            <summary>
+            The maximum progress of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.RestartDate">
+            <summary>
+            The restart date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.ResultLevel">
+            <summary>
+            The result level of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.StartDate">
+            <summary>
+            The start date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.State">
+            <summary>
+            The state of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.Status">
+            <summary>
+            The status of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.Id">
+            <summary>
+            The identifier of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.Condition">
+            <summary>
+            The condition of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Processing.ProcessExecutionDto.Detail">
+            <summary>
+            The detail of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Processing.ProcessExecutionDto.#ctor">
+            <summary>
+            Instantiates a new instance of the ProcessExecutionDto class.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Connectors
-{
+﻿namespace BindOpen.Databases.Connectors;
 
     /// <summary>
     /// This enumeration lists all the possible kinds of database connectors.
@@ -36,4 +35,3 @@
         /// </summary>
         PostgreSql
     }
-}

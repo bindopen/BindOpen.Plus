@@ -1,5 +1,4 @@
-﻿namespace BindOpen.Databases.Relational
-{
+﻿namespace BindOpen.Databases.Relational;
     /// <summary>
     /// This enumeration lists all the possible kinds of database carriers.
     /// </summary>
@@ -25,4 +24,3 @@
         /// </summary>
         DbTable
     }
-}

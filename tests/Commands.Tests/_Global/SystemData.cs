@@ -6,8 +6,14 @@ using BindOpen.Scoping.Script;
 
 namespace BindOpen.Commands.Tests;
 
+/// <summary>
+/// Provides global test data.
+/// </summary>
 public static class SystemData
 {
+    /// <summary>
+    /// Creates a new log.
+    /// </summary>
     public static IBdoLog CreateLog() =>
         BdoLogging.NewLog()
             .WithLoggers(BdoLogging.NewLogger<BdoTraceLogger>());
@@ -48,6 +54,9 @@ public static class SystemData
         }
     }
 
+    /// <summary>
+    /// Gets or sets the global script interpreter.
+    /// </summary>
     public static IBdoScriptInterpreter ScriptInterpreter
     {
         get

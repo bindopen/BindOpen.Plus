@@ -1,8 +1,7 @@
 ﻿using System;
 using System.Xml.Serialization;
 
-namespace BindOpen.Bpm
-{
+namespace BindOpen.Bpm;
     /// <summary>
     /// This enumeration lists all the activity kinds.
     /// </summary>
@@ -36,4 +35,3 @@ namespace BindOpen.Bpm
         /// </summary>
         Workflow = 0x01 << 2
     }
-}

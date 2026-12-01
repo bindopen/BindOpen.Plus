@@ -11,7 +11,7 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         string name = null)
         => NewOption(LabelFormats.OnlyName, RequirementLevels.Optional, name);
@@ -19,13 +19,18 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="nameKind">The name kind to consider.</param>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="format">The label format to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         LabelFormats format,
         string name = null)
         => NewOption(format, DataValueTypes.Any, RequirementLevels.Optional, name);
 
+    /// <summary>
+    /// Instantiates a new instance of the OptionSpec class.
+    /// </summary>
+    /// <param name="valueType">The data value type to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         DataValueTypes valueType,
         string name = null)
@@ -34,7 +39,8 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="requirementLevel">The requirement level to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         RequirementLevels requirementLevel,
         string name = null)
@@ -43,14 +49,21 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="nameKind">The name kind to consider.</param>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="format">The label format to consider.</param>
+    /// <param name="requirementLevel">The requirement level to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         LabelFormats format,
         RequirementLevels requirementLevel,
         string name = null)
         => NewOption(format, DataValueTypes.Any, requirementLevel, name);
 
+    /// <summary>
+    /// Instantiates a new instance of the OptionSpec class.
+    /// </summary>
+    /// <param name="valueType">The data value type to consider.</param>
+    /// <param name="requirementLevel">The requirement level to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         DataValueTypes valueType,
         RequirementLevels requirementLevel,
@@ -60,8 +73,9 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="nameKind">The name kind to consider.</param>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="format">The label format to consider.</param>
+    /// <param name="valueType">The data value type to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         LabelFormats format,
         DataValueTypes valueType,
@@ -71,8 +85,10 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="nameKind">The name kind to consider.</param>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="format">The label format to consider.</param>
+    /// <param name="valueType">The data value type to consider.</param>
+    /// <param name="requirementLevel">The requirement level to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static IOption NewOption(
         LabelFormats format,
         DataValueTypes valueType,
@@ -95,7 +111,9 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="requirementLevel">The requirement level to consider.</param>
+    /// <param name="name">The name of the option to add.</param>
+    /// <param name="children">The child options to add.</param>
     public static IOption NewOption(
         RequirementLevels requirementLevel,
         string name = null,
@@ -104,11 +122,20 @@ public static partial class BdoCommands
             .WithName(name)
             .WithChildren(children);
 
+    /// <summary>
+    /// Instantiates a new instance of the OptionSpec class.
+    /// </summary>
+    /// <param name="name">The name of the option to add.</param>
+    /// <param name="children">The child options to add.</param>
     public static IOption NewOption(
         string name,
         params IOption[] children)
         => NewOption(RequirementLevels.Optional, name, children);
 
+    /// <summary>
+    /// Instantiates a new instance of the OptionSpec class.
+    /// </summary>
+    /// <param name="children">The child options to add.</param>
     public static IOption NewOption(
         params IOption[] children)
         => NewOption(null as string, children);
@@ -118,7 +145,7 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="aliases">Aliases of the option to add.</param>
+    /// <param name="name">The name of the option to add.</param>
     public static TOption NewOptionFrom<TType, TOption>(string name = null)
         where TOption : IOption, new()
     {
@@ -130,7 +157,6 @@ public static partial class BdoCommands
     /// <summary>
     /// Instantiates a new instance of the OptionSpec class.
     /// </summary>
-    /// <param name="aliases">Aliases of the option to add.</param>
     public static IOption NewOptionFrom<TType>()
         => NewOptionFrom<TType, Option>(null);
 }

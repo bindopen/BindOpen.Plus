@@ -44,5 +44,8 @@ public interface IBdoSendingMessage : IBdoMessage
     /// </summary>
     List<IBdoContact> NotificationTo { get; set; }
 
+    /// <summary>
+    /// User interface culture of this instance.
+    /// </summary>
     string UICulture { get; set; }
 }

@@ -3,8 +3,7 @@ using BindOpen.Logging;
 using BindOpen.Scoping;
 using System;
 
-namespace BindOpen.Databases.Stores
-{
+namespace BindOpen.Databases.Stores;
     /// <summary>
     /// This class represents an data queries factory.
     /// </summary>
@@ -101,4 +100,3 @@ namespace BindOpen.Databases.Stores
             return scope?.GetDbModelDepot()?.Get<T>();
         }
     }
-}

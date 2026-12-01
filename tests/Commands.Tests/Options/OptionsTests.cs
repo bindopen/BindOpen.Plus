@@ -3,15 +3,24 @@ using NUnit.Framework;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+/// <summary>
+/// Tests the option creation.
+/// </summary>
+[TestFixture]
 public class OptionsTests
 {
+    /// <summary>
+    /// One-time setup for the fixture.
+    /// </summary>
     [OneTimeSetUp]
     public void OneTimeSetUp()
     {
     }
 
-    [Test, Order(4)]
+    /// <summary>
+    /// Tests the <see cref="BdoCommands.NewOptionFrom{TType}"/> method from a class.
+    /// </summary>
+    [Test]
     public void FromClassTest()
     {
         var optionSet = BdoCommands.NewOptionFrom<OptionFake>();
