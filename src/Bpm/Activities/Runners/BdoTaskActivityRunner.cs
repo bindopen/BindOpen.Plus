@@ -35,6 +35,10 @@ namespace BindOpen.Bpm.Activities
 
         #region Methods
 
+        /// <summary>
+        /// Executes the task activity.
+        /// </summary>
+        /// <param name="stoppingToken">The cancellation token to consider.</param>
         protected override async Task ExecuteAsync(CancellationToken stoppingToken)
         {
             var log = Logger?.NewRootLog();

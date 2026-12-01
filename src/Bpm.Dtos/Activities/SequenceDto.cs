@@ -12,6 +12,9 @@ namespace BindOpen.Bpm.Activities
     [XmlRoot(ElementName = "sequence", Namespace = "https://storage.bindopen.org/xsd/bindopen", IsNullable = false)]
     public class SequenceDto : ActivityDto
     {
+        /// <summary>
+        /// The sequence kind of this instance.
+        /// </summary>
         [JsonPropertyName("kind")]
         [XmlAttribute("kind")]
         [DefaultValue(SequenceKinds.Standard)]

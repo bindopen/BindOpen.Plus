@@ -8,8 +8,14 @@ namespace BindOpen.Bpm.Activities
     /// </summary>
     public class BdoSequence : BdoActivity, IBdoSequence
     {
+        /// <summary>
+        /// The sequence kind of this instance.
+        /// </summary>
         public SequenceKinds SequenceKind { get; set; }
 
+        /// <summary>
+        /// The activities of this instance.
+        /// </summary>
         public ITBdoSet<IBdoActivity> Activities { get; set; }
 
         // --------------------------------------------------
@@ -26,12 +32,9 @@ namespace BindOpen.Bpm.Activities
         }
 
         /// <summary>
-        /// Instantiates a new instance of the ActivityDto class.
+        /// Instantiates a new instance of the SequenceDto class.
         /// </summary>
-        /// <param name="name">The name to consider.</param>
-        /// <param name="taskKind">The activity kind to consider.</param>
-        /// <param name="title">The title to consider.</param>
-        /// <param name="id">The ID to consider.</param>
+        /// <param name="kind">The sequence kind to consider.</param>
         protected BdoSequence(SequenceKinds kind) : base(ActivityKinds.Sequence)
         {
             SequenceKind = kind;

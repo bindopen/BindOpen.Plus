@@ -3,7 +3,7 @@ using NUnit.Framework;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+[TestFixture]
 public class CheckingTests
 {
     private IOption _option;
@@ -14,7 +14,7 @@ public class CheckingTests
         _option = OptionSetFaker.CreateFlat();
     }
 
-    [Test, Order(1)]
+    [Test]
     public void CheckArgumentsWithoutCheckTest()
     {
         var args = new[] { "--version", "1.0", "-h", "-i 123" };
@@ -24,7 +24,7 @@ public class CheckingTests
 
     }
 
-    [Test, Order(2)]
+    [Test]
     public void CheckArgumentsTest()
     {
         var args = new[] { "--version", "1.0", "-h", "-i 123" };

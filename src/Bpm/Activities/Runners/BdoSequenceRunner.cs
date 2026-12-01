@@ -34,6 +34,10 @@ namespace BindOpen.Bpm.Activities
 
         #region Metthods
 
+        /// <summary>
+        /// Executes the sequence activity.
+        /// </summary>
+        /// <param name="stoppingToken">The cancellation token to consider.</param>
         protected override async Task ExecuteAsync(CancellationToken stoppingToken)
         {
             var log = Logger?.NewRootLog();
@@ -145,6 +149,11 @@ namespace BindOpen.Bpm.Activities
             //await Logger.CreateEvent(EventKinds.Checkpoint, "Task started").Commit();
         }
 
+        /// <summary>
+        /// Stops the sequence activity.
+        /// </summary>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
+        /// <param name="status">The process execution status to consider.</param>
         public override async Task StopAsync(CancellationToken cancellationToken, ProcessExecutionStatus status = ProcessExecutionStatus.Completed)
         {
             Parent?.Subscribe(this);

@@ -4,6 +4,9 @@ using BindOpen.Scoping.Script;
 
 namespace BindOpen.Bpm.Tests
 {
+    /// <summary>
+    /// This class provides the global test data.
+    /// </summary>
     public static class SystemData
     {
         static IBdoScope _appScope = null;
@@ -44,6 +47,9 @@ namespace BindOpen.Bpm.Tests
             }
         }
 
+        /// <summary>
+        /// The global script interpreter.
+        /// </summary>
         public static IBdoScriptInterpreter ScriptInterpreter
         {
             get

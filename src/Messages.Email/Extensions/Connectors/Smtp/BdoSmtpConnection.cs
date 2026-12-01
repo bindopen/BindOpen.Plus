@@ -53,10 +53,18 @@ public class BdoSmtpConnection : BdoConnection, ITBdoConnection<IBdoSendingMessa
 
     #endregion
 
+    /// <summary>
+    /// Connects this instance.
+    /// </summary>
+    /// <param name="log">The log to consider.</param>
     public override void Connect(IBdoLog log = null)
     {
     }
 
+    /// <summary>
+    /// Disconnects this instance.
+    /// </summary>
+    /// <param name="log">The log to consider.</param>
     public override void Disconnect(IBdoLog log = null)
     {
     }
@@ -68,6 +76,12 @@ public class BdoSmtpConnection : BdoConnection, ITBdoConnection<IBdoSendingMessa
         throw new System.NotImplementedException();
     }
 
+    /// <summary>
+    /// Pulls the messages asynchronously.
+    /// </summary>
+    /// <param name="paramSet">The parameter set to consider.</param>
+    /// <param name="log">The log to consider.</param>
+    /// <returns>Returns the pulled messages.</returns>
     public Task<IEnumerable<IBdoSendingMessage>> PullAsync(IBdoMetaSet paramSet = null, IBdoLog log = null)
     {
         throw new System.NotImplementedException();
@@ -75,6 +89,12 @@ public class BdoSmtpConnection : BdoConnection, ITBdoConnection<IBdoSendingMessa
 
     // Push
 
+    /// <summary>
+    /// Pushes the given messages.
+    /// </summary>
+    /// <param name="log">The log to consider.</param>
+    /// <param name="messages">The messages to push.</param>
+    /// <returns>Returns the push results.</returns>
     public IEnumerable<IResultItem> Push(IBdoLog log, params IBdoSendingMessage[] messages)
     {
         var results = new List<IResultItem>();
@@ -104,6 +124,12 @@ public class BdoSmtpConnection : BdoConnection, ITBdoConnection<IBdoSendingMessa
         return results;
     }
 
+    /// <summary>
+    /// Pushes the given messages asynchronously.
+    /// </summary>
+    /// <param name="log">The log to consider.</param>
+    /// <param name="messages">The messages to push.</param>
+    /// <returns>Returns the push results.</returns>
     public async Task<IEnumerable<IResultItem>> PushAsync(IBdoLog log = null, params IBdoSendingMessage[] messages)
     {
         var results = new List<IResultItem>();

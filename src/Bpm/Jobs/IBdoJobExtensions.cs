@@ -10,6 +10,13 @@ namespace BindOpen.Bpm.Jobs
     /// </summary>
     public static class IBdoJobExtensions
     {
+        /// <summary>
+        /// Sets the priority of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="priority">The priority to consider.</param>
+        /// <returns>Returns the job with its priority set.</returns>
         public static T WithPriority<T>(
             this T obj,
             ActionPriorities priority)
@@ -22,6 +29,13 @@ namespace BindOpen.Bpm.Jobs
             return obj;
         }
 
+        /// <summary>
+        /// Sets the activity of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="activity">The activity to consider.</param>
+        /// <returns>Returns the job with its activity set.</returns>
         public static T WithActivity<T>(
             this T obj,
             IBdoActivity activity)
@@ -34,6 +48,13 @@ namespace BindOpen.Bpm.Jobs
             return obj;
         }
 
+        /// <summary>
+        /// Sets the activity reference of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="reference">The activity reference to consider.</param>
+        /// <returns>Returns the job with its activity reference set.</returns>
         public static T WithActivityReference<T>(
             this T obj,
             IBdoReference reference)
@@ -46,6 +67,13 @@ namespace BindOpen.Bpm.Jobs
             return obj;
         }
 
+        /// <summary>
+        /// Sets the log of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="log">The log to consider.</param>
+        /// <returns>Returns the job with its log set.</returns>
         public static T WithLog<T>(
             this T obj,
             IBdoLog log)
@@ -58,6 +86,13 @@ namespace BindOpen.Bpm.Jobs
             return obj;
         }
 
+        /// <summary>
+        /// Sets the log reference of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="reference">The log reference to consider.</param>
+        /// <returns>Returns the job with its log reference set.</returns>
         public static T WithLogReference<T>(
             this T obj,
             IBdoReference reference)
@@ -70,6 +105,13 @@ namespace BindOpen.Bpm.Jobs
             return obj;
         }
 
+        /// <summary>
+        /// Sets the input details of the given job.
+        /// </summary>
+        /// <typeparam name="T">The type of the job.</typeparam>
+        /// <param name="obj">The job to consider.</param>
+        /// <param name="inputDetail">The input details to consider.</param>
+        /// <returns>Returns the job with its input details set.</returns>
         public static T WithInputs<T>(
             this T obj,
             IBdoMetaSet inputDetail)

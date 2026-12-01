@@ -20,6 +20,9 @@ namespace BindOpen.Bpm.Services
 
         #region Properties
 
+        /// <summary>
+        /// The current execution state of this instance.
+        /// </summary>
         ProcessExecutionState State { get; }
 
         /// <summary>
@@ -36,9 +39,10 @@ namespace BindOpen.Bpm.Services
         #region Methods
 
         /// <summary>
-        /// 
+        /// Stops the runner.
         /// </summary>
-        /// <param key="status"></param>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
+        /// <param name="status">The process execution status to consider.</param>
         Task StopAsync(
             CancellationToken cancellationToken,
             ProcessExecutionStatus status = ProcessExecutionStatus.Completed);

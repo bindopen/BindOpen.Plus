@@ -5,6 +5,9 @@
     /// </summary>
     public interface IBdoSequence : IBdoActivity
     {
+        /// <summary>
+        /// The sequence kind of this instance.
+        /// </summary>
         SequenceKinds SequenceKind { get; set; }
     }
 }

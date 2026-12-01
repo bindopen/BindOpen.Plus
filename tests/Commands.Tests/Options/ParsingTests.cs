@@ -4,7 +4,7 @@ using System.Linq;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+[TestFixture]
 public class ParsingTests
 {
     [OneTimeSetUp]
@@ -12,7 +12,7 @@ public class ParsingTests
     {
     }
 
-    [Test, Order(1)]
+    [Test]
     public void GetArgumentsNullTest()
     {
         string commandLine1 = null;
@@ -20,7 +20,7 @@ public class ParsingTests
         Assert.That(parameters1?.Any() == false, "Bad argument creation");
     }
 
-    [Test, Order(2)]
+    [Test]
     public void GetArgumentsEmptyTest()
     {
         var commandLine2 = "";
@@ -28,7 +28,7 @@ public class ParsingTests
         Assert.That(parameters2?.Any() == false, "Bad argument creation");
     }
 
-    [Test, Order(2)]
+    [Test]
     public void GetArgumentsTest()
     {
         var commandLine3 = @"version=1 -h ""toto"" p  'titi' --help";
@@ -44,7 +44,7 @@ public class ParsingTests
             && parameters3[5] == "--help", "Bad argument creation");
     }
 
-    [Test, Order(3)]
+    [Test]
     public void ParseArgumentsWithBadLabelSpecTest()
     {
         var options = OptionSetFaker.CreateFlat();
@@ -56,7 +56,7 @@ public class ParsingTests
         Assert.That(parameters?.Count == 1, "Bad argument parsing");
     }
 
-    [Test, Order(4)]
+    [Test]
     public void ParseArgumentsWithoutSpecTest()
     {
         var args = new[] { "--version", "1.0", "-h", "-i 123" };
@@ -68,7 +68,7 @@ public class ParsingTests
         Assert.That(parameters?.Count == 4, "Bad argument parsing");
     }
 
-    [Test, Order(5)]
+    [Test]
     public void ParseArgumentsTest()
     {
         var options = OptionSetFaker.CreateFlat();

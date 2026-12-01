@@ -10,6 +10,12 @@ namespace BindOpen.Messages.Email;
 /// </summary>
 public static class MailMessageConverter
 {
+    /// <summary>
+    /// Converts the given sending message to a mail message.
+    /// </summary>
+    /// <param name="message">The sending message to consider.</param>
+    /// <param name="log">The log to consider.</param>
+    /// <returns>Returns the converted mail message.</returns>
     public static MailMessage ToMail(
         this IBdoSendingMessage message,
         IBdoLog log = null)

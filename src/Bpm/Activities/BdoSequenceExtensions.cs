@@ -11,6 +11,13 @@ namespace BindOpen.Bpm.Activities
     {
         // Activities
 
+        /// <summary>
+        /// Sets the activities of the given sequence.
+        /// </summary>
+        /// <typeparam name="T">The type of the sequence.</typeparam>
+        /// <param name="activity">The sequence to consider.</param>
+        /// <param name="activities">The activities to consider.</param>
+        /// <returns>Returns the sequence with its activities set.</returns>
         public static T WithActivities<T>(
             this T activity,
             params IBdoActivity[] activities)
@@ -23,6 +30,13 @@ namespace BindOpen.Bpm.Activities
             return activity;
         }
 
+        /// <summary>
+        /// Adds the activities to the given sequence.
+        /// </summary>
+        /// <typeparam name="T">The type of the sequence.</typeparam>
+        /// <param name="activity">The sequence to consider.</param>
+        /// <param name="activities">The activities to consider.</param>
+        /// <returns>Returns the sequence with its activities added.</returns>
         public static T AddActivities<T>(
             this T activity,
             params IBdoActivity[] activities)

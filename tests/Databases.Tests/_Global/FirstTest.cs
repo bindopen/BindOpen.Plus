@@ -3,7 +3,7 @@ using NUnit.Framework;
 
 namespace BindOpen.Plus.Databases.Tests
 {
-    [TestFixture, Order(1)]
+    [TestFixture]
     public class FirstTest
     {
         IBdoScope _scope;

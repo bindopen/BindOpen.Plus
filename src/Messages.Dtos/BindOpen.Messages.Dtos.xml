@@ -1,0 +1,631 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Messages.Dtos</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Messages.Atom.AtomCategoryDto">
+            <summary>
+            This class represents an Atom category.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomCategoryDto.Term">
+            <summary>
+            Identifies the category.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomCategoryDto.Scheme">
+            <summary>
+            Identifies the categorization scheme via a URI.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomCategoryDto.SchemeSpecified">
+            <summary>
+            Specification of the Scheme property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomCategoryDto.Label">
+            <summary>
+            Provides a human-readable label for display.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomCategoryDto.LabelSpecified">
+            <summary>
+            Specification of the Label property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomCategoryDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomCategory class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomCategoryDto.#ctor(System.String,System.String,System.String)">
+            <summary>
+            Creates a new instance of the AtomCategory class.
+            </summary>
+            <param name="term"></param>
+            <param name="scheme"></param>
+            <param name="label"></param>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomContentDto">
+            <summary>
+            This class represents a Atom content.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.Source">
+            <summary>
+            Source of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.SourceSpecified">
+            <summary>
+            Specification of the Source property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.Type">
+            <summary>
+            Type of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.TypeSpecified">
+            <summary>
+            Specification of the Type property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.Value">
+            <summary>
+            Value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomContentDto.ValueSpecified">
+            <summary>
+            Specification of the Value property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomContentDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomContent class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomContentDto.#ctor(System.String,System.String)">
+            <summary>
+            Creates a new instance of the AtomContent class.
+            </summary>
+            <param name="type"></param>
+            <param name="value"></param>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomFeedDto">
+            <summary>
+            This class represents a Feed channel.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Identifier">
+            <summary>
+            Id of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Title">
+            <summary>
+            Title of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.LastModificationDate">
+            <summary>
+            Last modification date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Icon">
+            <summary>
+            Icon of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.IconSpecified">
+            <summary>
+            Specification of the Icon property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Logo">
+            <summary>
+            Logo of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.LogoSpecified">
+            <summary>
+            Specification of the Logo property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Entries">
+            <summary>
+            Entries of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.EntriesSpecified">
+            <summary>
+            Specification of the Entries property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Author">
+            <summary>
+            Author of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.AuthorSpecified">
+            <summary>
+            Specification of the Author property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Link">
+            <summary>
+            Link of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.LinkSpecified">
+            <summary>
+            Specification of the Link property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Category">
+            <summary>
+            Category of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.CategorySpecified">
+            <summary>
+            Specification of the Category property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Contributor">
+            <summary>
+            Contributor of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.ContributorSpecified">
+            <summary>
+            Specification of the Contributor property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Generator">
+            <summary>
+            Generator of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.GeneratorSpecified">
+            <summary>
+            Specification of the Generator property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.Rights">
+            <summary>
+            Logo of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.RightsSpecified">
+            <summary>
+            Specification of the Rights property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.SubTitle">
+            <summary>
+            Sub title of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedDto.SubTitleSpecified">
+            <summary>
+            Specification of the SubTitle property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomFeed class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedDto.#ctor(System.String,System.String,System.Nullable{System.DateTime},BindOpen.Messages.Atom.AtomFeedEntryDto[])">
+            <summary>
+            Creates a new instance of the AtomFeed class.
+            </summary>
+            <param name="id">The ID to consider.</param>
+            <param name="title">The title to consider.</param>
+            <param name="lastModificationDate">The last modification date to consider.</param>
+            <param name="entries">The entry items to consider.</param>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedDto.Key">
+            <summary>
+            Gets the key of this instance.
+            </summary>
+            <returns>Returns the key of this instance.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomFeedEntryDto">
+            <summary>
+            This class represents a Atom feed entry.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Identifier">
+            <summary>
+            Id of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Name">
+            <summary>
+            Name of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.NameSpecified">
+            <summary>
+            Specification of the Name property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Title">
+            <summary>
+            Title of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.TitleSpecified">
+            <summary>
+            Specification of the Title property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Description">
+            <summary>
+            Description of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.DescriptionSpecified">
+            <summary>
+            Specification of the Description property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.PublicationDate">
+            <summary>
+            Contributor of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.LastModificationDate">
+            <summary>
+            Last modification date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Author">
+            <summary>
+            Author of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.AuthorSpecified">
+            <summary>
+            Specification of the Author property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Content">
+            <summary>
+            Content of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.ContentSpecified">
+            <summary>
+            Specification of the Content property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Link">
+            <summary>
+            Link of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.LinkSpecified">
+            <summary>
+            Specification of the Link property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Summary">
+            <summary>
+            Summary of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.SummarySpecified">
+            <summary>
+            Specification of the Summary property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Category">
+            <summary>
+            Category of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.CategorySpecified">
+            <summary>
+            Specification of the Category property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Contributor">
+            <summary>
+            Contributor of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.ContributorSpecified">
+            <summary>
+            Specification of the Contributor property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Rights">
+            <summary>
+            Logo of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.RightsSpecified">
+            <summary>
+            Specification of the Rights property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.Source">
+            <summary>
+            Source of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomFeedEntryDto.SourceSpecified">
+            <summary>
+            Specification of the Source property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedEntryDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomFeedEntry class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedEntryDto.#ctor(System.String,System.String,System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Creates a new instance of the AtomFeedEntry class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedEntryDto.Key">
+            <summary>
+            Gets the key of this instance.
+            </summary>
+            <returns>Returns the key of this instance.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomGeneratorDto">
+            <summary>
+            This class represents an Atom generator.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.Uri">
+            <summary>
+            Uri of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.UriSpecified">
+            <summary>
+            Specification of the Uri property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.Version">
+            <summary>
+            Version of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.VersionSpecified">
+            <summary>
+            Specification of the Version property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.Value">
+            <summary>
+            Value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomGeneratorDto.ValueSpecified">
+            <summary>
+            Specification of the Value property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomGeneratorDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomGenerator class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomGeneratorDto.#ctor(System.String,System.String,System.String)">
+            <summary>
+            Creates a new instance of the AtomGenerator class.
+            </summary>
+            <param name="uri"></param>
+            <param name="version"></param>
+            <param name="value"></param>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomLinkDto">
+            <summary>
+            This class represents an atom link.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Href">
+            <summary>
+            Href of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Rel">
+            <summary>
+            Rel of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.RelSpecified">
+            <summary>
+            Specification of the Rel property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Type">
+            <summary>
+            Type of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.TypeSpecified">
+            <summary>
+            Specification of the Type property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Hreflang">
+            <summary>
+            indicates the language of the referenced resource.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.HreflangSpecified">
+            <summary>
+            Specification of the Hreflang property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Title">
+            <summary>
+            Title of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.TitleSpecified">
+            <summary>
+            Specification of the Title property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.Length">
+            <summary>
+            Length of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomLinkDto.LengthSpecified">
+            <summary>
+            Specification of the Length property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomLinkDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomLink class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomLinkDto.#ctor(System.String,BindOpen.Messages.Atom.AtomLinkRel,System.String,System.String,System.String,System.Byte)">
+            <summary>
+            Creates a new instance of the AtomLink class.
+            </summary>
+            <param name="href"></param>
+            <param name="rel"></param>
+            <param name="type"></param>
+            <param name="hreflang"></param>
+            <param name="title"></param>
+            <param name="length"></param>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomPersonDto">
+            <summary>
+            This class represents an Atom person.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomPersonDto.Name">
+            <summary>
+            Conveys a human-readable name for the person.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomPersonDto.Uri">
+            <summary>
+            Contains a home page for the person.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomPersonDto.UriSpecified">
+            <summary>
+            Specification of the Scheme property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomPersonDto.Email">
+            <summary>
+            Contains an email address for the person.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomPersonDto.EmailSpecified">
+            <summary>
+            Specification of the Label property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomPersonDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomPerson class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomPersonDto.#ctor(System.String,System.String,System.String)">
+            <summary>
+            Creates a new instance of the AtomPerson class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomSourceDto">
+            <summary>
+            This class represents an Atom source.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.Identifier">
+            <summary>
+            Id of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.IdSpecified">
+            <summary>
+            Specification of the Id property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.Title">
+            <summary>
+            Title of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.TitleSpecified">
+            <summary>
+            Specification of the Title property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.LastModificationDate">
+            <summary>
+            Last modification date of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomSourceDto.LastModificationDateSpecified">
+            <summary>
+            Specification of the LastModificationDate property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomSourceDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomSource class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomSourceDto.#ctor(System.String,System.String,System.Nullable{System.DateTime})">
+            <summary>
+            Creates a new instance of the AtomSource class.
+            </summary>
+            <param name="id"></param>
+            <param name="title"></param>
+            <param name="lastModificationDate"></param>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomTextDto">
+            <summary>
+            This class represents an Atom text.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomTextDto.Type">
+            <summary>
+            Type of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomTextDto.TypeSpecified">
+            <summary>
+            Specification of the Type property of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomTextDto.Value">
+            <summary>
+            Value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Atom.AtomTextDto.ValueSpecified">
+            <summary>
+            Specification of the Value property of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomTextDto.#ctor">
+            <summary>
+            Creates a new instance of the AtomText class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomTextDto.#ctor(BindOpen.Messages.Atom.AtomTextType,System.String)">
+            <summary>
+            Creates a new instance of the AtomText class.
+            </summary>
+        </member>
+    </members>
+</doc>

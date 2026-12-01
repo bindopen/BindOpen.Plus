@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+[TestFixture]
 public class InvokingTests
 {
     [OneTimeSetUp]
@@ -14,7 +14,7 @@ public class InvokingTests
     {
     }
 
-    [Test, Order(1)]
+    [Test]
     public void InvokeArgumentsTest()
     {
         var st = "";
@@ -39,7 +39,7 @@ public class InvokingTests
         Assert.That(st == "1.0", "Error with Invoke method");
     }
 
-    [Test, Order(1)]
+    [Test]
     public void CustomInvokeArgumentsTest()
     {
         var options = OptionSetFaker.CreateFlat();
@@ -56,7 +56,7 @@ public class InvokingTests
         Assert.That(b, "Error with Invoke method");
     }
 
-    [Test, Order(2)]
+    [Test]
     public async Task InvokeAsyncArgumentsTest()
     {
         var options = OptionSetFaker.CreateFlat();

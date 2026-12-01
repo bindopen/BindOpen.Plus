@@ -3,7 +3,7 @@ using NUnit.Framework;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+[TestFixture]
 public class OptionsTests
 {
     [OneTimeSetUp]
@@ -11,7 +11,7 @@ public class OptionsTests
     {
     }
 
-    [Test, Order(4)]
+    [Test]
     public void FromClassTest()
     {
         var optionSet = BdoCommands.NewOptionFrom<OptionFake>();

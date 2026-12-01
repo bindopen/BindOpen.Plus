@@ -18,6 +18,9 @@ namespace BindOpen.Messages
         /// </summary>
         public List<IBdoContact> To { get; set; }
 
+        /// <summary>
+        /// Initializes a new instance of the <see cref="BdoDeliveryRequest"/> class.
+        /// </summary>
         public BdoDeliveryRequest() { }
     }
 }

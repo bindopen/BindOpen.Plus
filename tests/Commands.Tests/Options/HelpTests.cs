@@ -4,7 +4,7 @@ using System.Diagnostics;
 
 namespace BindOpen.Commands;
 
-[TestFixture, Order(400)]
+[TestFixture]
 public class HelpTests
 {
     [OneTimeSetUp]
@@ -12,7 +12,7 @@ public class HelpTests
     {
     }
 
-    [Test, Order(1)]
+    [Test]
     public void FlatOptionsTest()
     {
         var options = OptionSetFaker.CreateFlat();

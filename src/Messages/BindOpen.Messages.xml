@@ -1,0 +1,794 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Messages</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Messages.Contacts.BdoContact">
+            <summary>
+            Represents a contact (recipient) for a message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.BdoContact.LastName">
+            <summary>
+            The recipient's family name.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.BdoContact.FirstName">
+            <summary>
+            The recipient's given name.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.BdoContact.Name">
+            <summary>
+            The recipient's full display name.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.BdoContact.Email">
+            <summary>
+            The recipient's email address.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Contacts.BdoContact.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.Contacts.BdoContact"/> class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.BdoContact.Identifier">
+            <summary>
+            Unique identifier of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Contacts.BdoContact.Key">
+            <summary>
+            Returns the unique key of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Contacts.IBdoContact">
+            <summary>
+            Defines the contract for a message contact (recipient).
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.IBdoContact.LastName">
+            <summary>
+            The recipient's family name.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.IBdoContact.FirstName">
+            <summary>
+            The recipient's given name.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.Contacts.IBdoContact.Email">
+            <summary>
+            The recipient's email address.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Contacts.IBdoContactExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Contacts.IBdoContactExtensions.WithFirstName``1(``0,System.String)">
+            <summary>
+            The first name of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Contacts.IBdoContactExtensions.WithLastName``1(``0,System.String)">
+            <summary>
+            The last name of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Contacts.IBdoContactExtensions.WithEmail``1(``0,System.String)">
+            <summary>
+            The email of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Email.IBdoEmailConnection">
+            <summary>
+            This class defines a email connector.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Services.IBdoMessagePoolManager">
+            <summary>
+            Defines the contract for managing a pool of pending message send requests.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Services.IBdoMessagePoolManager.Push(BindOpen.Messages.IBdoSendigRequest,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Pushes a message send request into the pool.
+            </summary>
+            <param name="request">The message send request to queue.</param>
+            <param name="log">The log to record operations into.</param>
+        </member>
+        <member name="M:BindOpen.Messages.Services.IBdoMessagePoolManager.Pop(BindOpen.Logging.IBdoLog)">
+            <summary>
+            Pops the next message send request from the pool.
+            </summary>
+            <param name="log">The log to record operations into.</param>
+            <returns>The next pending send request, or <c>null</c> if the pool is empty.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.BdoDeliveryMethod">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoDeliveryMethod.Media">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoDeliveryMethod.Mode">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoDeliveryMethod.ToMode">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoDeliveryMethod.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.BdoDeliveryMethod"/> class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.BdoDeliveryRequest">
+            <summary>
+            This class represents the delivery of a to-send message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoDeliveryRequest.Method">
+            <summary>
+            Delivery method of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoDeliveryRequest.To">
+            <summary>
+            User contact to reach.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoDeliveryRequest.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.BdoDeliveryRequest"/> class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.BdoMessage">
+            <summary>
+            This class represents the message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.Subject">
+            <summary>
+            Subject of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.Body">
+            <summary>
+            Body of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.IsBodyHtml">
+            <summary>
+            Indicates whether the content is in html.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.AttachedFiles">
+            <summary>
+            Attached files.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.Priority">
+            <summary>
+            Priority of this isntance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessage.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.BdoMessage"/> class.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessage.Key">
+            <summary>
+            Returns the unique key of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.CreationDate">
+            <summary>
+            Date this instance was created.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.LastModificationDate">
+            <summary>
+            Date this instance was last modified.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoMessage.Detail">
+            <summary>
+            Additional details of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.BdoSendigRequest">
+            <summary>
+            This class represents the message send request.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.UICulture">
+            <summary>
+            Message of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.Message">
+            <summary>
+            Message of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.DeliveryRequests">
+            <summary>
+            User contact that sends.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.MaxTryNumber">
+            <summary>
+            Maximum number of sending tries. Unlimited if -1.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoSendigRequest.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.BdoSendigRequest"/> class.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.Identifier">
+            <summary>
+            Unique identifier of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoSendigRequest.Key">
+            <summary>
+            Returns the unique key of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.CreationDate">
+            <summary>
+            Date this instance was created.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendigRequest.LastModificationDate">
+            <summary>
+            Date this instance was last modified.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.BdoSendingMessage">
+            <summary>
+            This class represents the message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.From">
+            <summary>
+            User contact that sends.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.ReplyTo">
+            <summary>
+            User contacts can be replied to.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.To">
+            <summary>
+            List of user contacts to send to.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.Cc">
+            <summary>
+            List of user contacts to send to in copy.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.Bcc">
+            <summary>
+            List of user contacts to send to in hidden copy.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.NotificationTo">
+            <summary>
+            List of user contacts to send to in hidden copy.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.BdoSendingMessage.UICulture">
+            <summary>
+            User interface culture of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoSendingMessage.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BindOpen.Messages.BdoSendingMessage"/> class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomLinkRel">
+            <summary>
+            This class represents an Atom link relation.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomLinkRel.alternate">
+            <summary>
+            An alternate representation of the entry or feed, for example a permalink to the html version of the entry, or the front page of the weblog.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomLinkRel.enclosure">
+            <summary>
+            A related resource which is potentially large in size and might require special handling, for example an audio or video recording.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomLinkRel.related">
+            <summary>
+            An document related to the entry or feed.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomLinkRel.self">
+            <summary>
+            The feed itself.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomLinkRel.via">
+            <summary>
+            The source of the information provided in the entry.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.AtomTextType">
+            <summary>
+            This enumeration lists the possible types of Atom texts.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomTextType.text">
+            <summary>
+            Text.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomTextType.html">
+            <summary>
+            Html.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.AtomTextType.xhtml">
+            <summary>
+            XHtml.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.DataSortingModes">
+            <summary>
+            This enumeration represents the data sorting modes.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.None">
+            <summary>
+            None.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.Undefined">
+            <summary>
+            Undefined.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.Ascending">
+            <summary>
+            Ascending.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.Descending">
+            <summary>
+            Descending.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.Random">
+            <summary>
+            Random.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.DataSortingModes.Any">
+            <summary>
+            Any data sorting mode.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.Atom.RssItemSortingKind">
+            <summary>
+            This enumeration lists all the possible kinds of RSS item sorting.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.RssItemSortingKind.None">
+            <summary>
+            No sorting.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.RssItemSortingKind.Date">
+            <summary>
+            By date.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.Atom.RssItemSortingKind.Title">
+            <summary>
+            By title.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.DeliveryStatus">
+            <summary>
+            This enumeration lists the possible statuses of a send request of a message.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.DeliveryStatus.Queueing">
+            <summary>
+            Queueing.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.DeliveryStatus.Error">
+            <summary>
+            Error. An error occured during the last message.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.DeliveryStatus.Done">
+            <summary>
+            Done. The message has been well sent.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.MessageSendMedium">
+            <summary>
+            This enumeration lists the possible media used to send a message.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMedium.Email">
+            <summary>
+            The message is sent via email.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMedium.Sms">
+            <summary>
+            The message is sent by sms.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMedium.Vocal">
+            <summary>
+            The message is sent by phone.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMedium.Fax">
+            <summary>
+            The message is sent by fax.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.MessageSendMode">
+            <summary>
+            This enumeration lists the possible methods to send a message.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMode.Direct">
+            <summary>
+            The message is sent directly.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendMode.SendingPool">
+            <summary>
+            The message is put in the sending pool.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.MessageSendToMode">
+            <summary>
+            This enumeration lists the possible modes to send a message.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendToMode.ToOneByOne">
+            <summary>
+            Request for sending the message to contacts one by one.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Messages.MessageSendToMode.ToAll">
+            <summary>
+            Request for sending the message to all the contacts.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.BdoMessages">
+            <summary>
+            This class extends BindOpenHost.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewContact``1(System.String)">
+            <summary>
+            Creates a new contact of the given type.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <returns>Returns the created contact.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewContact(System.String)">
+            <summary>
+            Creates a new contact.
+            </summary>
+            <param name="name">The name to consider.</param>
+            <returns>Returns the created contact.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewMessage``1(System.String,System.String)">
+            <summary>
+            Creates a new message of the given type.
+            </summary>
+            <param name="subject">The subject to consider.</param>
+            <param name="body">The body to consider.</param>
+            <returns>Returns the created message.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewMessage(System.String,System.String)">
+            <summary>
+            Creates a new message.
+            </summary>
+            <param name="subject">The subject to consider.</param>
+            <param name="body">The body to consider.</param>
+            <returns>Returns the created message.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewSendingMessage(System.String,System.String)">
+            <summary>
+            Creates a new sending message.
+            </summary>
+            <param name="subject">The subject to consider.</param>
+            <param name="body">The body to consider.</param>
+            <returns>Returns the created sending message.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.BdoMessages.NewSendingRequest">
+            <summary>
+            Creates a new sending request.
+            </summary>
+            <returns>Returns the created sending request.</returns>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoDeliveryMethod">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoDeliveryMethod.Medium">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoDeliveryMethod.Mode">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoDeliveryMethod.ToMode">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoDeliveryMethodExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoDeliveryMethodExtensions.WithMedium``1(``0,BindOpen.Messages.MessageSendMedium)">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoDeliveryMethodExtensions.WithMode``1(``0,BindOpen.Messages.MessageSendMode)">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoDeliveryMethodExtensions.WithToMode``1(``0,BindOpen.Messages.MessageSendToMode)">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoDeliveryRequest">
+            <summary>
+            This class represents the delivery of a to-send message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoDeliveryRequest.Method">
+            <summary>
+            Delivery method of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoDeliveryRequest.To">
+            <summary>
+            User contact to reach.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoDeliveryRequestExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoDeliveryRequestExtensions.WithMethod``1(``0,BindOpen.Messages.IBdoDeliveryMethod)">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoDeliveryRequestExtensions.WithTo``1(``0,BindOpen.Messages.Contacts.IBdoContact[])">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoMessage">
+            <summary>
+            This class represents the message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoMessage.Subject">
+            <summary>
+            Subject of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoMessage.Body">
+            <summary>
+            Body of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoMessage.IsBodyHtml">
+            <summary>
+            Indicates whether the content is in html.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoMessage.AttachedFiles">
+            <summary>
+            Attached files.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoMessage.Priority">
+            <summary>
+            Priority of this isntance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoMessageExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoMessageExtensions.WithSubject``1(``0,BindOpen.Data.Objects.ITBdoDictionary{System.String})">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoMessageExtensions.WithBody``1(``0,BindOpen.Data.Objects.ITBdoDictionary{System.String})">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoMessageExtensions.WithBodyHtml``1(``0,System.Boolean)">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoMessageExtensions.WithPriority``1(``0,System.String[])">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoMessageExtensions.WithPriority``1(``0,BindOpen.Data.ActionPriorities)">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoSendigRequest">
+            <summary>
+            This class represents the message send request.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendigRequest.UICulture">
+            <summary>
+            Message of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendigRequest.Message">
+            <summary>
+            Message of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendigRequest.DeliveryRequests">
+            <summary>
+            User contact that sends.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendigRequest.MaxTryNumber">
+            <summary>
+            Maximum number of sending tries. Unlimited if -1.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoSendigRequestExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendigRequestExtensions.WithUICulture``1(``0,System.String)">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendigRequestExtensions.WithMessage``1(``0,BindOpen.Messages.IBdoMessage)">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendigRequestExtensions.WithDeliveryRequests``1(``0,BindOpen.Messages.IBdoDeliveryRequest[])">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendigRequestExtensions.WithMaxTryNumber``1(``0,System.Int32)">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoSendingMessage">
+            <summary>
+            This class represents the message.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.From">
+            <summary>
+            User contact that sends.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.ReplyTo">
+            <summary>
+            User contacts can be replied to.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.To">
+            <summary>
+            List of user contacts to send to.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.Cc">
+            <summary>
+            List of user contacts to send to in copy.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.Bcc">
+            <summary>
+            List of user contacts to send to in hidden copy.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.NotificationTo">
+            <summary>
+            List of user contacts to send to.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Messages.IBdoSendingMessage.UICulture">
+            <summary>
+            User interface culture of this instance.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Messages.IBdoSendingMessageExtensions">
+            <summary>
+            This class represents the delivery method for a message send request.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithUICulture``1(``0,System.String)">
+            <summary>
+            Sets the user interface culture of the given sending message.
+            </summary>
+            <param name="obj">The sending message to consider.</param>
+            <param name="uiCulture">The user interface culture to consider.</param>
+            <returns>Returns the updated sending message.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithFrom``1(``0,BindOpen.Messages.Contacts.IBdoContact)">
+            <summary>
+            Media of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithReplyTo``1(``0,BindOpen.Messages.Contacts.IBdoContact[])">
+            <summary>
+            Mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithTo``1(``0,BindOpen.Messages.Contacts.IBdoContact[])">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithCc``1(``0,BindOpen.Messages.Contacts.IBdoContact[])">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.IBdoSendingMessageExtensions.WithBcc``1(``0,BindOpen.Messages.Contacts.IBdoContact[])">
+            <summary>
+            To mode of this instance.
+            </summary>
+        </member>
+    </members>
+</doc>

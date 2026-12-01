@@ -21,8 +21,6 @@ namespace BindOpen.Databases.Connectors
 
         #region Variables
 
-        private NpgsqlConnection _connection;
-
         #endregion
 
         // ------------------------------------------

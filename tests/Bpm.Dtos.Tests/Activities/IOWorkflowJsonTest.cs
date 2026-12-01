@@ -16,7 +16,7 @@ namespace BindOpen.Bpm.Activities
             _workflow = BdoWorkflowFaker.Fake();
         }
 
-        [Test, Order(1)]
+        [Test]
         public void SaveJsonTest()
         {
             var isSaved = _workflow.ToDto().SaveJson(BdoWorkflowFaker.JsonFilePath);
@@ -24,7 +24,7 @@ namespace BindOpen.Bpm.Activities
             Assert.That(isSaved, "Workflow saving failed");
         }
 
-        [Test, Order(2)]
+        [Test]
         public void LoadJsonTest()
         {
             if (_workflow == null || !File.Exists(BdoWorkflowFaker.JsonFilePath))

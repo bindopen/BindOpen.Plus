@@ -25,10 +25,16 @@ namespace BindOpen.Bpm.Jobs
 
         #region Properties
 
+        /// <summary>
+        /// The unique identifier of this instance.
+        /// </summary>
         public string Identifier { get; set; }
 
         private ProcessExecutionState _state = ProcessExecutionState.None;
 
+        /// <summary>
+        /// The current execution state of this instance.
+        /// </summary>
         public ProcessExecutionState State { get => _state; protected set { _state = value; } }
 
         /// <summary>
@@ -52,7 +58,7 @@ namespace BindOpen.Bpm.Jobs
         public IBdoJob Job { get; set; }
 
         /// <summary>
-        /// 
+        /// The variable set of this instance.
         /// </summary>
         public IBdoMetaSet VariableSet { get; set; }
 
@@ -69,11 +75,16 @@ namespace BindOpen.Bpm.Jobs
         /// </summary>
         public BdoJobRunner()
         {
+            _cancelTokenSource = new CancellationTokenSource();
         }
 
         #endregion
 
 
+        /// <summary>
+        /// Returns the unique key of this instance.
+        /// </summary>
+        /// <returns>Returns the unique key of this instance.</returns>
         public string Key() => Identifier;
 
         // ------------------------------------------
@@ -82,6 +93,10 @@ namespace BindOpen.Bpm.Jobs
 
         #region Properties
 
+        /// <summary>
+        /// Executes the job.
+        /// </summary>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
         protected override async Task ExecuteAsync(CancellationToken cancellationToken)
         {
             //Logger ??= BdoLogging.NewLog();
@@ -121,6 +136,10 @@ namespace BindOpen.Bpm.Jobs
             //Logger?.AddEvent(EventKinds.Checkpoint, "Task started");
         }
 
+        /// <summary>
+        /// Restarts the job.
+        /// </summary>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
         public async Task RestartAsync(CancellationToken cancellationToken)
         {
             // we set the execution as re-started
@@ -148,6 +167,9 @@ namespace BindOpen.Bpm.Jobs
             //Logger?.AddEvent(EventKinds.Checkpoint, "Task re-started");
         }
 
+        /// <summary>
+        /// Resumes the job.
+        /// </summary>
         public async Task ResumeAsync()
         {
             // we set the execution as resumed
@@ -163,6 +185,9 @@ namespace BindOpen.Bpm.Jobs
             //Logger?.AddEvent(EventKinds.Checkpoint, "Task resumed");
         }
 
+        /// <summary>
+        /// Pauses the job.
+        /// </summary>
         public async Task PauseAsync()
         {
             // we set the execution as paused
@@ -178,6 +203,11 @@ namespace BindOpen.Bpm.Jobs
             //Logger?.AddEvent(EventKinds.Checkpoint, "Task paused");
         }
 
+        /// <summary>
+        /// Stops the job.
+        /// </summary>
+        /// <param name="cancellationToken">The cancellation token to consider.</param>
+        /// <param name="status">The process execution status to consider.</param>
         public async Task StopAsync(CancellationToken cancellationToken, ProcessExecutionStatus status = ProcessExecutionStatus.Completed)
         {
             if (!ProcessExecutionState.Ended.ToStatuses().Contains(status)) return;
@@ -218,11 +248,18 @@ namespace BindOpen.Bpm.Jobs
 
         private List<IBdoActivityRunner> _activityRunners = new();
 
+        /// <summary>
+        /// Clears all subscriptions of this instance.
+        /// </summary>
         public void ClearSubscriptions()
         {
             _activityRunners = new List<IBdoActivityRunner>();
         }
 
+        /// <summary>
+        /// Subscribes the given runner to this instance.
+        /// </summary>
+        /// <param name="runner">The runner to consider.</param>
         public void Subscribe(IBdoActivityRunner runner)
         {
             if (_activityRunners?.Any(q => q.BdoKeyEquals(runner)) == true)
@@ -231,6 +268,10 @@ namespace BindOpen.Bpm.Jobs
             }
         }
 
+        /// <summary>
+        /// Unsubscribes the given runner from this instance.
+        /// </summary>
+        /// <param name="runner">The runner to consider.</param>
         public void Unsubscribe(IBdoActivityRunner runner)
         {
             _activityRunners.RemoveAll(q => q.BdoKeyEquals(runner));

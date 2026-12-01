@@ -26,6 +26,9 @@ namespace BindOpen.Bpm.Activities
         /// </summary>
         IBdoMetaSet InputDetail { get; set; }
 
+        /// <summary>
+        /// The execution mode of this instance.
+        /// </summary>
         RuntimeModes RuntimeMode { get; set; }
 
         #endregion

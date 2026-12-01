@@ -43,10 +43,7 @@ namespace BindOpen.Bpm.Activities
         /// <summary>
         /// Instantiates a new instance of the ActivityDto class.
         /// </summary>
-        /// <param name="name">The name to consider.</param>
-        /// <param name="taskKind">The activity kind to consider.</param>
-        /// <param name="title">The title to consider.</param>
-        /// <param name="id">The ID to consider.</param>
+        /// <param name="kind">The activity kind to consider.</param>
         protected BdoActivity(ActivityKinds kind) : base()
         {
             DataType = BdoData.NewDataType(DataValueTypes.Any);

@@ -20,6 +20,9 @@
         /// </summary>
         public MessageSendToMode ToMode { get; set; }
 
+        /// <summary>
+        /// Initializes a new instance of the <see cref="BdoDeliveryMethod"/> class.
+        /// </summary>
         public BdoDeliveryMethod()
         {
         }

@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Messages.Feeds</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Messages.Atom.AtomFeedHandler">
+            <summary>
+            This class represents a RSS loader.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.GetFeed(System.String,System.Func{System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement},System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement}},System.Int32,System.Int32,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Loads the given feed URI.
+            </summary>
+            <param name="feedUri">The RSS channel URI to consider.</param>
+            <param name="itemTransformer">The item transformer to consider.</param>
+            <param name="titleMaxCharacterNumber">The number of title maximum characters to consider.</param>
+            <param name="descriptionMaxCharacterNumber">The number of description maximum characters to consider.</param>
+            <param name="log">The log to consider.</param>
+            <returns>Returns the loaded feed.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.GetFeed(System.String,System.Int32@,System.Func{System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement},System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement}},System.Int32,System.Int32,BindOpen.Logging.IBdoLog)">
+            <summary>
+            Executes this instance.
+            </summary>
+            <param name="feedUri">The RSS channel URI to consider.</param>
+            <param name="log">The log to consider.</param>
+            <param name="totalItemCount">The total item count to consider.</param>
+            <param name="itemTransformer">The item transformer to consider.</param>
+            <param name="titleMaxCharacterNumber">The number of title maximum characters to consider.</param>
+            <param name="descriptionMaxCharacterNumber">The number of description maximum characters to consider.</param>
+            <returns>Returns the output value of the execution.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.Filter(System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement},System.String[],System.String[])">
+            <summary>
+            Executes this instance.
+            </summary>
+            <param name="elements">The feed items to consider.</param>
+            <param name="languages">The languages to consider.</param>
+            <param name="categories">The categories to consider.</param>
+            <returns>Returns the filtered feed items.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.Sort(System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement},BindOpen.Messages.Atom.RssItemSortingKind,BindOpen.Messages.Atom.DataSortingModes)">
+            <summary>
+            Executes this instance.
+            </summary>
+            <param name="elements">The feed items to consider.</param>
+            <param name="sortingKind">The sorting kind to consider.</param>
+            <param name="sortingMode">The sorting mode to consider.</param>
+            <returns>Returns the sorted feed items.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.Keep(System.Collections.Generic.IEnumerable{System.Xml.Linq.XElement},System.Int32,System.Int32)">
+            <summary>
+            Executes this instance.
+            </summary>
+            <param name="elements">The feed items to consider.</param>
+            <param name="minIndex">The minimum index to consider.</param>
+            <param name="maxIndex">The maximum index to consider.</param>
+            <returns>Returns the kept feed items.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.GetItem(System.String,BindOpen.Logging.IBdoLog,System.String)">
+            <summary>
+            Executes this instance.
+            </summary>
+            <param name="feedUri">The RSS channel URI to consider.</param>
+            <param name="log">The log to consider.</param>
+            <param name="itemId">The total item count to consider.</param>
+            <returns>Returns the output value of the execution.</returns>
+        </member>
+        <member name="M:BindOpen.Messages.Atom.AtomFeedHandler.ToFeedEntry(System.Xml.Linq.XElement,System.Int32,System.Int32)">
+            <summary>
+            Converts the specified Xml element to a feed entry.
+            </summary>
+            <param name="xElement">The Xml element to consider.</param>
+            <param name="titleMaxCharacterNumber">The number of title maximum characters to consider.</param>
+            <param name="descriptionMaxCharacterNumber">The number of description maximum characters to consider.</param>
+            <returns>Returns the converted feed entry.</returns>
+        </member>
+    </members>
+</doc>

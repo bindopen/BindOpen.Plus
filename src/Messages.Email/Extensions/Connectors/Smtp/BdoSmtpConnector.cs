@@ -76,5 +76,10 @@ public class BdoSmtpConnector : BdoConnector, ITBdoConnector<BdoSmtpConnection>
 
     #endregion
 
+    /// <summary>
+    /// Creates a new SMTP connection.
+    /// </summary>
+    /// <param name="log">The log to consider.</param>
+    /// <returns>Returns the created SMTP connection.</returns>
     public override BdoSmtpConnection NewConnection(IBdoLog log = null) => new BdoSmtpConnection(this);
 }

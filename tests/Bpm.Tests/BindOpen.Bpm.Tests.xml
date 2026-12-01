@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BindOpen.Bpm.Tests</name>
+    </assembly>
+    <members>
+        <member name="T:BindOpen.Bpm.Activities.WorkflowTest">
+            <summary>
+            This class provides tests for the workflow.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowTest.Setup">
+            <summary>
+            Initializes the test fixture.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowTest.StartJob">
+            <summary>
+            Starts a new job.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Activities.WorkflowTest.ResumeJob">
+            <summary>
+            Resumes a job.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Tests.BdoTaskFaker">
+            <summary>
+            This class provides a fake task for tests.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.Tests.BdoTaskFaker.XmlFilePath">
+            <summary>
+            The path of the fake task XML file.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.Tests.BdoTaskFaker.JsonFilePath">
+            <summary>
+            The path of the fake task JSON file.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.BdoTaskFaker.Fake">
+            <summary>
+            Creates a new fake task.
+            </summary>
+            <returns>The created fake task.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.BdoTaskFaker.AssertFake(BindOpen.Bpm.Tests.TaskFake,System.Object)">
+            <summary>
+            Asserts that the given task is equal to the given reference.
+            </summary>
+            <param name="task">The task to consider.</param>
+            <param name="reference">The reference to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Tests.BdoWorkflowFaker">
+            <summary>
+            This class provides a fake workflow for tests.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.Tests.BdoWorkflowFaker.XmlFilePath">
+            <summary>
+            The path of the fake workflow XML file.
+            </summary>
+        </member>
+        <member name="F:BindOpen.Bpm.Tests.BdoWorkflowFaker.JsonFilePath">
+            <summary>
+            The path of the fake workflow JSON file.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.BdoWorkflowFaker.Fake">
+            <summary>
+            Creates a new fake workflow.
+            </summary>
+            <returns>The created fake workflow.</returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.BdoWorkflowFaker.AssertFake(BindOpen.Bpm.Activities.IBdoWorkflow,BindOpen.Bpm.Activities.IBdoWorkflow)">
+            <summary>
+            Asserts that the given workflow is equal to the given reference.
+            </summary>
+            <param name="task">The workflow to consider.</param>
+            <param name="reference">The reference to consider.</param>
+        </member>
+        <member name="T:BindOpen.Bpm.Tests.TaskFake">
+            <summary>
+            This class represents a database data field.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.BoolValue">
+            <summary>
+            The boolean value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.StringValue">
+            <summary>
+            The string value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.IntValue">
+            <summary>
+            The integer value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.EnumValue">
+            <summary>
+            Enumeration value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.Outputs">
+            <summary>
+            Enumeration value of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.SubTask">
+            <summary>
+            The sub task of this instance.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.TaskFake.Flag">
+            <summary>
+            The information flag of this instance.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.TaskFake.WithFlag(System.String)">
+            <summary>
+            
+            </summary>
+            <param key="flag"></param>
+            <returns></returns>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.TaskFake.#ctor">
+            <summary>
+            Instantiates a new instance of the TaskFake class.
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Tests.GlobalSetUp">
+            <summary>
+            This class set the global setup.
+            </summary>
+        </member>
+        <member name="M:BindOpen.Bpm.Tests.GlobalSetUp.OneTimeSetUp">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:BindOpen.Bpm.Tests.SystemData">
+            <summary>
+            This class provides the global test data.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.SystemData.Scope">
+            <summary>
+            The global scope.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.SystemData.WorkingFolder">
+            <summary>
+            The global working folder.
+            </summary>
+        </member>
+        <member name="P:BindOpen.Bpm.Tests.SystemData.ScriptInterpreter">
+            <summary>
+            The global script interpreter.
+            </summary>
+        </member>
+    </members>
+</doc>
